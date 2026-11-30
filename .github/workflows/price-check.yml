@@ -60,18 +60,22 @@ jobs:
         if: steps.mode.outputs.mode == 'weekly'
         run: python update.py --pages 10
 
-      - name: Luu ket qua vao repo
+      - name: Xuat file CSV theo ngay (GMT+7)
+        if: always()
+        run: |
+          mkdir -p results
+          python export_prices.py --out "results/$(date +%Y_%m_%d).csv"
+
+      - name: Luu CSV va link moi vao repo
         if: always()
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          for p in data prices.json prices.csv gia_check.csv; do
-            [ -e "$p" ] && git add -f "$p" || true
-          done
+          git add -f data results
           if git diff --cached --quiet; then
             echo "Khong co thay doi"
           else
-            git commit -m "Cap nhat gia $(date +'%Y-%m-%d %H:%M') GMT+7"
+            git commit -m "Cap nhat gia $(date +'%Y_%m_%d %H:%M') GMT+7"
             git pull --rebase origin main || true
             git push origin HEAD:main
           fi
