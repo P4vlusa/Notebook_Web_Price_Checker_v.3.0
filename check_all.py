@@ -327,7 +327,7 @@ def main():
     c.add_argument("--agency"); c.add_argument("--match"); c.add_argument("--limit", type=int)
     c.add_argument("--workers", type=int, default=6); c.add_argument("--delay", type=float, default=0.2)
     c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
-    c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ % này")
+    c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ %% này")
     c.set_defaults(f=cmd_check)
     s.add_parser("report").set_defaults(f=cmd_report)
     a = p.parse_args(); a.f(a)
