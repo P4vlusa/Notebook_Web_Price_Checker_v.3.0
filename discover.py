@@ -36,17 +36,22 @@ SOURCES = C.BASE / "sources.json"
 DEFAULT_KW = ["laptop", "macbook"]
 
 
+LOG = []
+
+
 def get(session, url, timeout=25):
     try:
         r = session.get(url, headers=C.HEADERS, timeout=timeout)
         if r.status_code != 200:
+            LOG.append(f"HTTP {r.status_code}: {url}")
             return None
         data = r.content
         if url.endswith(".gz") or data[:2] == b"\x1f\x8b":
             data = gzip.decompress(data)
         enc = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else "utf-8"
         return data.decode(enc, errors="replace")
-    except Exception:
+    except Exception as e:
+        LOG.append(f"{type(e).__name__}: {url}")
         return None
 
 
@@ -131,6 +136,7 @@ def listing_links(session, url_tpl, pages, base):
         if not html:
             break
         found = [urljoin(u, a["href"]) for a in BeautifulSoup(html, "html.parser").find_all("a", href=True)]
+        LOG.append(f"trang danh mục {u}: {len(found)} link <a>")
         if not found:
             break
         out += found
@@ -176,6 +182,9 @@ def discover_agency(path, extra_sources, a, session):
     sel = Counter(json.dumps(i["selector"]) for i in items).most_common(1)[0][0]
     selectors = json.loads(sel)
 
+    LOG.clear()
+    if not extra_sources:
+        LOG.append("CHƯA có mục cho shop này trong sources.json (file phải nằm cạnh check_all.py: %s)" % SOURCES)
     cands = []
     for sm in site_sitemaps(session, base):
         cands += sitemap_urls(session, sm)
@@ -191,7 +200,8 @@ def discover_agency(path, extra_sources, a, session):
             continue
         seen.add(c)
         new.append(c)
-    notes = [f"{len(cands)} link tìm thấy, {len(new)} link mới trông như sản phẩm"]
+    notes = list(LOG[:8])
+    notes += [f"{len(cands)} link tìm thấy, {len(new)} link mới trông như sản phẩm"]
     new = new[: a.max_new]
 
     added = []
@@ -238,7 +248,7 @@ def main():
         n = len(added) if isinstance(added, list) else 0
         total += n
         print(f"[{agency}] +{n} link mới" + (" (chạy thử, chưa ghi)" if a.dry_run and n else ""))
-        for note in notes[:6]:
+        for note in notes[:10]:
             print("    ", note)
         for it in (added if isinstance(added, list) else [])[:10]:
             print("     +", it["model"], "-", it["url"])
