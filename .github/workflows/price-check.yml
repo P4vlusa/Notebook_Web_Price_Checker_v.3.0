@@ -1,0 +1,77 @@
+name: Price Check
+
+on:
+  schedule:
+    # 02:00 UTC = 09:00 GMT+7, hang ngay: check gia
+    - cron: "0 2 * * *"
+    # 03:00 UTC thu 7 = 10:00 GMT+7 thu 7: tim link moi + check gia
+    - cron: "0 3 * * 6"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily = check gia, weekly = tim link moi + check gia"
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - weekly
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-check
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TZ: Asia/Bangkok
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Cai thu vien
+        run: pip install -r requirements.txt
+
+      - name: Chon che do
+        id: mode
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 3 * * 6" ] || [ "${{ github.event.inputs.mode }}" = "weekly" ]; then
+            echo "mode=weekly" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check gia hang ngay
+        if: steps.mode.outputs.mode == 'daily'
+        run: python update.py --skip-discover
+
+      - name: Tim link moi + check gia
+        if: steps.mode.outputs.mode == 'weekly'
+        run: python update.py --pages 10
+
+      - name: Luu ket qua vao repo
+        if: always()
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          for p in data prices.json prices.csv gia_check.csv; do
+            [ -e "$p" ] && git add -f "$p" || true
+          done
+          if git diff --cached --quiet; then
+            echo "Khong co thay doi"
+          else
+            git commit -m "Cap nhat gia $(date +'%Y-%m-%d %H:%M') GMT+7"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
