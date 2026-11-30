@@ -170,7 +170,7 @@ def check_new(session, url, selectors, verify):
 
 
 def discover_agency(path, extra_sources, a, session):
-    d = json.loads(path.read_text(encoding="utf-8"))
+    d = json.loads(path.read_text(encoding="utf-8-sig"))
     agency, items = d["agency"], d["urls"]
     if not items:
         return agency, 0, ["file rỗng"]
@@ -234,7 +234,7 @@ def main():
     ap.add_argument("--no-telegram", action="store_true")
     a = ap.parse_args()
 
-    extra = json.loads(SOURCES.read_text(encoding="utf-8")) if SOURCES.exists() else {}
+    extra = json.loads(SOURCES.read_text(encoding="utf-8-sig")) if SOURCES.exists() else {}
     session = requests.Session()
     files = sorted(C.DATA_DIR.glob("*.json"))
     if a.agency:
@@ -244,7 +244,7 @@ def main():
 
     report, total = [], 0
     for f in files:
-        agency, added, notes = discover_agency(f, extra.get(json.loads(f.read_text(encoding="utf-8"))["agency"], []), a, session)
+        agency, added, notes = discover_agency(f, extra.get(json.loads(f.read_text(encoding="utf-8-sig"))["agency"], []), a, session)
         n = len(added) if isinstance(added, list) else 0
         total += n
         print(f"[{agency}] +{n} link mới" + (" (chạy thử, chưa ghi)" if a.dry_run and n else ""))
