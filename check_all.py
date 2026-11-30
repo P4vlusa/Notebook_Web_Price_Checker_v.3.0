@@ -18,7 +18,7 @@ Kết quả lưu ở prices.json (lịch sử giá) và prices.csv.
 """
 import argparse, csv, json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -238,7 +238,7 @@ def cmd_check(a):
         sys.exit("Không có link nào. Hãy bỏ các file JSON vào thư mục data/.")
     store = load_store()
     print(f"Kiểm tra {len(items)} link với {a.workers} luồng...")
-    now = datetime.now().isoformat(timespec="seconds")
+    now = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds")  # GMT+7
 
     def work(it):
         with requests.Session() as s:
