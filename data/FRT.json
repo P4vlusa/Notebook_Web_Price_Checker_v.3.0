@@ -1,0 +1,1421 @@
+{
+  "agency": "FRT",
+  "urls": [
+    {
+      "model": "14 DC14250-DC4C5386W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-14-dc14250-core-5-120u-dc4c5386w",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14 DC14250-F0FTK5",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-14-dc14250-core-5-120u-f0ftk5",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14-em0024AU (D0BG8PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-14-em0024au-ryzen-5-7520u-d0bg8pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14-em0255AU (C81N3PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-14-em0255au-r5-7530u-c81n3pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14-ep1176TU (C89ZQPA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-14-ep1176tu-ultra-5-125h-c89zqpa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14-ep1200TU (D0BG9PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-14-ep1200tu-ultra-7-155h-d0bg9pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14-ep1201TU (D0BH0PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-14-ep1201tu-ultra-5-125h-d0bh0pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14-hc0028TU (D72BJPA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-14-hc0028tu-ultra-5-225u-d72bjpa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250 i5-71092479",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i5-1334u-71092479",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-71071928",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i5-1334u-71071928",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-71073959",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-71073959",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-71084747",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-71084747",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-CPH991",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-cph991",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-CPH992",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i5-1334u-cph992",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-CPH997",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-cph997",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-DC15250-i7U161W11SLU",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-i7u161w11slu-512gb",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-DC15250-i7U161W11SLU_1TB",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-i7u161w11slu",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-DC5I7952W1",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i7-1355u-dc5i7952w1",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-DC15250-i5U165W11SLU",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i5-1334u-i5u165w11slu",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15250-DC15250-i5U165W11SLU-5",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15250-i5-1334u-i5u165w11slu-5",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15 DC15255-DC5R5802W1",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-15-dc15255-r5-7530u-dc5r5802w1",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "15-fd1289TU (C2CV8PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-15-fd1289tu-ultra-7-155h-c2cv8pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "16 DC16250-DC16250-C7U161W11BLU",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-16-dc16250-core-7-150u-c7u161w11blu",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "16 DC16251-DC6C7557W1",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-16-dc16251-core7-150u-dc6c7557w1",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "240R G9 (AX3C6AT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-240r-g9-i3-1315u-ax3c6at",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "245 G10 (A20TFPT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-245-g10-a20tfpt-r5-7530u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "245 G10 (BG5U8PT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-245-g10-r7-7730u-bg5u8pt",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "250R G10 (C3SH7AT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-250r-g10-core-5-120u-c3sh7at",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "250R G10 (CC9C0PT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-250r-g10-core-7-150u-cc9c0pt",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "250R G9 (C40LKAT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-250r-g9-core-5-120u-c40lkat",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16 GA6H-CMHH2VN893SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cmhh2vn893sh-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16 GA6H-CMHI2VN894SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cmhi2vn894sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire 7 Gaming A715-59G-57TU (NH.QX6SV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-7-gaming-a715-59g-57tu-i5-12450h-16gb",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire 7 Gaming A715-59G-78WG (NH.QX6SV.006)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-aspire-7-a715-59g-78wg-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Go AG14-71M-52LH (NX.JF5SV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-go-14-ai-ag14-71m-52lh-ultra5-115u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Go AG14-72P-563L (NX.JSBSV.002)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-go-14-ag14-72p-563l-core-5-120u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Go AG15-52P-52WT (NX.JWKSV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-go-15-ai-ag15-52p-52wt",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Go AG15-72P-35X9 (NX.JRRSV.004)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-go-15-ag15-72p-35x9-i3-1305u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL14-53P-5387 (NX.DJ4SV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-14-ai-al14-53p-5387",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL14-52M-32KV (NX.J38SV.003)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-14-gen-2-al14-52m-32kv",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL14-52M-52UU (NX.J39SV.003)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-14-al14-52m-52uu-i5-1335u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL14-52P-309T (NX.D7ESV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-14-al14-52p-309t-i3-1305u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL15-41P-R3QL (NX.J54SV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-15-al15-41p-r3ql-r7-5700u-8gb",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL15-48P-R5MN (NX.DS1SV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-15-al15-48p-r5mn-r5-5625u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Creator Z16 HX Studio B13VGTO-062VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-prestige-13-ai-evo-a1mg-062vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Cyborg 15 A13UC-2082VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-cyborg-15-a13uc-2082vn-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Cyborg 15 A13VEK-2089VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-cyborg-15-a13vek-2089vn-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Cyborg 15 AI A1VEK-245VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-cyborg-15-ai-a1vek-245vn-ultra-5-135h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Cyborg 15 B13WEKG-676VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-cyborg-15-b13wekg-676vn-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Cyborg 15 B13WFKG-658VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-cyborg-15-b13wfkg-658vn-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Cyborg 15 B2RWEKG-402VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-cyborg-15-b2rwekg-402vn-core-5-210h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Inspiron 3530-71053721",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-inspiron-15-3530-71053721",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Inspiron 3530-P16WD",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-inspiron-15-3530-i7-1355u-p16wd",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "EliteBook 8 G1i 14 (D8CK0AT)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-elitebook-8-g1i-14-ultra-7-258v-d8ck0at",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "G6X 9KG-9RC6L9KGHSIIX1VN000",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-g6x-9mg-i7-13650hx-9rc6l9kghsiix1vn000",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "G6X 9MG-9RC6L9MGHSJIX1VN000",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-g6x-9mg-i7-13650hx-9rc6l9mghsjix1vn000",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Gaming VivoBook 16X K3605VC-RP431W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-gaming-k3605vc-rp431w-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16-CMHI2VN893SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cmhi2vn893sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16-CTHI3VN893SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cthi3vn893sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16-CVHI3VN893SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cvhi3vn893sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16-CVHI3VNC93SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cvhi3vnc93sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16-CWHI3VN864SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cwhi3vn864sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "A16-CWHI3VNC94SH",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-a16-cwhi3vnc94sh-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "G6X 9MG-9RC6L9MGHSIIX1VN000",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/gigabyte-gaming-g6x-9mg-i7-13650hx-9rc6l9mghsiix1vn000",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "HP ProBook 4 G1ah 14 R5-220",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-probook-4-g1ah-14-r5-220",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad 5 2-in-1 14IPH11-83UG0026VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-5-2-in-1-14iph11-u5-322-83ug0026vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 14ARP10-83K600E6VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-14arp10-r5-7535hs-83k600e6vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 14IPH11-83UQ003NVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-14iph11-u5-322-83uq003nvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 14IRH10-83K0000AVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-14irh10-83k0000avn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 14IRH10-83K0000BVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-14irh10-i5-13420h-83k0000bvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 15ABR8-82XM00MDVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-15abr8-82xm00mdvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 15ARP10-83K70019VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-15arp10-r5-7533hs-83k70019vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 15ARP10-83K700EQVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-15arp10-r5-7535hs-83k700eqvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 15ARP10-83K700YVVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-15arp10-r7-7735hs-83k700yvvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 16ARP10-83K80017VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-16arp10-amd-ryzen-5-7533hs-24gb-83k80017vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 16ARP10-83K80075VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-16arp10-ryzen-5-7535hs-83k80075vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 16ARP10-83K800GTVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-16arp10-ryzen-5-7535hs-83k800gtvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 16IPH11-83US002TVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-16iph11-u5-322-83us002tvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 3 16IPH11-83US002WVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-3-16iph11-u7-355-83us002wvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 5 14AKP10-83HX00ABVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-5-14akp10-ryzen-ai-5-330-83hx00abvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 5 14IPH11-83S5000DVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-5-14iph11-u5-322-83s5000dvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "IdeaPad Slim 5 15ARP10-83J3001DVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-ideapad-slim-5-oled-15arp10-83j3001dvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Inspiron 5441-5MNK1",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-inspiron-14-5441-x1p-64-100-5mnk1",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Inspiron 5441-N4O10441W1",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-inspiron-14-5441-x1p-64-100n4o10441w1",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Katana 15 HX B14WEK-027VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-katana-15hx-b14wek-027vn-i7-14650hx",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Katana 15 HX B14WEK-286VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-katana-15-hx-b14wek-286vn-i5-14450hx",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Katana 15 HX B14WFK-025VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-katana-15-hx-b14wfk-025vn-i7-14650hx",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Katana 15 HX B14WFK-267VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-katana-15-hx-b14wfk-267vn-i7-14650hx",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Katana 15 HX B14WGK-022VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-prestige-14-ai-d3mg-022vn-u7-355",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Legion 5 15IRX10-83LY00HRVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-legion-5-15irx10-i7-13650hx-83ly00hrvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "LOQ 15IRX10-83JE01AGVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-loq-15irx10-i7-13645hx-83je01agvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "LOQ 15IRX9-83DV01ALVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-loq-15irx9-i7-13650hx-83dv01alvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "LOQ Essential 15ARP10E-83S0000DVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-loq-essential-15arp10e-r5-7535hs-83s0000dvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "LOQ Essential 15ARP10E-83S0006RVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-loq-15arp10e-r7-7735hs-83s0006rvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "LOQ Essential 15ARP10E-83S000DCVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-gaming-loq-15arp10e-ryzen-7-170-83s000dcvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Modern 14 F13MG-466VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-modern-14-f13mg-466vn-i5-1334u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Modern 14 F1MG-432VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-modern-14-f1mg-432vn-core-5-120u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Modern 15 F13MG-667VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-modern-15-f13mg-667vn-i5-1334u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Modern 15 F1MG-1225VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-modern-15-f1mg-1225vn-core-5-120u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Modern 15 H AI C2HMG-220VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-modern-15-h-ai-c2hmg-220vn-ultra-7-255h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-41-R0FE (NH.QPFSV.005)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-41-r0fe-r7-7735hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-41-R0Y4 (NH.QPESV.004)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-41-r0y4-r7-7735hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-41-R732 (NH.QPESV.005)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-anv15-41-r732-r5-6600h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-41-R7CR (NH.QPESV.003)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-41-r7cr-r5-7535hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-41-R9M1 (NH.QPFSV.004)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-41-r9m1-r5-7535hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-52-59AA (NH.QZ9SV.002)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-52-59aa-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-52-59RR (NH.QZ9SV.005)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-52-59rr-core-5-210h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Nitro V ANV15-52-72BM (NH.QZ9SV.004)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-gaming-nitro-v-15-propanel-anv15-52-72bm-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 5 16-af1048TU (BZ7Q9PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-5-ai-16-af1048tu-ultra-5-225u-bz7q9pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 5 16-af1052TU (C1MN6PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-5-ai-16-af1052tu-ultra-7-255u-c1mn6pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 5 16-af1054TU (C1MN8PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-5-ai-16-af1054tu-ultra-7-255u-c1mn8pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 5 Flip 14-fp0057TU (BZ7Q6PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-5-flip-x360-14-fp0057tu-core-5-120u-bz7q6pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 5 NGAI 16-ag1068AU (BZ7T0PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-5-16-ag1068au-amd-ai-5-340-bz7t0pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 7 14-fs0032TU (C1NT8PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-7-14-fs0032tu-core-9-270h-c1nt8pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 7 Aero NGAI 13-bg1087AU (BZ7S1PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-7-aero-13-bg1087au-ryzen-ai-5-340-bz7s1pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook 7 AI 14-fr0033TU (C1MN2PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-7-14-fr0033tu-ultra-5-225u-c1mn2pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Prestige 16 AI+ C3MG-024VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-prestige-16-ai-c3mg-024vn-ux9-388h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Pro 15 Essential PV15250-VKVKD",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-pro-15-essential-pv15250-core-3-100u-vkvkd",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Stealth A16 AI+ A3XVGG-208VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-stealth-a16-ai-a3xvgg-208vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Swift Go SFG14-73-57FZ (NX.KSGSV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-swift-go-ai-oled-sfg14-73-57fz-u5-125h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Swift Go SFG14-73-75YM (NX.KSGSV.002)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-swift-go-14-ai-oled-sfg14-73-75ym-u7-155h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Swift Go SFG14-75-5264 (NX.JNBSV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-swift-go-14-ai-sfg14-75-5264-ultra-5-226v",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Swift Lite SFL14-51M-56HS (NX.J1HSV.002)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-swift-lite-14-ai-sfl14-51m-56hs-u5-125u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Swift Lite SFL14-51M-78XZ (NX.J1HSV.001)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-swift-lite-14-ai-sfl14-51m-78xz-u7-155u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Thin 15 B13UC-3247VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-thin-15-b13uc-3247vn-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "ThinkBook 16 G9 IRL-21US008FVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-thinkbook-16-g9-irl-i5-13420h-21us008fvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "TUF Gaming A15 FA506NCG-HN184W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-tuf-gaming-fa506ncg-hn184w-r7-7445hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "TUF Gaming A15 FA506NCG-HN329W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-tuf-gaming-a15-fa506ncg-hn329w-r7-8845hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "TUF Gaming A16 FA607NUG-RL129W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-tuf-gaming-fa607nug-rl129w-r7-7445hs",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "V15 G5 IRL-83HF00BYVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-v15-g5-irl-intel-core-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Vector 16 HX AI A2XWHG-010VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-vector-16-hx-ai-a2xwhg-010vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Venture A15 AI A2HMG-003VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-venture-a15-ai-a2hmg-003vn-r7-260",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Venture A16 AI+ A3HMG-017VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-venture-a16-ai-a3hmg-017vn-ryzen-ai-7-350",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VenturePro 16 AI A1VEG-003VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-venturepro-16-ai-a1veg-003vn-ultra7-155h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Victus 15-fa2456TX (D2HP1PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-gaming-victus-15-fa2456tx-i7-13620h-d2hp1pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Victus 15-fa2732TX (B85LPPA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-gaming-victus-15-fa2732tx-i5-13420h-b85lppa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 A1407CA-LY008WS",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-x1407ca-ly008w-ultra-5-225h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 A1407QA-LY114W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-a1407qa-ly114w-qualcomm-x1-26-100",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 M1405NAQ-LY010W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-m1405naq-ly010w-r5-150",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 M1405NAQ-LY011W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-m1405naq-ly011w-r7-170",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 OLED A1405ZA-KM264W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-14-oled-a1405za-km264w",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 X1404VA-EB355W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-x1404va-eb355w-core-7-150u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 X1404VA-EB509W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-x1404va-eb509w-i3-1315u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 15 M1502NAQ-BQ021W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-m1502naq-bq021w-r5-150",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 15 M1502NAQ-BQ031W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-m1502naq-bq031w-r7-170",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 15 X1504VA-BQ265W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-x1504va-bq265w-core-5-120u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 16 X1605VA-MB1826W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-x1605va-mb1826w",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 16 X1607CA-MB980W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-x1607ca-mb980w-ultra-5-225h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 16 X1607CA-MB990W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-16-x1607ca-mb990w-ultra-7-255h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook Go 14 E1404FA-EB935W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-go-14-e1404fa-eb935w-r5-40",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook Go 15 E1504FA-BQ1150W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-e1504fa-bq1150w-r5-7520u",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook Go 15 E1504FA-BQ340W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-go-15-e1504fa-bq340w-r5-40",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Vivobook Go 15 E1504FA-BQ4821W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-go-15-e1504fa-bq4821w-r5-40",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook Go 15 E1504FA-NJ454W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-e1504fa-nj454w",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook Go 15 E1504GA-BQ1141W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-go-15-e1504ga-bq1141w-i3-n305",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S14 M3407GA-SF030W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s14-m3407ga-sf030w-ryzen-ai-7-445",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S14 M3407HA-SF490W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s14-m3407ha-sf490w-r7-260",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S14 M3407KA-SF034WS",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s14-m3407ka-sf034ws-amd-ryzen-ai-5-330",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S14 S3407CA-LY095WS",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s14-s3407ca-ly095ws-ultra-5-225h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S14 S3407VA-LY146W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s3407va-ly146w-core-5-210h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S16 OLED M3607GA-SH034W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s16-m3607ga-sh034w-ryzen-ai-7-445",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook S16 S3607VA-RP056W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-s3607va-rp056w-i7-13620h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Aspire Lite AL14-45P-R7Z3 (NX.DPESV.002)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-lite-14-al14-45p-r7z3",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "VivoBook 14 M1407KA-LY849W",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/asus-vivobook-14-m1407ka-ly849w-r5-330",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "14 DC14255-DC4AI5278W1",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-14-dc14255-ryzen-ai-5-330-dc4ai5278w1",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Victus 15-fb3115AX (BX9C9PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-gaming-victus-15-fb3115ax-r7-7445hs-bx9c9pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "OmniBook X Flip 14-fm0086TU (BZ7Q0PA)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/hp-omnibook-x-flip-14-fm0086tu-ultra-5-226v-bz7q0pa",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "LOQ Essential 15IRX11-83SC003RVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-loq-e-15irx11-i5-13450hx-83sc003rvn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "V14 G5 IRL-83HD005JVN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/lenovo-v14-g5-irl-intel-core-i5-13420h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Crosshair 16 HX AI D2XWGKG-034VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-gaming-crosshair-16-hx-d2xwgkg-034vn-u7-255hx",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Creator M16 HX C14VFG-040VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-prestige-13-ai-evo-a2vmg-040vn",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Stealth 16 AI+ B3WF-007VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-stealth-16-ai-b3wf-007vn-u9-386h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Stealth 16 AI+ B3WG-008VN",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/msi-stealth-16-ai-b3wg-008vn-u9-386h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Gaming Aspire 7 A715-59G-53GZ (NH.QX6SV.00A)",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/acer-aspire-7-gaming-a715-59g-53gz-core-5-210h",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "16 Plus DB16250-X65NW7",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-16-plus-db16250-ultra-7-256v",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Inspiron 5441-71069158",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-inspiron-14-5441-x1-26-100-71069158",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    },
+    {
+      "model": "Inspiron 5440-N5440-C7U165W11IBD2",
+      "url": "https://fptshop.com.vn/may-tinh-xach-tay/dell-inspiron-5440-core-7-150u-c7u165w11ibd2",
+      "selector": [
+        "#price-product > div:nth-child(1) > span",
+        "#price-product > div > div:nth-child(1) > span"
+      ]
+    }
+  ]
+}
