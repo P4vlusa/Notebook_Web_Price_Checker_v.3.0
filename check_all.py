@@ -9,6 +9,9 @@ Cách dùng:
   python check_all.py check --limit 20           # thử 20 link đầu mỗi shop
   python check_all.py report                     # shop rẻ nhất cho từng model
   python check_all.py check --min-drop 3         # báo Telegram khi giảm từ 3%
+  python check_all.py check --browser            # link lỗi sẽ thử lại bằng trình duyệt thật
+
+Chế độ --browser cần cài thêm: pip install playwright && playwright install chromium
 
 Telegram: đặt biến môi trường TELEGRAM_BOT_TOKEN và TELEGRAM_CHAT_ID.
 Kết quả lưu ở prices.json (lịch sử giá) và prices.csv.
@@ -67,6 +70,87 @@ def load_items(agency=None, match=None, limit=None):
     return items
 
 
+NO_PRICE_MARKERS = ["ngưng kinh doanh", "ngừng kinh doanh", "hết hàng", "tạm hết", "liên hệ để biết giá", "giá liên hệ"]
+
+
+def price_from_selectors(soup, selectors):
+    for sel in selectors:
+        try:
+            el = soup.select_one(sel)
+        except Exception:
+            continue
+        if el:
+            p = parse_price(el.get_text(" ", strip=True))
+            if p and p > 0:
+                return p
+    return None
+
+
+def price_from_structured(soup, html):
+    """Dự phòng: tìm giá trong JSON-LD, thẻ meta, hoặc dữ liệu Next.js của trang."""
+    def walk(o):
+        if isinstance(o, dict):
+            for k in ("price", "lowPrice"):
+                if k in o and not isinstance(o[k], (dict, list)):
+                    p = parse_price(str(o[k]))
+                    if p and p > 1000:
+                        return p
+            for v in o.values():
+                r = walk(v)
+                if r:
+                    return r
+        elif isinstance(o, list):
+            for v in o:
+                r = walk(v)
+                if r:
+                    return r
+        return None
+
+    for tag in soup.find_all("script", {"type": "application/ld+json"}):
+        try:
+            r = walk(json.loads(tag.string or ""))
+        except Exception:
+            continue
+        if r:
+            return r
+    for m in soup.find_all("meta"):
+        key = m.get("property") or m.get("itemprop") or m.get("name") or ""
+        if key in ("product:price:amount", "og:price:amount", "price") and m.get("content"):
+            p = parse_price(m["content"])
+            if p and p > 1000:
+                return p
+    tag = soup.find("script", {"id": "__NEXT_DATA__"})
+    if tag and tag.string:
+        try:
+            return walk(json.loads(tag.string))
+        except Exception:
+            pass
+    return None
+
+
+def explain_no_price(html):
+    low = html.lower()
+    for mk in NO_PRICE_MARKERS:
+        if mk in low:
+            return f"không có giá trên trang ({mk})"
+    return None
+
+
+def extract_price(html, selectors):
+    """Trả (giá, ghi chú)."""
+    soup = BeautifulSoup(html, "html.parser")
+    p = price_from_selectors(soup, selectors)
+    if p:
+        return p, None
+    p = price_from_structured(soup, html)
+    if p:
+        return p, None
+    why = explain_no_price(html)
+    if why:
+        return None, why
+    return None, "không tìm thấy giá (trang cần trình duyệt hoặc đã đổi giao diện)"
+
+
 def fetch_one(it, session, retries=2):
     """Trả (giá, lỗi)."""
     last = "lỗi không rõ"
@@ -79,21 +163,40 @@ def fetch_one(it, session, retries=2):
                     break
                 time.sleep(1 + attempt)
                 continue
-            soup = BeautifulSoup(r.text, "html.parser")
-            for sel in it["selectors"]:
-                try:
-                    el = soup.select_one(sel)
-                except Exception:
-                    continue
-                if el:
-                    p = parse_price(el.get_text(" ", strip=True))
-                    if p and p > 0:
-                        return p, None
-            return None, "không tìm thấy giá (trang có thể cần trình duyệt hoặc đã đổi giao diện)"
+            enc = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else "utf-8"
+            return extract_price(r.content.decode(enc, errors="replace"), it["selectors"])
         except requests.RequestException as e:
             last = type(e).__name__
             time.sleep(1 + attempt)
     return None, last
+
+
+def retry_with_browser(failed):
+    """Thử lại các link lỗi bằng Chromium thật (cho trang tải giá bằng JavaScript)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("Chưa cài playwright: pip install playwright && playwright install chromium")
+        return {}
+    results = {}
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(headless=True)
+        ctx = browser.new_context(user_agent=HEADERS["User-Agent"], locale="vi-VN")
+        page = ctx.new_page()
+        for n, it in enumerate(failed, 1):
+            try:
+                page.goto(it["url"], wait_until="domcontentloaded", timeout=30000)
+                try:
+                    page.wait_for_selector(", ".join(it["selectors"][:3]), timeout=8000)
+                except Exception:
+                    page.wait_for_timeout(2500)
+                results[it["url"]] = extract_price(page.content(), it["selectors"])
+            except Exception as e:
+                results[it["url"]] = (None, f"trình duyệt lỗi: {type(e).__name__}")
+            if n % 25 == 0:
+                print(f"  ...trình duyệt {n}/{len(failed)}")
+        browser.close()
+    return results
 
 
 def load_store():
@@ -136,38 +239,55 @@ def cmd_check(a):
     store = load_store()
     print(f"Kiểm tra {len(items)} link với {a.workers} luồng...")
     now = datetime.now().isoformat(timespec="seconds")
-    drops, errors, ok = [], {}, 0
 
     def work(it):
         with requests.Session() as s:
-            return it, fetch_one(it, s)
+            res = fetch_one(it, s)
+        time.sleep(a.delay)
+        return it, res
 
+    results = []
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
-        for n, (it, (price, err)) in enumerate(ex.map(work, items), 1):
-            rec = store.setdefault(it["url"], {"agency": it["agency"], "model": it["model"], "history": []})
-            if price is None:
-                rec["last_error"] = err
-                errors.setdefault(it["agency"], []).append(err)
-            else:
-                ok += 1
-                rec.pop("last_error", None)
-                prev = rec["history"][-1]["price"] if rec["history"] else None
-                if prev and price < prev and (prev - price) / prev * 100 >= a.min_drop:
-                    pct = (prev - price) / prev * 100
-                    drops.append((pct, f"- [{it['agency']}] {it['model']}: {prev:,.0f} -> {price:,.0f} (-{pct:.1f}%)\n  {it['url']}"))
-                rec["history"].append({"time": now, "price": price})
-                rec["history"] = rec["history"][-MAX_HISTORY:]
-            rec["price"] = price if price is not None else rec.get("price")
+        for n, r in enumerate(ex.map(work, items), 1):
+            results.append(r)
             if n % 200 == 0:
                 print(f"  ...{n}/{len(items)}")
-                STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-            time.sleep(a.delay)
+
+    if a.browser:
+        failed = [it for it, (p, e) in results if p is None and not (e or "").startswith("không có giá trên trang")
+                  and not (e or "").startswith("HTTP 404")]
+        if failed:
+            print(f"Thử lại {len(failed)} link bằng trình duyệt...")
+            redo = retry_with_browser(failed)
+            results = [(it, redo.get(it["url"], res) if res[0] is None else res) for it, res in results]
+
+    drops, errors, nopr, ok = [], {}, {}, 0
+    for it, (price, err) in results:
+        rec = store.setdefault(it["url"], {"agency": it["agency"], "model": it["model"], "history": []})
+        if price is None:
+            rec["last_error"] = err
+            bucket = nopr if (err or "").startswith("không có giá trên trang") else errors
+            bucket.setdefault(it["agency"], []).append(err)
+            continue
+        ok += 1
+        rec.pop("last_error", None)
+        prev = rec["history"][-1]["price"] if rec["history"] else None
+        if prev and price < prev and (prev - price) / prev * 100 >= a.min_drop:
+            pct = (prev - price) / prev * 100
+            drops.append((pct, f"- [{it['agency']}] {it['model']}: {prev:,.0f} -> {price:,.0f} (-{pct:.1f}%)\n  {it['url']}"))
+        rec["history"].append({"time": now, "price": price})
+        rec["history"] = rec["history"][-MAX_HISTORY:]
+        rec["price"] = price
 
     STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
     write_csv(store)
     print(f"Lấy được giá: {ok}/{len(items)}. Giá giảm: {len(drops)}.")
+    for ag, errs in sorted(nopr.items()):
+        print(f"  {ag}: {len(errs)} link không có giá (ngừng bán / liên hệ / hết hàng), không phải lỗi")
     for ag, errs in sorted(errors.items()):
-        print(f"  Lỗi {ag}: {len(errs)} link (ví dụ: {errs[0]})")
+        print(f"  LỖI {ag}: {len(errs)} link (ví dụ: {errs[0]})")
+    if errors and not a.browser:
+        print("  Gợi ý: chạy lại với --browser để thử các link lỗi bằng trình duyệt thật.")
     if drops:
         drops.sort(reverse=True)
         send_chunks([d[1] for d in drops], f"Giá giảm ({len(drops)} sản phẩm):")
@@ -206,6 +326,7 @@ def main():
     c = s.add_parser("check")
     c.add_argument("--agency"); c.add_argument("--match"); c.add_argument("--limit", type=int)
     c.add_argument("--workers", type=int, default=6); c.add_argument("--delay", type=float, default=0.2)
+    c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
     c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ % này")
     c.set_defaults(f=cmd_check)
     s.add_parser("report").set_defaults(f=cmd_report)
