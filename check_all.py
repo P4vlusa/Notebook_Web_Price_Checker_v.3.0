@@ -210,7 +210,7 @@ def send_telegram(text):
         print("Chưa đặt TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, bỏ qua thông báo.")
         return False
     try:
-        r = requests.post(f"https://api.telegram.org/bot9006902652:AAGqf3980qeVIrludnZJMXMYbZkNqJaEM2w/sendMessage",
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                           data={"chat_id": chat_id, "text": text, "disable_web_page_preview": "true"}, timeout=15)
         r.raise_for_status()
         return True
