@@ -34,6 +34,7 @@ import check_all as C
 
 SOURCES = C.BASE / "sources.json"
 DEFAULT_KW = ["laptop", "macbook"]
+EXCL = ["dich-vu", "ve-sinh", "cai-dat", "lap-rap", "sua-chua", "nang-cap", "phan-mem", "balo", "tui-", "chuot", "ban-phim", "tai-nghe", "de-tan-nhiet", "phu-kien"]
 
 
 LOG = []
@@ -90,6 +91,8 @@ def looks_like_product(url, domain, prefix, ext, kws):
     if ext and not path.endswith(ext):
         return False
     low = path.lower()
+    if any(x in low for x in EXCL):
+        return False
     if kws and not any(k in low for k in kws):
         return False
     if re.search(r"/(collections?|category|danh-muc|tag|blog|tin-tuc|page)/?($|/)", low) and not ext:
@@ -232,9 +235,13 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-verify", action="store_true")
     ap.add_argument("--no-telegram", action="store_true")
+    ap.add_argument("--exclude", help="từ khoá LOẠI BỎ trong link (mặc định bỏ dịch vụ, phụ kiện), vd: dich-vu,balo")
     a = ap.parse_args()
 
     extra = json.loads(SOURCES.read_text(encoding="utf-8-sig")) if SOURCES.exists() else {}
+    if a.exclude is not None:
+        EXCL[:] = [x.strip().lower() for x in a.exclude.split(",") if x.strip()]
+    
     session = requests.Session()
     files = sorted(C.DATA_DIR.glob("*.json"))
     if a.agency:
