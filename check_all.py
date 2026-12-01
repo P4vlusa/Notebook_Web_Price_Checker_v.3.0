@@ -263,3 +263,140 @@ def retry_with_browser(failed, show=False):
     return results
 
 
+def load_store():
+    return json.loads(STORE.read_text(encoding="utf-8")) if STORE.exists() else {}
+
+
+def send_telegram(text):
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        print("Chưa đặt TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, bỏ qua thông báo.")
+        return False
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                          data={"chat_id": chat_id, "text": text, "disable_web_page_preview": "true"}, timeout=15)
+        r.raise_for_status()
+        return True
+    except requests.RequestException as e:
+        print(f"Gửi Telegram thất bại: {type(e).__name__}")
+        return False
+
+
+def send_chunks(lines, header):
+    """Telegram giới hạn ~4096 ký tự/tin, nên chia nhỏ."""
+    chunk, size = [header], len(header)
+    for ln in lines:
+        if size + len(ln) + 1 > 3800:
+            send_telegram("\n".join(chunk))
+            chunk, size = [header], len(header)
+        chunk.append(ln)
+        size += len(ln) + 1
+    if len(chunk) > 1:
+        send_telegram("\n".join(chunk))
+
+
+def cmd_check(a):
+    items = load_items(a.agency, a.match, a.limit)
+    if not items:
+        sys.exit("Không có link nào. Hãy bỏ các file JSON vào thư mục data/.")
+    store = load_store()
+    print(f"Kiểm tra {len(items)} link với {a.workers} luồng...")
+    now = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds")  # GMT+7
+
+    def work(it):
+        with requests.Session() as s:
+            res = fetch_one(it, s)
+        time.sleep(a.delay)
+        return it, res
+
+    results = []
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
+        for n, r in enumerate(ex.map(work, items), 1):
+            results.append(r)
+            if n % 200 == 0:
+                print(f"  ...{n}/{len(items)}")
+
+    if a.browser:
+        # thử lại cả link "không có giá": nhiều trang (Phong Vu...) chỉ hiện giá sau khi chạy JavaScript
+        failed = [it for it, (p, e) in results if p is None and not (e or "").startswith("HTTP 404")]
+        if failed:
+            print(f"Thử lại {len(failed)} link bằng trình duyệt...")
+            redo = retry_with_browser(failed, a.show_browser)
+            results = [(it, redo.get(it["url"], res) if res[0] is None else res) for it, res in results]
+
+    drops, errors, nopr, ok = [], {}, {}, 0
+    for it, (price, err) in results:
+        rec = store.setdefault(it["url"], {"agency": it["agency"], "model": it["model"], "history": []})
+        if price is None:
+            rec["last_error"] = err
+            bucket = nopr if (err or "").startswith("không có giá trên trang") else errors
+            bucket.setdefault(it["agency"], []).append(err)
+            continue
+        ok += 1
+        rec.pop("last_error", None)
+        prev = rec["history"][-1]["price"] if rec["history"] else None
+        if prev and price < prev and (prev - price) / prev * 100 >= a.min_drop:
+            pct = (prev - price) / prev * 100
+            drops.append((pct, f"- [{it['agency']}] {it['model']}: {prev:,.0f} -> {price:,.0f} (-{pct:.1f}%)\n  {it['url']}"))
+        rec["history"].append({"time": now, "price": price})
+        rec["history"] = rec["history"][-MAX_HISTORY:]
+        rec["price"] = price
+
+    STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_csv(store)
+    print(f"Lấy được giá: {ok}/{len(items)}. Giá giảm: {len(drops)}.")
+    for ag, errs in sorted(nopr.items()):
+        print(f"  {ag}: {len(errs)} link không có giá (ngừng bán / liên hệ / hết hàng), không phải lỗi")
+    for ag, errs in sorted(errors.items()):
+        print(f"  LỖI {ag}: {len(errs)} link (ví dụ: {errs[0]})")
+    if errors and not a.browser:
+        print("  Gợi ý: chạy lại với --browser để thử các link lỗi bằng trình duyệt thật.")
+    if drops:
+        drops.sort(reverse=True)
+        send_chunks([d[1] for d in drops], f"Giá giảm ({len(drops)} sản phẩm):")
+
+
+def write_csv(store):
+    with CSV_OUT.open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["Shop", "Model", "Giá", "Giá trước đó", "Link"])
+        for url, r in store.items():
+            h = r["history"]
+            w.writerow([r["agency"], r["model"], r.get("price") or "", h[-2]["price"] if len(h) > 1 else "", url])
+
+
+def norm(model):
+    return re.sub(r"[^a-z0-9]", "", model.lower())
+
+
+def cmd_report(_):
+    store = load_store()
+    by_model = {}
+    for url, r in store.items():
+        if r.get("price"):
+            by_model.setdefault(norm(r["model"]), []).append((r["price"], r["agency"], r["model"], url))
+    rows = [(min(v), len(v), v) for v in by_model.values() if len(v) > 1]
+    rows.sort(key=lambda x: x[0][2])
+    for best, n, v in rows:
+        worst = max(v)
+        print(f"{best[2]}: rẻ nhất {best[0]:,.0f} tại {best[1]} ({n} shop, chênh {worst[0]-best[0]:,.0f})")
+    print(f"{len(rows)} model có từ 2 shop trở lên.")
+
+
+def main():
+    p = argparse.ArgumentParser(description="Kiểm tra giá laptop hàng loạt")
+    s = p.add_subparsers(dest="cmd", required=True)
+    c = s.add_parser("check")
+    c.add_argument("--agency"); c.add_argument("--match"); c.add_argument("--limit", type=int)
+    c.add_argument("--workers", type=int, default=6); c.add_argument("--delay", type=float, default=0.2)
+    c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
+    c.add_argument("--show-browser", action="store_true", help="hiện cửa sổ trình duyệt (cho shop chặn chạy ẩn, vd. Hacom)")
+    c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ số %% này")
+    c.set_defaults(f=cmd_check)
+    s.add_parser("report").set_defaults(f=cmd_report)
+    a = p.parse_args(); a.f(a)
+
+
+if __name__ == "__main__":
+    main()
