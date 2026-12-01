@@ -93,6 +93,8 @@ def looks_like_product(url, domain, prefix, ext, kws):
     low = path.lower()
     if any(x in low for x in EXCL):
         return False
+    if re.search(r"_dm\d|ram-laptop|ram-cho-laptop|ram-desktop|ram-ddr\d|o-cung-|/(new-100-)?(ram|ssd|o-cung|gia-do|de-tan-nhiet|sac|pin|adapter|balo|tui|chuot|ban-phim|tai-nghe|loa|webcam|hub|dock|cap|man-hinh|mieng-dan|lot-chuot|bo-nho|phu-kien|usb|the-nho|bao-da|op)[-./]", low):
+        return False   # RAM/SSD/phụ kiện, trang danh mục An Phát
     if kws and not any(k in low for k in kws):
         return False
     if re.search(r"/(collections?|category|danh-muc|tag|blog|tin-tuc|page)/?($|/)", low) and not ext:
