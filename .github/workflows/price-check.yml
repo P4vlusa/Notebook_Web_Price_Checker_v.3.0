@@ -1,20 +1,18 @@
-name: Price Check
+name: Price check (online)
 
+# Chỉ check các shop KHÔNG nằm trong local_shops.json.
+# Các shop chặn IP GitHub chạy trên máy local bằng run_local.py.
 on:
   schedule:
-    # 02:00 UTC = 09:00 GMT+7, hang ngay: check gia
-    - cron: "0 2 * * *"
-    # 03:00 UTC thu 7 = 10:00 GMT+7 thu 7: tim link moi + check gia
-    - cron: "0 3 * * 6"
+    - cron: "0 2 * * *"    # 09:00 GMT+7 hằng ngày: check giá
+    - cron: "0 3 * * 6"    # 10:00 GMT+7 thứ 7: tìm link mới + check giá
   workflow_dispatch:
     inputs:
       mode:
-        description: "daily = check gia, weekly = tim link moi + check gia"
-        default: "daily"
+        description: "daily = check giá, weekly = tìm link mới + check giá"
         type: choice
-        options:
-          - daily
-          - weekly
+        options: [daily, weekly]
+        default: daily
 
 permissions:
   contents: write
@@ -24,58 +22,47 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  run:
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
-      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       TZ: Asia/Bangkok
       PYTHONIOENCODING: utf-8
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
-      - name: Cai thu vien
+      - name: Cài thư viện
         run: pip install -r requirements.txt
 
-      - name: Chon che do
-        id: mode
-        run: |
-          if [ "${{ github.event.schedule }}" = "0 3 * * 6" ] || [ "${{ github.event.inputs.mode }}" = "weekly" ]; then
-            echo "mode=weekly" >> "$GITHUB_OUTPUT"
-          else
-            echo "mode=daily" >> "$GITHUB_OUTPUT"
-          fi
+      - name: Tìm link mới (thứ 7)
+        if: github.event.schedule == '0 3 * * 6' || inputs.mode == 'weekly'
+        continue-on-error: true
+        run: python discover.py --shops online --pages 10
 
-      - name: Check gia hang ngay
-        if: steps.mode.outputs.mode == 'daily'
-        run: python update.py --skip-discover
+      - name: Check giá (shop online)
+        continue-on-error: true
+        run: python check_all.py check --shops online
 
-      - name: Tim link moi + check gia
-        if: steps.mode.outputs.mode == 'weekly'
-        run: python update.py --pages 10
-
-      - name: Xuat file CSV theo ngay (GMT+7)
+      - name: Xuất CSV (giữ dòng Local đã có)
         if: always()
         run: |
           mkdir -p results
-          python export_prices.py --out "results/$(date +%Y_%m_%d).csv"
+          git pull --rebase --autostash || true
+          python export_prices.py --shops online --merge --out "results/$(date +%Y_%m_%d).csv"
 
-      - name: Luu CSV va link moi vao repo
+      - name: Lưu kết quả vào repo
         if: always()
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
           git add -f data results
-          if git diff --cached --quiet; then
-            echo "Khong co thay doi"
-          else
-            git commit -m "Cap nhat gia $(date +'%Y_%m_%d %H:%M') GMT+7"
-            git pull --rebase origin main || true
-            git push origin HEAD:main
-          fi
+          git diff --cached --quiet && { echo "Không có thay đổi"; exit 0; }
+          git commit -m "Online price check $(date '+%Y-%m-%d %H:%M') (GMT+7)"
+          git pull --rebase --autostash
+          git push
