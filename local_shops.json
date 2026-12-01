@@ -1,4 +1,4 @@
 {
-  "_ghi_chu": "Các shop chặn IP GitHub -> chạy trên máy local (run_local.py). Thêm/bớt tên shop (đúng tên 'agency' trong data/*.json). Shop không có trong list sẽ chạy online trên GitHub.",
-  "local": ["FRT", "Mobile World", "An Khang", "Phuc Anh"]
+"_ghi_chu": "Shop chay tren may local (self-hosted runner). Them/bot ten shop (dung ten 'agency' trong data/*.json). Shop khong co trong list se chay online tren GitHub.",
+"local": ["Hacom", "Phong Vu"]
 }
