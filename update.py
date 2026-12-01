@@ -6,6 +6,7 @@
   python update.py --skip-discover  # bỏ bước tìm link mới
   python update.py --browser        # check giá thử lại link lỗi bằng trình duyệt
   python update.py --pages 10       # số trang danh mục tối đa khi tìm link mới
+  python update.py --shops online   # chỉ shop chạy online (bỏ shop trong local_shops.json)
 """
 import argparse, subprocess, sys
 from pathlib import Path
@@ -24,8 +25,10 @@ def main():
     ap.add_argument("--skip-discover", action="store_true")
     ap.add_argument("--browser", action="store_true")
     ap.add_argument("--pages", type=int, default=10)
+    ap.add_argument("--shops", choices=["all", "local", "online"], default="all",
+                    help="local = shop trong local_shops.json, online = các shop còn lại")
     a = ap.parse_args()
-    ag = ["--agency", a.agency] if a.agency else []
+    ag = (["--agency", a.agency] if a.agency else []) + ["--shops", a.shops]
 
     if not a.skip_discover:
         if run(["discover.py", "--pages", str(a.pages)] + ag) != 0:
