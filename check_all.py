@@ -40,7 +40,7 @@ MAX_HISTORY = 30
 LOCAL_FILE = BASE / "local_shops.json"   # danh sách shop chặn IP GitHub -> chạy trên máy local
 DEFAULT_LOCAL = ["FRT", "Mobile World", "An Khang", "Phuc Anh"]
 # Mode chạy ghi vào kết quả: trên GitHub Actions là Online, còn lại là Local
-RUN_MODE = "Online" if os.environ.get("GITHUB_ACTIONS") == "true" else "Local"
+RUN_MODE = "Local" if (os.environ.get("RUNNER_ENVIRONMENT") == "self-hosted" or os.environ.get("GITHUB_ACTIONS") != "true") else "Online"
 MIN_PRICE = 2_000_000   # giá laptop dưới mức này coi là đọc nhầm (quà tặng, phụ kiện, trả góp...)
 
 
