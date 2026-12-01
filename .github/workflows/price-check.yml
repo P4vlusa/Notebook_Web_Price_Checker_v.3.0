@@ -1,7 +1,10 @@
-name: Price check (online)
+name: Price check
 
-# Chỉ check các shop KHÔNG nằm trong local_shops.json.
-# Các shop chặn IP GitHub chạy trên máy local bằng run_local.py.
+# 1 lịch chạy, 1 file kết quả, 1 tin Telegram:
+#   - job "online": shop KHÔNG có trong local_shops.json, chạy trên server GitHub
+#   - job "local" : shop trong local_shops.json, chạy trên self-hosted runner (máy Windows)
+#   - job "merge" : gộp 2 phần -> results/YYYY_MM_DD.csv + Telegram
+# Self-host không bật -> job local bị bỏ qua, không phải chờ; shop local ghi "self-host offline".
 on:
   schedule:
     - cron: "0 2 * * *"    # 09:00 GMT+7 hằng ngày: check giá
@@ -21,48 +24,117 @@ concurrency:
   group: price-check
   cancel-in-progress: false
 
+env:
+  WEEKLY: ${{ github.event.schedule == '0 3 * * 6' || inputs.mode == 'weekly' }}
+  PYTHONIOENCODING: utf-8
+
 jobs:
-  check:
+  runner-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    outputs:
+      local: ${{ steps.st.outputs.local }}
+    steps:
+      - id: st
+        name: Self-hosted runner có online không?
+        env:
+          GH_TOKEN: ${{ secrets.RUNNER_STATUS_TOKEN }}
+        run: |
+          status=offline
+          if [ -n "$GH_TOKEN" ]; then
+            n=$(curl -s -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "https://api.github.com/repos/${{ github.repository }}/actions/runners" \
+                | jq '[.runners[]? | select(.status=="online")] | length')
+            [ "${n:-0}" -gt 0 ] && status=online
+          else
+            echo "Chưa có secret RUNNER_STATUS_TOKEN -> coi như self-host offline"
+          fi
+          echo "Self-host: $status"
+          echo "local=$status" >> "$GITHUB_OUTPUT"
+
+  online:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
     env:
       TZ: Asia/Bangkok
-      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tìm link mới (thứ 7)
+        if: env.WEEKLY == 'true'
+        continue-on-error: true
+        run: python discover.py --shops online --pages 10 --no-telegram
+      - name: Check giá shop online
+        continue-on-error: true
+        run: python check_all.py check --shops online --no-telegram --run-out run.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: online
+          path: |
+            run.json
+            data/*.json
+          if-no-files-found: ignore
+
+  local:
+    needs: runner-check
+    if: needs.runner-check.outputs.local == 'online'
+    runs-on: self-hosted
+    timeout-minutes: 180
+    env:
+      BROWSER_PROFILE: C:\price_checker_profile
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tìm link mới (thứ 7)
+        if: env.WEEKLY == 'true'
+        continue-on-error: true
+        run: python discover.py --shops local --pages 10 --no-telegram
+      - name: Check giá shop local
+        continue-on-error: true
+        run: python check_all.py check --shops local --browser --no-telegram --run-out run.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local
+          path: |
+            run.json
+            data/*.json
+          if-no-files-found: ignore
+
+  merge:
+    needs: [runner-check, online, local]
+    if: always()
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Bangkok
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Cài thư viện
-        run: pip install -r requirements.txt
-
-      - name: Tìm link mới (thứ 7)
-        if: github.event.schedule == '0 3 * * 6' || inputs.mode == 'weekly'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
         continue-on-error: true
-        run: python discover.py --shops online --pages 10
-
-      - name: Check giá (shop online)
-        continue-on-error: true
-        run: python check_all.py check --shops online
-
-      - name: Xuất CSV (giữ dòng Local đã có)
-        if: always()
+        with:
+          path: art
+      - name: Gộp kết quả + gửi Telegram
         run: |
-          mkdir -p results
-          git pull --rebase --autostash || true
-          python export_prices.py --shops online --merge --out "results/$(date +%Y_%m_%d).csv"
-
+          st=offline
+          [ "${{ needs.local.result }}" = "success" ] && [ -f art/local/run.json ] && st=online
+          python merge_report.py --online art/online --local art/local --local-status $st
       - name: Lưu kết quả vào repo
-        if: always()
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add -f data results
+          git add -f data/*.json results history
           git diff --cached --quiet && { echo "Không có thay đổi"; exit 0; }
-          git commit -m "Online price check $(date '+%Y-%m-%d %H:%M') (GMT+7)"
+          git commit -m "Price check $(date '+%Y-%m-%d %H:%M') (GMT+7)"
           git pull --rebase --autostash
           git push
