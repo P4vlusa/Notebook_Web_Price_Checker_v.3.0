@@ -218,7 +218,9 @@ def discover_agency(path, extra_sources, a, session):
             else:
                 notes.append(f"bỏ qua {u}: {why}")
     if added and not a.dry_run:
-        shutil.copy(path, path.with_suffix(".json.bak"))
+        bak = C.BASE / ".backup"          # bản sao lưu, để ngoài data/ cho khỏi bị đẩy lên GitHub
+        bak.mkdir(exist_ok=True)
+        shutil.copy(path, bak / (path.name + ".bak"))
         d["urls"] = items + added
         path.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
     return agency, added, notes
@@ -227,6 +229,8 @@ def discover_agency(path, extra_sources, a, session):
 def main():
     ap = argparse.ArgumentParser(description="Tự tìm link sản phẩm mới và thêm vào data/*.json")
     ap.add_argument("--agency")
+    ap.add_argument("--shops", choices=["all", "local", "online"], default="all",
+                    help="local = shop trong local_shops.json, online = các shop còn lại")
     ap.add_argument("--keyword", help="từ khoá bắt buộc trong link, vd laptop,macbook")
     ap.add_argument("--max-new", type=int, default=200)
     ap.add_argument("--pages", type=int, default=5)
@@ -241,11 +245,11 @@ def main():
     extra = json.loads(SOURCES.read_text(encoding="utf-8-sig")) if SOURCES.exists() else {}
     if a.exclude is not None:
         EXCL[:] = [x.strip().lower() for x in a.exclude.split(",") if x.strip()]
-    
     session = requests.Session()
     files = sorted(C.DATA_DIR.glob("*.json"))
     if a.agency:
         files = [f for f in files if a.agency.lower() in f.stem.lower()]
+    files = [f for f in files if C.in_group(json.loads(f.read_text(encoding="utf-8-sig")).get("agency", f.stem), a.shops)]
     if not files:
         sys.exit("Không có file trong data/")
 
