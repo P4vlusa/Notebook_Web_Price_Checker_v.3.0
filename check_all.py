@@ -11,6 +11,8 @@ Cách dùng:
   python check_all.py check --min-drop 3         # báo Telegram khi giảm từ 3%
   python check_all.py check --browser            # link lỗi sẽ thử lại bằng trình duyệt thật
   python check_all.py check --browser --show-browser   # hiện cửa sổ trình duyệt (Hacom)
+  python check_all.py check --shops local        # chỉ các shop trong local_shops.json
+  python check_all.py check --shops online       # các shop còn lại (chạy trên GitHub)
 
 Chế độ --browser cần cài thêm: pip install playwright && playwright install chromium
 
@@ -35,6 +37,10 @@ HEADERS = {
     "Accept-Language": "vi-VN,vi;q=0.9,en;q=0.8",
 }
 MAX_HISTORY = 30
+LOCAL_FILE = BASE / "local_shops.json"   # danh sách shop chặn IP GitHub -> chạy trên máy local
+DEFAULT_LOCAL = ["FRT", "Mobile World", "An Khang", "Phuc Anh"]
+# Mode chạy ghi vào kết quả: trên GitHub Actions là Online, còn lại là Local
+RUN_MODE = "Online" if os.environ.get("GITHUB_ACTIONS") == "true" else "Local"
 MIN_PRICE = 2_000_000   # giá laptop dưới mức này coi là đọc nhầm (quà tặng, phụ kiện, trả góp...)
 
 
@@ -55,12 +61,30 @@ def parse_price(text):
         return None
 
 
-def load_items(agency=None, match=None, limit=None):
+def local_shops():
+    """Đọc danh sách shop chạy local. Sửa file local_shops.json để thêm/bớt shop."""
+    if LOCAL_FILE.exists():
+        d = json.loads(LOCAL_FILE.read_text(encoding="utf-8-sig"))
+        return [x.strip() for x in d.get("local", []) if x.strip()]
+    return list(DEFAULT_LOCAL)
+
+
+def in_group(agency, shops):
+    """shops: None/'all' = tất cả, 'local' = shop trong local_shops.json, 'online' = các shop còn lại."""
+    if not shops or shops == "all":
+        return True
+    is_local = agency.strip().lower() in {x.lower() for x in local_shops()}
+    return is_local if shops == "local" else not is_local
+
+
+def load_items(agency=None, match=None, limit=None, shops=None):
     items = []
     for f in sorted(DATA_DIR.glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8-sig"))
         name = d.get("agency", f.stem)
         if agency and agency.lower() not in name.lower():
+            continue
+        if not in_group(name, shops):
             continue
         rows = d.get("urls", [])
         if match:
@@ -297,11 +321,11 @@ def send_chunks(lines, header):
 
 
 def cmd_check(a):
-    items = load_items(a.agency, a.match, a.limit)
+    items = load_items(a.agency, a.match, a.limit, a.shops)
     if not items:
         sys.exit("Không có link nào. Hãy bỏ các file JSON vào thư mục data/.")
     store = load_store()
-    print(f"Kiểm tra {len(items)} link với {a.workers} luồng...")
+    print(f"Kiểm tra {len(items)} link với {a.workers} luồng (mode: {RUN_MODE})...")
     now = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds")  # GMT+7
 
     def work(it):
@@ -328,6 +352,7 @@ def cmd_check(a):
     drops, errors, nopr, ok = [], {}, {}, 0
     for it, (price, err) in results:
         rec = store.setdefault(it["url"], {"agency": it["agency"], "model": it["model"], "history": []})
+        rec["mode"] = RUN_MODE
         if price is None:
             rec["last_error"] = err
             bucket = nopr if (err or "").startswith("không có giá trên trang") else errors
@@ -339,7 +364,7 @@ def cmd_check(a):
         if prev and price < prev and (prev - price) / prev * 100 >= a.min_drop:
             pct = (prev - price) / prev * 100
             drops.append((pct, f"- [{it['agency']}] {it['model']}: {prev:,.0f} -> {price:,.0f} (-{pct:.1f}%)\n  {it['url']}"))
-        rec["history"].append({"time": now, "price": price})
+        rec["history"].append({"time": now, "price": price, "mode": RUN_MODE})
         rec["history"] = rec["history"][-MAX_HISTORY:]
         rec["price"] = price
 
@@ -389,6 +414,8 @@ def main():
     s = p.add_subparsers(dest="cmd", required=True)
     c = s.add_parser("check")
     c.add_argument("--agency"); c.add_argument("--match"); c.add_argument("--limit", type=int)
+    c.add_argument("--shops", choices=["all", "local", "online"], default="all",
+                   help="local = shop trong local_shops.json, online = các shop còn lại")
     c.add_argument("--workers", type=int, default=6); c.add_argument("--delay", type=float, default=0.2)
     c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
     c.add_argument("--show-browser", action="store_true", help="hiện cửa sổ trình duyệt (cho shop chặn chạy ẩn, vd. Hacom)")
