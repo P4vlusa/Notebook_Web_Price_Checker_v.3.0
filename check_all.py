@@ -42,16 +42,18 @@ DEFAULT_LOCAL = ["FRT", "Mobile World", "An Khang", "Phuc Anh"]
 # Mode chạy ghi vào kết quả: trên GitHub Actions là Online, còn lại là Local
 RUN_MODE = "Local" if (os.environ.get("RUNNER_ENVIRONMENT") == "self-hosted" or os.environ.get("GITHUB_ACTIONS") != "true") else "Online"
 MIN_PRICE = 2_000_000   # giá laptop dưới mức này coi là đọc nhầm (quà tặng, phụ kiện, trả góp...)
+MAX_PRICE = 300_000_000 # trên mức này coi là đọc nhầm (dính số)
 
 
 def parse_price(text):
-    """'1.299.000đ' / '$1,299.50' -> số. Trả None nếu không có số."""
-    m = re.search(r"\d[\d.,\s]*", text or "")
+    """'1.299.000đ' / '$1,299.50' -> số. Trả None nếu không có số.
+    Chỉ lấy MỘT con số: '28.990.000₫ 17%' -> 28990000 (không dính số % phía sau)."""
+    m = re.search(r"\d{1,3}(?:(?:[.,]|\s(?=\d{3}\b))\d{3})+(?:[.,]\d{1,2}(?!\d))?|\d+(?:[.,]\d{1,2}(?!\d))?", text or "")
     if not m:
         return None
-    s = m.group().strip().replace(" ", "")
+    s = m.group().replace(" ", "")
     dec = re.search(r"[.,](\d{1,2})$", s)
-    if dec and s.count(dec.group()[0]) == 1 and (dec.group()[0] == "." and "," in s or len(dec.group(1)) == 2 or s.count(",") + s.count(".") == 1 and len(dec.group(1)) != 3):
+    if dec:
         s = re.sub(r"[.,]", "", s[:dec.start()]) + "." + dec.group(1)
     else:
         s = re.sub(r"[.,]", "", s)
@@ -108,6 +110,16 @@ GENERIC_SELECTORS = [
 ]
 
 
+# Dòng có nhãn này là số tiền tiết kiệm/quà tặng/trả góp, không phải giá bán (vd. An Phat)
+SAVING_LABEL = re.compile(r"tiết kiệm|tiet kiem|trả góp|tra gop|quà tặng|qua tang|trị giá|tri gia|giảm thêm|được giảm|góp", re.I)
+
+
+def is_saving_label(el):
+    row = el.find_parent("tr") or el.parent
+    txt = row.get_text(" ", strip=True) if row else ""
+    return len(txt) < 120 and bool(SAVING_LABEL.search(txt))
+
+
 def price_from_selectors(soup, selectors):
     for sel in list(selectors) + GENERIC_SELECTORS:
         try:
@@ -115,8 +127,10 @@ def price_from_selectors(soup, selectors):
         except Exception:
             continue
         if el:
+            if is_saving_label(el):
+                continue
             p = parse_price(el.get_text(" ", strip=True))
-            if p and p >= MIN_PRICE:
+            if p and MIN_PRICE <= p <= MAX_PRICE:
                 return p
     return None
 
@@ -136,7 +150,7 @@ def price_from_classes(soup):
         if len(txt) > 40 or not re.search(r"\d{1,3}([.,]\d{3}){2}", txt):
             continue
         p = parse_price(txt)
-        if p and p >= MIN_PRICE:
+        if p and MIN_PRICE <= p <= MAX_PRICE:
             return p
     return None
 
@@ -148,7 +162,7 @@ def price_from_structured(soup, html):
             for k in ("price", "lowPrice"):
                 if k in o and not isinstance(o[k], (dict, list)):
                     p = parse_price(str(o[k]))
-                    if p and p >= MIN_PRICE:
+                    if p and MIN_PRICE <= p <= MAX_PRICE:
                         return p
             for v in o.values():
                 r = walk(v)
@@ -172,7 +186,7 @@ def price_from_structured(soup, html):
         key = m.get("property") or m.get("itemprop") or m.get("name") or ""
         if key in ("product:price:amount", "og:price:amount", "price") and m.get("content"):
             p = parse_price(m["content"])
-            if p and p >= MIN_PRICE:
+            if p and MIN_PRICE <= p <= MAX_PRICE:
                 return p
     tag = soup.find("script", {"id": "__NEXT_DATA__"})
     if tag and tag.string:
