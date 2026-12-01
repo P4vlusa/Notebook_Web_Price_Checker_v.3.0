@@ -1,3 +1,4 @@
 __pycache__/
 products.json
 .venv/
+.browser_profile/
