@@ -212,9 +212,60 @@ def explain_no_price(html):
     return None
 
 
+# Sản phẩm ngừng kinh doanh / hết hàng: web vẫn để giá cũ nhưng không bán -> không tính là có giá
+STOP_TEXT = re.compile(r"ng[ừư]ng kinh doanh|ng[ừư]ng s[ảa]n xu[ấa]t|kh[ôo]ng c[òo]n kinh doanh|ng[ừư]ng b[áa]n", re.I)
+OOS_TEXT = re.compile(r"h[ếe]t h[àa]ng|t[ạa]m h[ếe]t|h[àa]ng s[ắa]p v[ềe]|kh[ôo]ng c[òo]n h[àa]ng", re.I)
+
+
+def stock_status(soup, selectors):
+    """Trả 'ngừng kinh doanh' / 'hết hàng' / None, chỉ xét vùng sản phẩm chính."""
+    # 1) Dữ liệu cấu trúc schema.org
+    for tag in soup.find_all("script", {"type": "application/ld+json"}):
+        t = (tag.string or "")
+        if re.search(r'"@type"\s*:\s*"Product"', t):
+            if re.search(r"schema\.org/Discontinued", t, re.I):
+                return "ngừng kinh doanh"
+            if re.search(r"schema\.org/(OutOfStock|SoldOut)", t, re.I):
+                return "hết hàng"
+    for m in soup.select('[itemprop="availability"]'):
+        v = (m.get("href") or m.get("content") or "")
+        if "Discontinued" in v:
+            return "ngừng kinh doanh"
+        if "OutOfStock" in v or "SoldOut" in v:
+            return "hết hàng"
+    # 2) Chữ quanh ô giá / tên sản phẩm (không quét cả trang để tránh dính sản phẩm liên quan, bộ lọc)
+    anchors = []
+    for sel in list(selectors) + GENERIC_SELECTORS + ["h1"]:
+        try:
+            el = soup.select_one(sel)
+        except Exception:
+            el = None
+        if el:
+            anchors.append(el)
+    for el in anchors:
+        box = el
+        for _ in range(5):
+            if box.parent is None or len(box.parent.get_text(" ", strip=True)) > 1500:
+                break
+            box = box.parent
+        txt = box.get_text(" ", strip=True)
+        if STOP_TEXT.search(txt):
+            return "ngừng kinh doanh"
+        if OOS_TEXT.search(txt):
+            return "hết hàng"
+    # 3) Thông báo rõ ràng trên trang (bỏ script/style)
+    for b in soup.select(".out-of-stock, .outofstock, .product-stop, .stop-business, .ngung-kinh-doanh"):
+        if STOP_TEXT.search(b.get_text(" ", strip=True)):
+            return "ngừng kinh doanh"
+    return None
+
+
 def extract_price(html, selectors):
     """Trả (giá, ghi chú)."""
     soup = BeautifulSoup(html, "html.parser")
+    st = stock_status(soup, selectors)
+    if st:
+        return None, f"không có giá trên trang ({st})"
     p, state = price_from_selectors(soup, selectors)
     if p:
         return p, None
