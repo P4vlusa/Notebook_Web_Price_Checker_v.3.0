@@ -60,7 +60,7 @@ def main():
     a = ap.parse_args()
 
     now = datetime.now(TZ)
-    out = C.BASE / (a.out or f"results/{now:%Y_%m_%d}.csv")
+    out = C.BASE / (a.out or f"results/{now:%Y_%m_%d_%H%M}.csv")
     out.parent.mkdir(parents=True, exist_ok=True)
     hist = load_json(HIST, {})
     meta = hist.setdefault("_meta", {})
@@ -84,7 +84,8 @@ def main():
                      int(round(price)) if price else "", r["url"], r.get("mode", ""), res])
         if price:
             prev = hist.get(r["url"], {}).get("price")
-            if prev and abs(price - prev) >= 1:
+                # bỏ qua thay đổi bất thường (giá cũ đọc nhầm, lệch > 3 lần)
+            if prev and abs(price - prev) >= 1 and prev <= C.MAX_PRICE and 1/3 <= price / prev <= 3:
                 changes.append((r["agency"], r["model"], prev, price, r["url"]))
             hist[r["url"]] = {"agency": r["agency"], "model": r["model"], "price": price,
                               "time": r["time"], "mode": r.get("mode", "")}
