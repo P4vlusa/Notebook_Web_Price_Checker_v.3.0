@@ -2160,6 +2160,1478 @@
         "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
         "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
       ]
+    },
+    {
+      "model": "Laptop Giá Rẻ Chính Hãng Chỉ Từ 10 Triệu. BH Đến 36 Tháng",
+      "url": "https://laptop88.vn/laptop-moi.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Asus Chính Hãng, Giá Rẻ Nhất TT Chỉ Từ 8 Triệu",
+      "url": "https://laptop88.vn/laptop-asus.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Vivobook 14, 15, 16 Chính Hãng Rẻ Hơn TT Đến 3Tr",
+      "url": "https://laptop88.vn/laptop-asus-vivobook.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus TUF Gaming Chính Hãng Từ 20Tr, Bền, Đẹp, Khỏe",
+      "url": "https://laptop88.vn/laptop-asus-tuf.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Expertbook Chính Hãng 100% Từ 14Tr | Voucher Đến 5Tr",
+      "url": "https://laptop88.vn/laptop-asus-expertbook.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ROG Strix | Zephyrus - Đỉnh Cao Gaming [Sẵn Hàng]",
+      "url": "https://laptop88.vn/laptop-asus-rog.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Gaming V16 Mới Chính Hãng, Mỏng Nhẹ, Khỏe",
+      "url": "https://laptop88.vn/laptop-asus-gaming-v16",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Zenbook 14 -15",
+      "url": "https://laptop88.vn/laptop-asus-zenbook.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Asus Core i3 Mới, Giá Rẻ Nhất Thị Trường",
+      "url": "https://laptop88.vn/laptop-asus-core-i3.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Asus core i5 Chất Lượng, Giá Rẻ",
+      "url": "https://laptop88.vn/laptop-asus-core-i5.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Asus core i7 – những lưu ý cần biết trước khi mua",
+      "url": "https://laptop88.vn/laptop-asus-core-i7.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Dell Mới 100% Giá Rẻ Chỉ Từ 13 Triệu",
+      "url": "https://laptop88.vn/laptop-dell.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro Chính Hãng, Giá Rẻ Từ 13 Triệu",
+      "url": "https://laptop88.vn/laptop-dell-vostro.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Pro Chính Hãng Mới 2025 - 2026 | Giá Rẻ Chỉ Từ 13Tr",
+      "url": "https://laptop88.vn/laptop-dell-pro",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Inspiron Mới Chính Hãng, Đủ Mọi Mẫu Mã, Chỉ Từ 14 Triệu",
+      "url": "https://laptop88.vn/laptop-dell-inspiron.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Dell Core i3 MỚI GIÁ RẺ NHẤT TT, ĐỦ MỌI MẪU MÃ",
+      "url": "https://laptop88.vn/laptop-dell-core-i3.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Dell Core i5 đời cao, giá tốt nhất chỉ từ 13.xxx",
+      "url": "https://laptop88.vn/laptop-dell-core-i5.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Dell Core i7 Chất Lượng, Giá Rẻ Nhất Thị Trường",
+      "url": "https://laptop88.vn/laptop-dell-core-i7.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Latitude Chính Hãng, Giá Rẻ Nhất Thị Trường, Đủ Mẫu Mã",
+      "url": "https://laptop88.vn/laptop-dell-latitude.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo Ideapad Mới Chính Hãng Từ 16 Triệu Siêu Bền, Khỏe",
+      "url": "https://laptop88.vn/laptop-lenovo-ideapad.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Legion 5 | Legion Pro Chính Hãng, Giá Cực Tốt",
+      "url": "https://laptop88.vn/laptop-lenovo-legion.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga CHÍNH HÃNG, Giá Rẻ Hơn TT Đến 3Tr",
+      "url": "https://laptop88.vn/laptop-lenovo-yoga.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkpad Siêu Bền - Gọn Nhẹ - Khỏe - Giá Rẻ Hơn TT",
+      "url": "https://laptop88.vn/laptop-lenovo-thinkpad.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Core i3 giá rẻ chỉ từ 8 triệu siêu bền bỉ",
+      "url": "https://laptop88.vn/laptop-lenovo-core-i3.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Core i5 rẻ nhất chỉ 13 triệu",
+      "url": "https://laptop88.vn/laptop-lenovo-core-i5.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Core i7 đời cao rẻ nhất chỉ từ 11 triệu",
+      "url": "https://laptop88.vn/laptop-lenovo-core-i7.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "MacBook | Laptop Apple Chính Hãng, Đủ Mẫu HOT, Rẻ Hơn TT",
+      "url": "https://laptop88.vn/macbook-moi-100.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Neo Chính Hãng, Đủ Mẫu Mã, Đang Có Sale Shock!",
+      "url": "https://laptop88.vn/macbook-neo",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Air Chính Hãng 100%, Đủ Mẫu Mã, Giá Rẻ Hơn TT",
+      "url": "https://laptop88.vn/macbook-air.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Pro Chính Hãng, Siêu Khỏe, Bền, Sang, Giá Tốt",
+      "url": "https://laptop88.vn/macbook-pro.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "HP VICTUS 15 | 16 Mới Chính Hãng Rẻ Hơn TT Đến 5Tr",
+      "url": "https://laptop88.vn/laptop-hp-victus.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "HP Omnibook AI Siêu Sang - Siêu Bền | Chính Hãng Giá Tốt",
+      "url": "https://laptop88.vn/laptop-hp-omnibook",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop HP Core i5 giá cực rẻ chỉ từ 6 triệu, mẫu mã đa dạng",
+      "url": "https://laptop88.vn/laptop-hp-core-i5.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop HP core i7 Chính Hãng, Giá Rẻ",
+      "url": "https://laptop88.vn/laptop-hp-core-i7.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Acer Aspire Mới Chính Hãng Chỉ Từ 14Tr, Đẹp, Bền, Khỏe",
+      "url": "https://laptop88.vn/laptop-acer-aspire.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Acer Nitro 5 Cấu Hình Cao, Tản Mát, Giá Cực Tốt",
+      "url": "https://laptop88.vn/laptop-acer-nitro.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Acer Swift",
+      "url": "https://laptop88.vn/laptop-acer-swift.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Acer Predator đời mới chỉ từ 23 triệu không đâu rẻ hơn",
+      "url": "https://laptop88.vn/laptop-acer-predator.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Acer Core i5 chính hãng, giá tốt nhất thị trường",
+      "url": "https://laptop88.vn/laptop-acer-core-i5.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Acer Core i7",
+      "url": "https://laptop88.vn/laptop-acer-core-i7.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop MSI Mới Chính Hãng, Hiệu Năng Vượt Tầm Giá",
+      "url": "https://laptop88.vn/laptop-msi.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "MSI Modern 14 | 15 Chính Hãng, Giá Từ 15Tr, Đang Sale Lớn",
+      "url": "https://laptop88.vn/laptop-msi-modern.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Gigabyte CHÍNH HÃNG Bền - Khỏe - Mát - Giá Cực Tốt",
+      "url": "https://laptop88.vn/laptop-gigabyte.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Samsung GalaxyBook: 5 tính năng ưu việt khiến bạn “đứng ngồi không yên”",
+      "url": "https://laptop88.vn/laptop-samsung-galaxy.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Sinh Viên",
+      "url": "https://laptop88.vn/laptop-sinh-vien-van-phong.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Gaming CHÍNH HÃNG GIÁ TỐT - Mạnh, Mượt Mát, Màn Đẹp",
+      "url": "https://laptop88.vn/laptop-gaming.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Mỏng Nhẹ Cao Cấp 100% Chính Hãng, Giá Tốt Nhất Thị Trường",
+      "url": "https://laptop88.vn/laptop-mong-nhe-cao-cap.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Workstation",
+      "url": "https://laptop88.vn/laptop-do-hoa.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Màn Đẹp 100%sRGB | 100%DCI-P3 | 72%NTSC | 2K, 3K...",
+      "url": "https://laptop88.vn/laptop-man-dep",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop pin trâu",
+      "url": "https://laptop88.vn/laptop-pin-trau",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop AI Mới 2025 Giá Tốt Chỉ Từ 15 Triệu",
+      "url": "https://laptop88.vn/laptop-ai",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Top những chiếc laptop 10 triệu siêu bền, ổn định",
+      "url": "https://laptop88.vn/laptop-10-trieu.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "List laptop 15 triệu màn cực đẹp, cấu hình đời mới cực khỏe",
+      "url": "https://laptop88.vn/laptop-15-trieu.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop 20 triệu HOT nhất 2023: Cấu hình khỏe, màn đẹp, bền bỉ!",
+      "url": "https://laptop88.vn/laptop-20-trieu.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop văn phòng 30 triệu sẽ có những gì?",
+      "url": "https://laptop88.vn/laptop-30-trieu.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop trên 30 triệu",
+      "url": "https://laptop88.vn/laptop-tren-30-trieu",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Ổ cứng SSD chính hãng, giá cực rẻ, bảo hành chính hãng lên đến 36 tháng",
+      "url": "https://laptop88.vn/o-cung-laptop.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Ram Laptop chính hãng, chất lượng tốt, giá rẻ, bảo hành lên đến 36 tháng",
+      "url": "https://laptop88.vn/ram-laptop.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo LOQ 15IRH11E 83Y9003VVN hơn 25 triệu mà RAM chỉ 8GB, có đáng mua?",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-loq-15irh11e-83y9003vvn-intel-core-5-205h-8gb-ssd-512gb-rtx-3050-6gb-153-inch-full-hd-165hz-win-11-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell 15 DC15250 i5: Trang bị tính năng cảm ứng tiện lợi, cáu hình ổn định",
+      "url": "https://laptop88.vn/new-100-laptop-dell-15-dc15250-5315blk-intel-core-i5-1334u-512gb-156-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 16IWC11 83RS001NVN: Chip Core 5 320 đời mới, sẵn Win 11 bản quyền",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-16iwc11-83rs001nvn-intel-core-5-320-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "HP 15 Màn Cảm Ứng. Hiệu Năng Ổn Định. Nâng Cấp Tốt",
+      "url": "https://laptop88.vn/new-100-laptop-hp-15-fd2050wm-ultra-5-225u-8gb-512gb-156-full-hd-touch",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo IdeaPad Slim 3 14AHP10 83K9004RVN - AMD Ryzen 7 155 | 8GB | SSD 512GB | 14 Inch WUXGA | Win 11 Home",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-14ahp10-83k9004rvn-amd-ryzen-7-155-8gb-ssd-512gb-14-inch-wuxga-win-11-home-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "ASUS TUF Gaming A15 FA506NCG",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-a15-fa506ncg-hn390w-ryzen-7-155-16gb-512gb-rtx-3050-156inch-fhd-144hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 14AHP10 83K9004QVN: Chip đời mới xử lý tốt mọi việc - Build máy cứng cáp, chắc chắn",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-14ahp10-83k9004qvn-amd-ryzen-5-125-8gb-ssd-512gb-14-inch-wuxga-win-11-home-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1403CVAY-516D4",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1403cvay-516d4-50w-core-5-210h-16gb-512gb-14-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell 15 DC15250 Core 3: LAPTOP GIÁ RẺ",
+      "url": "https://laptop88.vn/new-100-laptop-dell-15-dc15250-intel-core-3-100u-156-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Gaming Nitro ProPanel ANV16-I12-53VH NH.U8QSV.001 - Intel Core 5 205H | 16GB | SSD 512GB | RTX 3050 4GB | 16 Inch WUXGA 165Hz | Win 11",
+      "url": "https://laptop88.vn/new-100-laptop-acer-gaming-nitro-propanel-anv16-i12-53vh-nhu8qsv001-intel-core-5-205h-16gb-ssd-512gb-rtx-3050-4gb-16-inch-wuxga-165hz-win-11-den",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN: Core 5 320 khỏe, Sẵn Windows 11 bản quyền",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-14iwc11-83rq002pvn-intel-core-5-320-8gb-512gb-14-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Latitude 5420 i5 Bền bỉ - Dùng Cực Sướng",
+      "url": "https://laptop88.vn/laptop-cu-dell-latitude-5420-intel-core-i5-1145g7-14-inch-full-hd.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 16AHP10 83KB005YVN: Sẵn Win 11 + Office, chip đời mới",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-16ahp10-83kb005yvn-amd-ryzen-5-125-8gb-ssd-512gb-16-inch-wuxga-60hz-win-11-home-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop HP Victus 15-FA2452TX D44VLPA - Intel Core i5-13420H | RTX 3050 6GB",
+      "url": "https://laptop88.vn/new-100-laptop-hp-victus-15-fa2452tx-d44vlpa-intel-core-i5-13420h-rtx-3050-6gb-156-inch-full-hd-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Pro PV 15250 Essential: Laptop Dell 2026 RẺ NHẤT từ 10 triệu",
+      "url": "https://laptop88.vn/new-100-laptop-dell-pro-pv-15250-essential-intel-core-3-100u-ssd-512gb-156-inch-120hz-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo LOQ 15AHP11 83TN0040VN - Ryzen 7 250 | 16GB | 512GB | RTX 5050 | 15.3\" WUXGA 165Hz",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-loq-15ahp11-83tn0040vn-ryzen-7-250-16gb-512gb-rtx-5050-153-wuxga-165hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 14IWC11 83RQ00D6VN: Ultrabook mỏng nhẹ, đẹp, có sẵn Win + Office",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-14iwc11-83rq00d6vn-intel-core-5-315-8gb-512gb-14-inch-wuxga-win-11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Acer Gaming Aspire 7 Core 5 210H Cực Rẻ, Vỏ Kim Loại Bền Bỉ",
+      "url": "https://laptop88.vn/new-100-laptop-acer-gaming-aspire-7-a715-59g-59rd-core-5-210h-16gb-512gb-rtx-3050-156-inch-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo LOQ 15IRX9",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-loq-15irx9-83dv01mcvn-intel-i7-14650hx-16gb-512gb-rtx-4050",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Neo A18 Pro 256GB - CHÍNH HÃNG RẺ NHẤT TT Chỉ Từ 16T",
+      "url": "https://laptop88.vn/new-100-macbook-neo-2026-chip-a18-pro-6-core-cpu-5-core-gpu-ram-8gb-ssd-256gb-13-inch-liquid-retina",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Aspire Lite 14-48P-R015 NX.X1ZSV.001 - AMD Ryzen 3 3200U | 8GB | SSD 256GB | 14 Inch Full HD 60Hz | Win 11",
+      "url": "https://laptop88.vn/new-100-laptop-acer-aspire-lite-14-48p-r015-nxx1zsv001-amd-ryzen-3-3200u-8gb-ssd-256gb-14-inch-full-hd-60hz-win-11-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo ThinkBook 14 Gen 9 IPL-21UX0019VA - Intel Core Ultra 5 325 | 16GB | SSD 512GB | 14.0 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkbook-14-gen-9-ipl-21ux0019va-intel-core-ultra-5-325-16gb-ssd-512gb-140-inch-wuxga-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus ExpertBook P1 P1503CVAY-308D4256-50W - Intel Core 3 100 | 8GB | 256GB",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1503cvay-308d4256-50w-intel-core-3-100-8gb-256gb-156-inch-fullhd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop ASUS Vivobook 14 X1404MA-EB219W - Core 5 320 | 8GB | 512GB | 14 Inch FHD",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-14-x1404ma-eb219w",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 5 14IPH11 83S5000DVN: Ultra 5 322, vỏ full kim loại, màn OLED, 100% DCI",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-5-14iph11-83s5000dvn-ultra-5-322-16gb-512gb-14-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Zenbook S 14 UX5406AA-SU348W - Ultra 9 386H | 16GB | 512GB | 14 inch 3K 120Hz",
+      "url": "https://laptop88.vn/new-100-laptop-asus-zenbook-s-14-ux5406aa-su438w-u9-386h-14-inch-3k-120hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad E16 Gen 3 21SR002UVN: Ultra 7 255H, Sẵn Win bản quyền",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e16-gen-3-21sr002uvn-intel-ultra-7-255h-16gb-512gb-16-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "MSI Modern 14 H1M 2026 Chip Core 7 Khỏe, Mỏng Đẹp, Pin Trâu",
+      "url": "https://laptop88.vn/new-100-laptop-msi-modern-14-h1m-014vn-core-7-150u-16gb-512gb-14-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Gaming V16 V3607VJ-TK189W - Core 5 210H | RTX 3050 6GB",
+      "url": "https://laptop88.vn/new-100-laptop-asus-gaming-v16-v3607vj-tk189w-core-5-210h-rtx-3050-6gb-16-inch-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkpad T14 Gen 1: Chip R5 Pro 4650U, RAM 16GB khỏe bền",
+      "url": "https://laptop88.vn/moi-99-full-box-laptop-lenovo-thinkpad-t14-gen-1-amd-ryzen-5-pro-4625u-14-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Gaming V16 V3607VU-TK416W - Core 5 210H | 16GB | 512GB | RTX 4050 6GB",
+      "url": "https://laptop88.vn/new-100-laptop-asus-gaming-v16-v3607vu-rp343w-core-5-210h-rtx-4050-6gb-16-inch-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus VivoBook 15 X1504MA BQ1348W - Intel Core 5 320 | 8GB | SSD 512GB | 15.6 Inch Full HD 60Hz | Win 11 Home",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-15-x1504ma-bq1348w-intel-core-5-320-8gb-ssd-512gb-156-inch-full-hd-60hz-win-11-home-xanh",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Gaming Aspire 7 A715-59G-59RD - Core 5 210H | 16GB | 512GB | RTX 4050",
+      "url": "https://laptop88.vn/new-100-laptop-acer-gaming-aspire-7-a715-59g-53rh-core-5-210h-16gb-512gb-rtx-4050-156-inch-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "ThinkPad E14 GEN 7 21SX00BNVN: Ultra 5 135H khỏe tiết kiệm điện",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e14-gen-7-21sx00bnvn-ultra-5-135h-16gb-512gb-140inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Vivobook GO 14 GIÁ TỐT: Sang đẹp - khỏe mượt",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-go-14-e1404fa-eb935w-amd-ryzen-5-7520u-16gb-14-inch-full-hd.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo V14 G5 IRL 83HD003DVA: Core 7 240H Khỏe",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-v14-g5-irl-83hd003dva-intel-core-7-240h-16gb-512gb-14-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Air M5 16GB: Cao cấp, mỏng nhẹ - Chip M5 khỏe",
+      "url": "https://laptop88.vn/new-100-macbook-air-m5-10-core-cpu-8-core-gpu-ram-16gb-ssd-512gb-136-inch-liquid-retina",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Gigabyte Eagle Mới 2026 Ryzen 5, RTX 3050, 100%sRGB",
+      "url": "https://laptop88.vn/new-100-laptop-gaming-gigabyte-eagle-gl6j-eagle-9ljr2vnf93sh-ryzen-5-7533hs-16gb-512gb-rtx-3050-16-fhd-165hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Neo A18 Pro 512GB CHÍNH HÃNG RẺ NHẤT TT Từ 18TR",
+      "url": "https://laptop88.vn/new-100-macbook-neo-2026-chip-a18-pro-6-core-cpu-5-core-gpu-ram-8gb-ssd-512gb-13-inch-liquid-retina",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Gaming Gigabyte A16 EVHS3VN893SH - Ultra 9 185H | 16GB | 512GB | RTX 5060 | 16.0\" FHD+ 165Hz",
+      "url": "https://laptop88.vn/new-100-laptop-gaming-gigabyte-a16-evhs3vn893sh-ultra-9-185h-16gb-512gb-rtx-5060-160-fhd-165hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Aspire Lite 15 AL15-410P-R1W8 NX.X0RSV.001 - Ryzen 5 3500U | 8GB | 512GB | 15.6 inch FHD",
+      "url": "https://laptop88.vn/new-100-laptop-acer-aspire-lite-15-al15-410p-r1w8-nxx0rsv001-ryzen-5-3500u-8gb-512gb-156-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 - Ryzen 5 3500U | 8GB | 512GB | 14 inch FHD",
+      "url": "https://laptop88.vn/new-100-laptop-acer-aspire-lite-14-al14-47p-r0tr-nxx0psv002-ryzen-5-3500u-8gb-512gb-14-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop MSI Venture A14 AI+ A3HMG-004VN | Ryzen AI 5 340 | AMD Radeon Graphics",
+      "url": "https://laptop88.vn/new-100-laptop-msi-venture-a14-ai-a3hmg-004vn-ryzen-ai-5-340-amd-radeon-graphics-14-inch-2-8k-oled-120hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Acer Nitro V ANV15-41",
+      "url": "https://laptop88.vn/new-100-laptop-gaming-acer-nitro-v-anv15-41-r732-nhqpesv005-ryzen-5-6600h-16gb-512gb-rtx-4050-156-inch-full-hd-165hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Vivobook 14 X1404MA-EB027W: Sang mỏng - chip mới 2026",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-14-x1404ma-eb027w-core-3-304-8gb-512gb-14-inch-fhd-win11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Swift Air 14 SFA14-I31-54A2 NX.W4HSV.001 - Core 5 320 | 12GB | 512GB | 14 inch WUXGA 120Hz",
+      "url": "https://laptop88.vn/new-100-laptop-acer-swift-air-14-sfa14-i31-54a2-nxw4hsv001-core-5-320-12gb-512gb-14-inch-wuxga-120hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop ASUS Vivobook 16 X1607CA-MB387W - Intel Core Ultra 5 225H | 16GB DDR5 | 512GB | 16 inch Full HD+",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-16-x1607ca-mb387w-intel-core-ultra-5-225h-16gb-ddr5-512gb-16-inch-full-hd-win11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P3 P3606CCAP",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p3-p3606ccap-u516w-intel-ultra-5-225h-16gb-512gb-16-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1403CVAY-716D4",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1403cvay-716d4-50w-core-7-240h-16gb-512gb-14-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Vivobook 14 X1404MA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-14-x1404ma-eb028w-core-5-320-16gb-512gb-14-inch-fhd-win11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad E14 Gen 7 Mỏng Nhẹ Bền Khỏe, SSD 1TB",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e14-gen-7-21sx002pva-core-ultra-5-225h-16gb-1tb-14-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Zenbook 14 UX3405CA: Chip Ultra 9-285H, 3K, 100% DCI-P3",
+      "url": "https://laptop88.vn/new-100-laptop-asus-zenbook-14-oled-ux3405ca-st1531w-intel-core-ultra-9-285h-14-inch-3k-oled",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo ThinkBook 16 G9 IRL 21US008FVN - Intel Core i5-13420H | 16GB | 512GB | 16 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkbook-16-g9-irl-21us008fvn-intel-core-i5-13420h-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad E14 Gen 7 Ultra 5 226V Chính Hãng Giá Tốt",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e14-gen-7-intel-core-ultra-5-226v-16gb-512gb-14-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo Ideapad Slim 5 14AGP11 83S1006RVN: Ryzen AI 7 445, màn OLED, 100% DCI",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-5-14agp11-83s1006rvn-amd-ryzen-ai-7-445-16gb-512gb-14-inch-wuxga-oled-100dci-p3",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo Ideapad Slim 5 14AKP10 83HX00F5VN: Ryzen AI 5 330, màn OLED 100%DCI",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-5-14akp10-83hx00f5vn-ryzen-ai-5-330-16gb-512gb-14-inch-wuxga-oled-100dci-p3",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P3 P3406CCAP",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p3-p3406ccap-u516w-intel-ultra-5-225h-16gb-512gb-14-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad E16 Gen 3 21SR002HVA: Bền vô địch, dùng cực sướng, không lỗi vặt",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e16-gen-3-21sr002sva-core-ultra-5-225h-16gb-1tb-16-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus TUF A16 FA608UMI-TU162W: Ryzen 7 260 + RTX 5060 cực khỏe",
+      "url": "https://laptop88.vn/new-100-laptop-laptop-asus-tuf-gaming-a16-fa608umi-tu162w",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 5 14IPH11 83S5004FVN: Ultra 7 355 đời mới, màn OLED 100% DCI",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-5-14iph11-83s5004fvn-ultra-7-355-16gb-512gb-14-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop ASUS Vivobook 15 X1504MA-BQ632W - Core 5 320U | 8GB | 512GB | 15.6 Inch FHD",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-15-x1504ma-bq632w-win11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad E16 Gen 3 21SR002JVA: Intel Ultra 5 225U, màn lớn 16inch",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e16-gen-3-21sr002jva-intel-ultra-5-225u-16gb-512gb-16-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Zenbook 14 UX3405CA: Chip Ultra 5 225H, Màn OLED 3K, 100% DCI",
+      "url": "https://laptop88.vn/new-100-laptop-asus-zenbook-14-oled-ux3405ca-pz187ws-intel-core-ultra-5-225h-16gb-14-inch-3k-oled-100-dci-p3",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Vivobook S14 S3407AA-SF945W - Intel Ultra 7 325 | 16GB | 512GB | 14 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-s14-s3407aa-sf945w-intel-ultra-7-325-16gb-512gb-14-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P5 P5405CAA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p5-p5405caa-nz0223w-intel-ultra-7-356h-16gb-512gb-14-inch-wqxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop ASUS TUF Gaming A16 FA607NUQ-RL007W - Ryzen 7 170 | 16GB | 512GB | RTX 4050 6GB | 16inch WUXGA 144Hz",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-a16-fa607nuq-rl007w-ryzen-7-170-16gb-512gb-rtx-4050-6gb-16inch-wuxga-144hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Vivobook S14 S3407AA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-s14-s3407aa-sf032w-intel-ultra-7-355-16gb-512gb-14-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P3 P3606CCAP",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p3-p3606ccap-u716w-intel-ultra-7-255v-16gb-512gb-16-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Pro 14 M5: Apple M5 khỏe GIÁ RẺ NHẤT THỊ TRƯỜNG",
+      "url": "https://laptop88.vn/new-100-macbook-pro-14-m5-10-core-cpu-10-core-gpu-ram-16gb-ssd-512gb-142-inch-liquid-retina-xdr",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "ASUS TUF Gaming A16 Chip R7 260, RTX 5050, Màn 100% sRGB, 144Hz",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-a16-fa608uhi-tu121w",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Vivobook S16 S3607AA-SH042W - Intel Ultra 7 325 | 16GB | 512GB | 16 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-s16-s3607aa-sh042w-intel-ultra-5-325-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad 5 2-in",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-5-2-in-1-14iph11-83ug005svn-ultra-5-322-16gb-512gb-14-inch-wuxga-cam-ung-win-11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Macbook Air 15 M5 MDV94SA/A - 10 Core CPU | 10 Core GPU | RAM 16GB | SSD 512GB | 15.3 Inch Liquid Retina",
+      "url": "https://laptop88.vn/new-100-macbook-air-15-m5-mdv94saa-10-core-cpu-10-core-gpu-ram-16gb-ssd-512gb-153-inch-liquid-retina-silver",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Macbook Air M5 24GB: Sang đẹp - Chip M5 mới nhất cực khỏe",
+      "url": "https://laptop88.vn/new-100-macbook-air-m5-10-core-cpu-10-core-gpu-ram-24gb-ssd-1tb-136-inch-liquid-retina",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus TUF Gaming F16 FX607VJR-TU328W - Intel Core 7 230H | 16GB | 512GB | RTX 3050",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-f16-fx607vjr-tu328w-intel-core-7-230h-16gb-512gb-rtx-3050-16-inch-wuxga-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus TUF F16 FX610JH TU009W - Intel Core i7 14650HX | RAM 16GB | SSD 512GB | RTX 5050 8GB",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-f16-fx610jh-tu009w-intel-core-i7-14650hx-ram-16gb-ssd-512gb-rtx-5050-8gb-16-inch-full-hd-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus TUF F16 FX610JH TU008W - Intel Core i5 14450HX | RAM 16GB | SSD 512GB | RTX 5050 8GB",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-f16-fx610jh-tu008w-intel-core-i5-14450hx-ram-16gb-ssd-512gb-rtx-5050-8gb-16-inch-full-hd-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop ASUS TUF Gaming F16 FX610JM-TU004W- Intel Core i7 14650HX | 16GB | 512GB | RTX 5060 | 16 inch WUXGA 144Hz",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-f16-fx610jm-tu004w-intel-core-i7-14650hx-16gb-512gb-rtx-5060-16-inch-wuxga-144hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo Yoga 7 2in1 Cao Cấp Mỏng Nhẹ. Màn Cảm Ứng Kèm Bút.",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-yoga-7-2-in-1-14iph11-83tc002kvn-intel-core-ultra-5-322-16gb-512gb-14-inch-wuxga-oled-touch",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus TUF Gaming A14 FA401EA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-a14-fa401ea-rg041w-ryzen-ai-max-392-32gb-512tb-amd-radeon-8060s-14-inch-wqxga-165hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Macbook Air M5 MDHF4SA/A - 10 Core CPU | 10 Core GPU | RAM 16GB | SSD 1TB | 13.6 Inch Liquid Retina",
+      "url": "https://laptop88.vn/new-100-macbook-air-m5-mdhf4saa-10-core-cpu-10-core-gpu-ram-16gb-ssd-1tb-136-inch-liquid-retina-midnight",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo IdeaPad 5 2-in-1 14IPH11 83UG005RVN - Ultra 7 355 | 16GB | 512GB | 14 Inch WUXGA Cảm Ứng | Win 11",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-5-2-in-1-14iph11-83ug005rvn-ultra-7-355-16gb-512gb-14-inch-wuxga-cam-ung-win-11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Zenbook 14 OLED UX3405CA-ST630W - Ultra 7 255H | 16GB | 512GB",
+      "url": "https://laptop88.vn/new-100-laptop-asus-zenbook-14-oled-ux3405ca-pz368ws-ultra-7-255h-16gb-14-inch-3k-oled",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] RAM Laptop 8GB DDR4 3200MHz ES08G4S3200AU Exascend Essential",
+      "url": "https://laptop88.vn/new-100-ram-laptop-8gb-ddr4-3200mhz-es08g4s3200au-exascend-essential",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "RAM DDR5: Giá rẻ, Hiệu suất hàng đầu đa nhiệm cực nhanh mượt",
+      "url": "https://laptop88.vn/ram-laptop-ddr5-8gb-crucial-bus-4800mhz-hang-chinh-hang.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "RAM Kingston 8GB Tốc độ vượt trội - Tiết kiệm điện năng",
+      "url": "https://laptop88.vn/ram-laptop-ddr4-kingston-8gb-bus-3200mhz.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] RAM Laptop 16GB DDR4 3200MHz SSTC SSTC-3200C22",
+      "url": "https://laptop88.vn/new-100-ram-laptop-16gb-ddr4-3200mhz-sstc-sstc-3200c22-s16gtzx",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus ROG Zephyrus G14 GA403GM SY201W - AMD Ryzen AI 9 465 | 32GB | SSD 512GB | RTX 5060 8GB | 14 Inch 3K OLED 120Hz | Win 11",
+      "url": "https://laptop88.vn/new-100-laptop-asus-rog-zephyrus-g14-ga403gm-sy201w-amd-ryzen-ai-9-465-32gb-ssd-512gb-rtx-5060-8gb-14-inch-3k-oled-120hz-win-11-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] RAM Laptop 8GB DDR4 3200MHz D4 SSTC-3200C22",
+      "url": "https://laptop88.vn/new-100-ram-laptop-8gb-ddr4-3200mhz-d4-sstc",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] RAM Laptop 16GB Lexar LD4AS016G",
+      "url": "https://laptop88.vn/new-100-ram-laptop-16gb-lexar-ld4as016g-b3200gsst-bus-3200mhz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad 5 2-in",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-5-2-in-1-14iph11-83ug0027vn-ultra-7-355-16gb-512gb-14-inch-wuxga-cam-ung-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1503CVAY-308D4256",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1503cvay-308d4256-63ws-intel-core-3-100-8gb-256gb-156-inch-fullhd-win-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1403CVAY-308D4256",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1403cvay-308d4256-50w-core-3-100u-8gb-256gb-14-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "ASUS ExpertBook P1 P1403CVAY-508D4256",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1403cvay-508d4256-50w-core-5-210h-8gb-256gb-14-inch-fhd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "MSI Modern 15: Laptop Văn Phòng Bền Bỉ, RAM Max 64GB",
+      "url": "https://laptop88.vn/new-100-laptop-msi-modern-15-f1mg-1225vn-intel-core-5-120-16gb-512gb-156-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Aspire Lite 14 AL14-45P-R7Z3 - NX.DPESV.002 - Ryzen 3 5400U | 8GB | 512GB",
+      "url": "https://laptop88.vn/new-100-laptop-acer-aspire-lite-14-al14-45p-r7z3-nxdpesv002-ryzen-3-5400u-8gb-512gb-14-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Thunderobot T-Book 15A TB15A-R33200UHF8G512GVN - AMD Ryzen 3 3200U | 8GB | SSD 512GB | 15.6 Inch Full HD 60Hz | Win 11 Pro",
+      "url": "https://laptop88.vn/new-100-laptop-thunderobot-t-book-15a-tb15a-r33200uhf8g512gvn-amd-ryzen-3-3200u-8gb-ssd-512gb-156-inch-full-hd-60hz-win-11-pro-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Thunderobot T-Book 15N TB15N-I713620HF16G512GVN - Intel Core i7 13620H | 16GB | SSD 512GB | 15.6 Inch Full HD 60Hz | Win 11 Pro",
+      "url": "https://laptop88.vn/new-100-laptop-thunderobot-t-book-15n-tb15n-i713620hf16g512gvn-intel-core-i7-13620h-16gb-ssd-512gb-156-inch-full-hd-60hz-win-11-pro-bac",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Thunderobot T-Book 15N TB15N-I513420HF60L160VN - Intel Core i5 13420H | 16GB | SSD 512GB | 15.6 Inch Full HD 60Hz | Win 11 Pro",
+      "url": "https://laptop88.vn/new-100-laptop-thunderobot-t-book-15n-tb15n-i513420hf60l160vn-intel-core-i5-13420h-16gb-ssd-512gb-156-inch-full-hd-60hz-win-11-pro-bac",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus Vivobook 15 X1504MA BQ1347W - Intel Core 3 304 | 8GB | SSD 512GB | 15.6 Inch Full HD 60Hz | Win 11",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-15-x1504ma-bq1347w-intel-core-3-304-8gb-ssd-512gb-156-inch-full-hd-60hz-win-11-xanh",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus ExpertBook P1 P1403CVAY-508D4-50W - Intel Core 5 210H | 8GB | SSD 512GB | 14 Inch Full HD | Win 11 Home",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1403cvay-508d4-50w-intel-core-5-210h-8gb-ssd-512gb-14-inch-full-hd-win-11-home-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Thunderobot Aibook 14 Air R78745H16G512GQVN - AMD Ryzen 7 8745HS | 16GB | SSD 512GB | 14 Inch QHD 120Hz | Win 11 Pro",
+      "url": "https://laptop88.vn/new-100-laptop-thunderobot-aibook-14-air-r78745h16g512gqvn-amd-ryzen-7-8745hs-16gb-ssd-512gb-14-inch-qhd-120hz-win-11-pro-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Acer Aspire Lite 15 AL15-53P-56EC NX.DG3SV.002 - Intel Core 5 120U | 16GB | SSD 512GB | 15.6 Inch Full HD 60Hz | Win 11",
+      "url": "https://laptop88.vn/new-100-laptop-acer-aspire-lite-15-al15-53p-56ec-nxdg3sv002-intel-core-5-120u-16gb-ssd-512gb-156-inch-full-hd-60hz-win-11-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 14IWC11 83RQ00DAVN: Chip Core 7 350 đời mới, nâng cấp tốt, sẵn Win 11 + Office",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-14iwc11-83rq00davn-intel-core-7-350-16gb-ssd-512gb-14-inch-wuxga-win-11-home-xam",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop cũ Lenovo IdeaPad 5 2-in-1 14IPH11 - Ultra 5 322 | 16GB | 512GB | 14 Inch WUXGA Cảm Ứng",
+      "url": "https://laptop88.vn/laptop-cu-lenovo-ideapad-5-2-in-1-14iph11-ultra-5-322-16gb-512gb-14-inch-wuxga-cam-ung-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "ASUS VivoBook Go 14 E1404FA-EB1941W: Gọn đẹp - Chip đời mới",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-go-14-e1404fa-eb1941w-ryzen-5-40-8gb-512gb-14-inch-full-hd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "ASUS VivoBook Go 15 E1504FA-BQ5963W: Chip đời mới - Màn 15.6 inch",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-go-15-e1504fa-bq5963w-ryzen-5-40-8gb-512gb-156-inch-full-hd-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1403CVAY-716D4",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1403cvay-716d4-63ws-core-7-240h-16gb-512gb-14inch-fhd-win-11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1503CVAY-516D4",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1503cvay-516d4-63ws-core-5-210h-16gb-512gb-156inch-fhd-win-11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1503CVAY-716D4",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1503cvay-716d4-63ws-core-7-240h-16gb-512gb-156inch-fhd-win-11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo Yoga Pro 7 15ASH11 83W5000SVN - Ryzen Ai Max+ 388 | 32GB | 512GB | RTX 5050 | 15.3 WQXGA OLED 165Hz | Win11",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-yoga-pro-7-15ash11-83w5000svn-ryzen-ai-max-388-32gb-512gb-153-wqxga-oled-165hz-win11-office",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Gaming Acer Nitro ProPanel ANV16-72-71T9 NH.QUNSV.001 - Core 7 240H | 16GB | 512GB | RTX 5060 | 16 inch FHD+ 180Hz",
+      "url": "https://laptop88.vn/new-100-laptop-gaming-acer-nitro-propanel-anv16-72-71t9-nhqunsv001-core-7-240h-16gb-512gb-rtx-5060-16-inch-fhd-180hz-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad T14 Gen 6 21QHS61E00: Chip Ultra 5 236V tiết kiệm điện, dùng bền 10 năm",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-t14-gen-6-21qhs61e00-ultra-5-236v-16gb-512gb-14-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo ThinkPad X13 Gen 6 21RK00AQVA - Ultra 7 255H | 16GB | 512GB",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-x13-gen-6-21rk00aqva-ultra-7-255h-16gb-512gb-133-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo Thinkbook 14 G9 IRL 21UY008PVA - Intel Core 7 240H | 16GB | 512GB",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkbook-14-g9-irl-21uy008pva-intel-core-7-240h-16gb-512gb-14inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Asus TUF Gaming F16 FX607VJR-TU320W - Intel Core 5 205H | 16GB | 512GB | RTX 3050",
+      "url": "https://laptop88.vn/new-100-laptop-asus-tuf-gaming-f16-fx607vjr-tu320w-intel-core-5-205h-16gb-512gb-rtx-3050-16-inch-wuxga-144hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1503CVAY-508D4256",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1503cvay-508d4256-50w-intel-core-5-210h-8gb-256gb-156-inch-fullhd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus ExpertBook P1 P1503CVAY-716D4",
+      "url": "https://laptop88.vn/new-100-laptop-asus-expertbook-p1-p1503cvay-716d4-50w-intel-core-7-240h-16gb-512gb-156-inch-fullhd-1",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo IdeaPad Slim 3 14IWC11 83RQ00DBVN: Vỏ kim loại sang, nâng cấp tốt",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-14iwc11-83rq00dbvn-intel-core-i3-304-8gb-512gb-14-inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop ASUS Vivobook 15 X1504MA-BQ633W - Core 7 350 | 8GB | 512GB | 15.6 Inch FHD",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-15-x1504ma-bq633w-core-7-350-8gb-512gb-156-inch-fhd-win11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad T14s Gen 6 21QX00LGVA: Chip Ultra 5 228V, RAM 32GB đa nhiệm mượt",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-t14s-gen-6-21qx00lgva-ultra-5-228v-32gb-512gb-140inch-wuxga",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Asus Vivobook S16 S3607AA",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-s16-s3607aa-sh043w-intel-ultra-7-355-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo IdeaPad Slim 3 16IPH11 83US002WVN - Ultra 7 355 | 16GB | 512GB | 16 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-16iph11-83us002wvn-ultra-7-355-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo IdeaPad Slim 3 16IPH11 83US003YVN - Ultra 7 355 | 16GB | 512GB | 16 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-16iph11-83us003yvn-ultra-7-355-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Lenovo IdeaPad Slim 3 16IPH11 83US0040VN - Ultra 5 322 | 16GB | 512GB | 16 Inch WUXGA",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-ideapad-slim-3-16iph11-83us0040vn-ultra-5-322-16gb-512gb-16-inch-wuxga-win-11",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Macbook Pro 14 M5 - 10 Core CPU | 10 Core GPU | RAM 16GB | SSD 1TB | 14.2 Inch Liquid Retina XDR (MDE14SA/A",
+      "url": "https://laptop88.vn/new-100-macbook-pro-14-m5-10-core-cpu-10-core-gpu-ram-16gb-ssd-1tb-142-inch-liquid-retina-xdr-mde14saa-mde54saa",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
     }
   ]
 }

@@ -4806,6 +4806,1086 @@
         "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
         "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
       ]
+    },
+    {
+      "model": "Laptop Acer Aspire 7 | Hiệu năng mạnh, giảm đến 5 triệu",
+      "url": "https://cellphones.com.vn/laptop/acer/aspire/aspire-7.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook Air cũ giá rẻ | Trả góp 0%, 0Đ trả trước, phụ phí",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-air.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Swift 14",
+      "url": "https://cellphones.com.vn/laptop/acer/swift/swift-14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Gaming V16 | Laptop gaming giá tốt, cấu hình mạn",
+      "url": "https://cellphones.com.vn/laptop/asus/gaming/v16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Rog Flow | Laptop gaming thiết kế 2 trong 1 bền bỉ",
+      "url": "https://cellphones.com.vn/laptop/asus/rog/flow.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Rog Zephyrus G14 | Laptop Gaming mạnh, giảm đến 2Tr",
+      "url": "https://cellphones.com.vn/laptop/asus/rog/zephyrus/g14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop i3 giá rẻ | Laptop core i3 giảm sâu đến 4.500.000",
+      "url": "https://cellphones.com.vn/laptop/core-i3.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Gigabyte Aero",
+      "url": "https://cellphones.com.vn/laptop/gigabyte/aero.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP Dragonfly | Laptop nhỏ gọn, thiết kế tinh tế, giá rẻ",
+      "url": "https://cellphones.com.vn/laptop/hp/dragonfly.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP EliteBook X",
+      "url": "https://cellphones.com.vn/laptop/hp/elitebook/elitebook-x.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Thinkbook (14, 15) | Giá rẻ, giảm đến 3 triệu",
+      "url": "https://cellphones.com.vn/laptop/lenovo/thinkbook.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkbook 16 | Thiết kế tinh tế, hiệu năng mạnh",
+      "url": "https://cellphones.com.vn/laptop/lenovo/thinkbook/thinkbook-16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkpad E16 | Trả góp 0%, giảm thêm 5% cho HSSV",
+      "url": "https://cellphones.com.vn/laptop/lenovo/thinkpad/thinkpad-e16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkpad X9 | Hiệu năng mạnh mẽ, giảm đến 4 triệu",
+      "url": "https://cellphones.com.vn/laptop/lenovo/thinkpad/x9-series.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook Pro M4 Max",
+      "url": "https://cellphones.com.vn/laptop/mac/macbook-pro/macbook-pro-m4-max.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MSI Modern 15 | Thiết kế sang trọng, giảm đến 2 triệu",
+      "url": "https://cellphones.com.vn/laptop/msi/modern/modern-15.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Máy tính bàn Apple iMac M4, M3, M1 | Giá cực tốt 12/2026",
+      "url": "https://cellphones.com.vn/laptop/mac/imac.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook M4 | Giá rẻ, trả góp 0%, giảm thêm 3% cho sinh viên",
+      "url": "https://cellphones.com.vn/laptop/mac/m4-series.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook Air | Chính hãng, thu cũ lên đời giá tốt 12/2026",
+      "url": "https://cellphones.com.vn/laptop/mac/macbook-air.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook Pro chính hãng - Giá rẻ, lên đời trợ giá 2 triệu",
+      "url": "https://cellphones.com.vn/laptop/mac/macbook-pro.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook Pro M5 Max | Giá tốt, trả góp 0%, giảm đến 2 Triệu",
+      "url": "https://cellphones.com.vn/laptop/mac/macbook-pro/macbook-pro-m5-max.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Legion cũ | Mạnh mẽ, trả góp 0%, giảm đến 10 triệu",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/lenovo/legion.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Surface cũ | Laptop Microsoft Surface cũ giá rẻ, uy tín",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/surface.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MacBook Air M5 cũ",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-air/m5.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop cũ giá rẻ, uy tín, trả góp 0%, giảm đến 10 triệu",
+      "url": "https://cellphones.com.vn/hang-cu/laptop.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Dell cũ | Máy tính xách tay Dell cũ cấu hình cao",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/dell.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Dell Inspiron cũ",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/dell/inspiron.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Dell Vostro cũ",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/dell/vostro.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Gigabyte cũ | Hàng bền, giá tốt, bảo hành 12 tháng",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/gigabyte.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Ideapad cũ | Máy đẹp, bền bỉ, giá tốt, trả góp 0%",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/lenovo/ideapad.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo LOQ cũ | Mạnh mẽ, bền bỉ, uy tín, giảm đến 6 triệu",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/lenovo/loq.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Samsung cũ",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/samsung.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MacBook Air M1 cũ",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-air/m1.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MacBook Air M2 cũ",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-air/m2.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MacBook Air M4 cũ",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-air/m4.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MacBook Neo cũ | Bền đẹp, giá tiết kiệm, giảm đến 2 triệu",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-neo-cu.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Acer cũ | Đẹp như mới, tiết kiệm đến 10 triệu đồng",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/acer.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Asus cũ | Máy tính xách tay Asus cũ giá rẻ ưu đãi tốt",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/asus.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Gaming cũ | Cấu hình khủng, tiết kiệm đến 11.000.000đ",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/gaming.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop HP cũ | Máy tính xách tay HP cũ giá rẻ, cấu hình mạnh",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/hp.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop LG Gram cũ | Máy tính xách tay LG Gram cũ giá rẻ",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/lg.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop MSI cũ | Máy tính xách tay MSI cũ giá rẻ, trả góp 0%",
+      "url": "https://cellphones.com.vn/hang-cu/laptop/msi.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Macbook Pro cũ giá rẻ | Đầy đủ VAT, Trợ giá đến 2 triệu",
+      "url": "https://cellphones.com.vn/hang-cu/mac/macbook-pro.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop | Máy tính xách tay giá rẻ, trả góp 0%, giảm 15 triệu",
+      "url": "https://cellphones.com.vn/laptop.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Zenbook A14",
+      "url": "https://cellphones.com.vn/laptop/asus/zenbook/zenbook-a14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Rog | Laptop Rog gaming cao cấp, giảm sâu đến 21%",
+      "url": "https://cellphones.com.vn/laptop/asus/rog.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Rog Zephyrus | Laptop gaming mỏng nhẹ, ưu đãi hấp dẫn",
+      "url": "https://cellphones.com.vn/laptop/asus/rog/zephyrus.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Tuf Gaming A16",
+      "url": "https://cellphones.com.vn/laptop/asus/tuf/a16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Vivobook Go | Laptop mỏng nhẹ, giá rẻ, giảm đến 1 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/vivobook/vivobook-go.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Vivobook Go 15 | Laptop mỏng nhẹ, bền bỉ, giảm 1tr",
+      "url": "https://cellphones.com.vn/laptop/asus/vivobook/vivobook-go/go-15.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Zenbook S 16",
+      "url": "https://cellphones.com.vn/laptop/asus/zenbook/zenbook-s-16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop i9 cấu hình khủng | Trả góp 0%, tiết kiệm 11.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/core-i9.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Dell | Máy tính Dell (core i5 - i7) giá rẻ, giảm 6Tr",
+      "url": "https://cellphones.com.vn/laptop/dell.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Dell 16 | Màn hình mượt mà, hiệu năng vượt trội",
+      "url": "https://cellphones.com.vn/laptop/dell/dell-16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Gigabyte chính hãng | Gigabyte giá rẻ, thu củ đổi mới",
+      "url": "https://cellphones.com.vn/laptop/gigabyte.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Legion 5 | Laptop Gaming hiệu năng mạnh, giảm 4Tr",
+      "url": "https://cellphones.com.vn/laptop/lenovo/legion/legion-5.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo LOQ 15 | Giảm đến 7 triệu, trả góp 0% 12 tháng",
+      "url": "https://cellphones.com.vn/laptop/lenovo/loq/loq-15.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo V14 | Laptop giá rẻ, giảm đến 1 triệu, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/lenovo/v-series/lenovo-v14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga | Chính hãng, tiết kiệm đến 7.000.000Đ",
+      "url": "https://cellphones.com.vn/laptop/lenovo/yoga.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop MSI Prestige 14 - 15 | Giá rẻ, hỗ trợ trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/msi/prestige.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MSI Prestige 13 | Laptop AI hiệu năng mạnh, giảm đến 2Tr",
+      "url": "https://cellphones.com.vn/laptop/msi/prestige/prestige-13.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "MSI Prestige 14 | Mỏng nhẹ, cao cấp, sang trọng, giá hấp dẫn",
+      "url": "https://cellphones.com.vn/laptop/msi/prestige/prestige-14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Microsoft Surface (Pro | Laptop | Go) - Giá rẻ, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/surface.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Acer (i5, i7, i3) | Mạnh mẽ, giảm đến 6.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/acer.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Aspire Lite 15 | mỏng nhẹ, giảm đến 3Tr, tặng balo",
+      "url": "https://cellphones.com.vn/laptop/acer/aspire/lite-15.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Aspire Lite 16 | Giảm đến 1tr, tặng Balo cho HSSV",
+      "url": "https://cellphones.com.vn/laptop/acer/aspire/lite-16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Nitro Lite 16 | Laptop Gaming mạnh, giảm đến 3 triệu",
+      "url": "https://cellphones.com.vn/laptop/acer/nitro/lite-16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Nitro Propanel | Laptop gaming giá tốt, giảm đến 6tr",
+      "url": "https://cellphones.com.vn/laptop/acer/nitro/propanel.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Predator Helios Neo 16",
+      "url": "https://cellphones.com.vn/laptop/acer/predator/helios-neo-16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Acer Swift 3 - 5 | Mỏng nhẹ, giảm sâu đến 5.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/acer/swift.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Acer Swift Go 14",
+      "url": "https://cellphones.com.vn/laptop/acer/swift/swift-go-14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop AI | Tích hợp trí tuệ nhân tạo hiện đại, giá ưu đãi",
+      "url": "https://cellphones.com.vn/laptop/ai.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Acer AI",
+      "url": "https://cellphones.com.vn/laptop/ai/acer.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Asus AI",
+      "url": "https://cellphones.com.vn/laptop/ai/asus.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo AI",
+      "url": "https://cellphones.com.vn/laptop/ai/lenovo.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop MSI AI",
+      "url": "https://cellphones.com.vn/laptop/ai/msi.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Asus | Máy tính xách tay Asus (i5, i7) giảm đến 35%",
+      "url": "https://cellphones.com.vn/laptop/asus.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Expertbook | Mỏng nhẹ, giảm sâu đến 9.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/asus/expertbook.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Expertbook P1",
+      "url": "https://cellphones.com.vn/laptop/asus/expertbook/expertbook-p1.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Expertbook P3",
+      "url": "https://cellphones.com.vn/laptop/asus/expertbook/expertbook-p3.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Asus Gaming | Máy tính gaming Asus giảm đến 6 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/gaming.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus ROG Strix | Laptop cấu hình cao, giảm đến 10 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/rog/strix.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Rog Strix G16 | Laptop gaming mạnh mẽ, giảm đến 4Tr",
+      "url": "https://cellphones.com.vn/laptop/asus/rog/strix/g16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Rog Zephyrus G16",
+      "url": "https://cellphones.com.vn/laptop/asus/rog/zephyrus/g16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus TUF | Laptop TUF Gaming mạnh mẽ, giảm đến 13 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/tuf.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Asus Tuf Gaming A14 | Cấu hình mạnh, giảm đến 3 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/tuf/a14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Asus Tuf Gaming F16 | Hiệu năng cao, giảm tới 3 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/tuf/f16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Vivobook (14 - 15 - 16) | Giảm đến 7 Tr, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/asus/vivobook.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Vivobook Go 14 | Thiết kế siêu mỏng, giảm đến 1 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/vivobook/vivobook-go/go-14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Vivobook S14 | Laptop Copilot AI nhỏ gọn, giảm đến 7tr",
+      "url": "https://cellphones.com.vn/laptop/asus/vivobook/vivobook-s/s14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Vivobook S16 | Thiết kế mỏng nhẹ, giảm đến 5 triệu",
+      "url": "https://cellphones.com.vn/laptop/asus/vivobook/vivobook-s/s16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Asus Zenbook 14",
+      "url": "https://cellphones.com.vn/laptop/asus/zenbook/zenbook-14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop cảm ứng 2 in 1 giá rẻ | Màn hình nhạy, chất lượng cao",
+      "url": "https://cellphones.com.vn/laptop/cam-ung.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop i5 giá rẻ | Laptop core i5 tiết kiệm 40%, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/core-i5.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop i7 | chính hãng, cấu hình mạnh, chỉ từ 14.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/core-i7.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Dell 14 | Laptop cap cấp, tiết kiệm đến 1.8 triệu",
+      "url": "https://cellphones.com.vn/laptop/dell/dell-14.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Dell 15 | Hiệu năng mượt mà, giảm đến 6 triệu đồng",
+      "url": "https://cellphones.com.vn/laptop/dell/dell-15.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Dell 15 DC15250 | Màn hình đẹp, giá tốt, giảm đến 4 triệu",
+      "url": "https://cellphones.com.vn/laptop/dell/dell-15/dc15250.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro (i5 - i7 - i3) | Giá rẻ, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/dell/vostro.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Dell Vostro 3530 | Laptop nhỏ gọn, mỏng nhẹ giảm đến 5 triệu",
+      "url": "https://cellphones.com.vn/laptop/dell/vostro/3530.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Gaming | Laptop chơi game giá rẻ, giảm đến 9 triệu",
+      "url": "https://cellphones.com.vn/laptop/gaming.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Gigabyte A16 | Laptop Gaming giảm đến 5 triệu, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/gigabyte/a16.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Gigabyte Eagle",
+      "url": "https://cellphones.com.vn/laptop/gigabyte/eagle.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop HP core i5, i3, i7 | Máy tính xách tay HP - Giá rẻ",
+      "url": "https://cellphones.com.vn/laptop/hp.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP Compaq | Laptop chính hãng, bền bỉ, giảm đến 21%",
+      "url": "https://cellphones.com.vn/laptop/hp/compaq.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP OmniBook | Laptop AI thế hệ mới, giá rẻ, cấu hình khủng",
+      "url": "https://cellphones.com.vn/laptop/hp/omnibook.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP Omnibook 5 | Giảm đến 1 triệu, tặng thêm balo cho HSSV",
+      "url": "https://cellphones.com.vn/laptop/hp/omnibook/omnibook-5.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP Omnibook 7 | Laptop cao cấp, giảm đến 1.000.000 đồng",
+      "url": "https://cellphones.com.vn/laptop/hp/omnibook/omnibook-7.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "HP Omnibook X | Laptop AI sáng tạo, giảm đến 1.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/hp/omnibook/omnibook-x.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop HP Probook | Mỏng nhẹ, giảm sâu đến 4.000.000đ",
+      "url": "https://cellphones.com.vn/laptop/hp/probook.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop 13 inch | Thiết kế mỏng nhẹ, mạnh mẽ, giảm sốc 25%",
+      "url": "https://cellphones.com.vn/laptop/laptop-13-inch.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop 14 inch | Thiết kế nhỏ gọn, thời thượng, giá ưu đãi",
+      "url": "https://cellphones.com.vn/laptop/laptop-14-inch.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop 15.6 inch | Laptop 15 inch màn hình rộng, sắc nét",
+      "url": "https://cellphones.com.vn/laptop/laptop-15-6-inch.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop 16 inch | Thiết kế màn hình rộng, cấu hình vượt trội",
+      "url": "https://cellphones.com.vn/laptop/laptop-16-inch.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo (Core i5 - i7 - i3) | Giá rẻ, giảm đến 5 triệu",
+      "url": "https://cellphones.com.vn/laptop/lenovo.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Legion | Ideapad Gaming - Giá rẻ, trả góp 0%",
+      "url": "https://cellphones.com.vn/laptop/lenovo/gaming.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Ideapad | Giá rẻ, trả góp 0%, thu cũ đổi mới",
+      "url": "https://cellphones.com.vn/laptop/lenovo/ideapad.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Ideapad Slim 3 | Laptop mỏng nhẹ, giảm đến 5 triệu",
+      "url": "https://cellphones.com.vn/laptop/lenovo/ideapad/slim-3.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Ideapad Slim 5 | Mỏng nhẹ, giảm đến 11 triệu đồng",
+      "url": "https://cellphones.com.vn/laptop/lenovo/ideapad/slim-5.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
+    },
+    {
+      "model": "Lenovo Legion | Cấu hình mạnh, giá rẻ, giảm đến 5 triệu",
+      "url": "https://cellphones.com.vn/laptop/lenovo/legion.html",
+      "selector": [
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.smember-price-label > div.is-flex.is-align-items-center > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div.smember-price-label > div > div",
+        "#productDetailV2 > section > div.box-detail-product.columns.m-0 > div.box-detail-product__box-center.column > div.box-product-price > div.box-product-price-wrapper > div > div > div"
+      ]
     }
   ]
 }

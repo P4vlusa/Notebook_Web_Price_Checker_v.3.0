@@ -10638,6 +10638,942 @@
         "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
         "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
       ]
+    },
+    {
+      "model": "Laptop, Máy Tính Xách Tay | Tư Vấn Chọn Mua - An Phát",
+      "url": "https://www.anphatpc.com.vn/may-tinh-xach-tay-laptop.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Theo Hãng",
+      "url": "https://www.anphatpc.com.vn/laptop-theo-hang.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 2026 Giá Tốt, Bền Đẹp Giá Chỉ Từ 12 Triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-dell_dm1012.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Chính Hãng 2026 Giá Chỉ Từ 10Tr",
+      "url": "https://www.anphatpc.com.vn/laptop-hp_dm1013.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus Chính Hãng Giá Rẻ Chỉ Từ 9 Triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-asus_dm1058.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo 2026 Chính Hãng | Giá Chỉ Từ 13 Triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo_dm1059.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Máy tính Laptop Acer cấu hình mạnh mẽ - Chỉ từ 9 triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-acer_dm1060.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI | Máy Tính Xách Tay MSI Giá Tốt Nhất 2026",
+      "url": "https://www.anphatpc.com.vn/Laptop-msi_dm1065.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop - Đủ chủng loại 4GB,8GB,16GB giá tốt nhất",
+      "url": "https://www.anphatpc.com.vn/ram-laptop.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Sạc Laptop",
+      "url": "https://www.anphatpc.com.vn/sac-pin-laptop-adapter_dm1174.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Workstation",
+      "url": "https://www.anphatpc.com.vn/laptop-workstation_dm1452.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop LG Gram - Máy siêu nhẹ, màn siêu đẹp - Giá tốt nhất💖",
+      "url": "https://www.anphatpc.com.vn/laptop-may-tinh-xach-tay-lg_dm1480.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Asus Vivobook 2026 Chính Hãng | Giá Cực Tốt Chỉ Từ 9 Triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook_dm1609.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Máy Tính Xách Tay Asus Zenbook 2026 Chính Hãng",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-zenbook_dm1610.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Tư vấn mua laptop - Chọn laptop theo nhu cầu",
+      "url": "https://www.anphatpc.com.vn/tu-van-mua-laptop-chon-laptop-theo-nhu-cau_dm1611.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Sinh Viên Giá Rẻ 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-sinh-vien-gia-re_dm1612.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop văn phòng Intel, AMD Ryzen giá tốt nhất thị trường",
+      "url": "https://www.anphatpc.com.vn/laptop-van-phong-gia-re_dm1613.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Gaming, Laptop Chơi Game Chỉ Từ 23Tr",
+      "url": "https://www.anphatpc.com.vn/gaming-laptop.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Ultrabook, Laptop nhỏ gọn",
+      "url": "https://www.anphatpc.com.vn/laptop-nho-gon_dm1615.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Cảm Ứng, Laptop 2 Trong 1 - Đẳng cấp, Thuận tiện",
+      "url": "https://www.anphatpc.com.vn/laptop-cam-ung-2-trong-1_dm1616.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop pin trâu - Thời gian sử dụng lâu",
+      "url": "https://www.anphatpc.com.vn/laptop-pin-trau_dm1617.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Dell Inspiron - Laptop Giá Rẻ, Bền Bỉ Cho Học Tập Văn Phòng",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-inspiron_dm1618.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Dell Latitude | Laptop Giá Rẻ Chính Hãng Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-latitude_dm1619.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS | Máy Tính Mỏng Nhẹ - Tinh Tế - Giá Tốt",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-xps_dm1621.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad | Laptop Doanh Nhân Đẳng Cấp",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad_dm1622.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo IdeaPad 2026 - Thời trang, Hiệu năng cao",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-ideapad_dm1623.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga 2026 Chính Hãng Mới Nhất",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-yoga_dm1624.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Lenovo Legion 2026 - Laptop Gaming Đỉnh Cao Giá Cực Tốt",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-legion_dm1625.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "HP Pavilion | Laptop Văn Phòng Thời Trang Giá Rẻ Tốt Nhất",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-pavilion_dm1626.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "HP Probook | Laptop Độ Bền Cao, Bảo Mật Mạnh",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-probook_dm1627.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "HP Elitebook 2026 | Laptop Sang Trọng Hiệu Năng Cao",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-elitebook_dm1629.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Aspire Chính Hãng Giá Tốt Nhất 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-aspire_dm1630.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Acer Swift | Laptop Dành Cho Những Người Có Phong Cách",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-swift_dm1631.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Acer Nitro 5 - Laptop Gaming cấu hình khỏe giá cực tốt",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-nitro-5_dm1632.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Predator - Gaming cực đỉnh, Ngoại hình cực chất",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-predator_dm1634.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Cao Cấp",
+      "url": "https://www.anphatpc.com.vn/laptop-cao-cap_dm1635.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Envy, Spectre - Phong Cách Và Giải Trí Đỉnh Cao",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-envy_dm1656.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Gaming 2026 - Cấu Hình Khủng, Thiết Kế Bắt Mắt",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-gaming_dm1657.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell Gaming 2026 giá rẻ chính hãng, cấu hình mạnh mẽ",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-gaming_dm1672.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming 2026 chính hãng giá gốc, cấu hình mạnh mẽ",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-gaming_dm1675.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Asus ROG - TUF Hàng Mới Nhất 2026 Giá Cực Tốt",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-gaming_dm1684.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus Zenbook 14 UX433 Series",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-zenbook-14-ux433_dm1686.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkBook 2026 Giải Trí Tuyệt Vời",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkbook_dm1762.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Aspire 7 Giá Rẻ Cấu Hình Mạnh",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-aspire-7_dm1786.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Nitro V - Laptop Gaming giá rẻ nhất | An Phát",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-nitro-5_dm1787.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop LG Gram 14 inch",
+      "url": "https://www.anphatpc.com.vn/laptop-lg-gram-14-inch_dm1837.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop LG Gram 17 inch Mỏng Nhẹ Nhất Thế Giới",
+      "url": "https://www.anphatpc.com.vn/laptop-lg-gram-17-inch_dm1839.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "ASUS Expertbook 2026 | Laptop Làm Việc Chuyên Nghiệp Giá Tốt",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook_dm1899.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt đồ họa chuyên nghiệp giá rẻ nhất thị trường",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-proart_dm1900.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Lenovo 2026 - Cấu Hình Cao Giá Siêu Rẻ",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-gaming_dm1901.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dành Cho Sinh VIên Thiết Kế Đồ Họa 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-cho-sinh-vien-thiet-ke-do-hoa_dm1903.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Cho Sinh Viên Kinh Tế Tốt Nhất 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-cho-sinh-vien-kinh-te_dm1904.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop cho lập trình viên tốt nhât 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-cho-lap-trinh-vien.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop đồ họa Intel, AMD Ryzen giá tốt nhất thị trường",
+      "url": "https://www.anphatpc.com.vn/laptop-do-hoa.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Cho Người Làm Nghề Kế Toán Tốt Nhất 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-cho-ke-toan.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Cho Doanh Nhân Tốt Nhất 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-doanh-nhan.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop - Đủ chủng loại 4GB,8GB,16GB giá tốt nhất",
+      "url": "https://www.anphatpc.com.vn/ram-cho-laptop.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop NVIDIA RTX 30 Series Bảo Hành Chính Hãng 2024, Trả góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-dung-vga-geforce-rtx-30-series_dm2213.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Macbook Air giá tốt nhất thị trường - Bảo hành chính hãng",
+      "url": "https://www.anphatpc.com.vn/macbook-air_dm2217.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Macbook Pro 2026 giá tốt nhất - Giảm tới 4 triệu !",
+      "url": "https://www.anphatpc.com.vn/macbook-pro_dm2218.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop LG Gram 16 inch Mỏng Nhẹ - Hiệu Năng Cao",
+      "url": "https://www.anphatpc.com.vn/laptop-lg-gram-16-inch_dm2230.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Gigabyte 2026 chính hãng 100% | An Phát Computer",
+      "url": "https://www.anphatpc.com.vn/laptop-gigabyte_dm2267.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Gigabyte AORUS Chính Hãng Giá Tốt Nhất 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-gigabyte-aorus_dm2269.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Core i3 Chính Hãng, Giá Tốt Nhất 2026 Cho Bạn",
+      "url": "https://www.anphatpc.com.vn/laptop-core-i3_dm2286.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Core i5 Chính Hãng, Giá Tốt Nhất 2026 Cho Bạn",
+      "url": "https://www.anphatpc.com.vn/laptop-core-i5_dm2287.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Core i7 Chính Hãng, Giá Tốt Nhất 2026 Cho Bạn",
+      "url": "https://www.anphatpc.com.vn/laptop-core-i7_dm2288.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell Precision Workstation Chính Hãng Giá Tốt 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-precision-workstation_dm2289.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP OMEN, OMEN HP Bảo Hành Chính hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-omen_dm2292.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Intel Evo Chính Hãng 2026 [XEM NGAY]",
+      "url": "https://www.anphatpc.com.vn/laptop-intel-evo_dm2295.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Windows 11 Giá Tốt, Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-windows-11_dm2324.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP VICTUS Giá Tốt, Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-victus_dm2325.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo V15 2026 Bảo Mật Dữ Liệu, Mỏng Nhẹ Hơn",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-v15_dm2337.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP ZBook Chính Hãng Giá Tốt 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-zbook_dm2368.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP 14s Series Chính Hãng Giá Tốt 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-14s_dm2369.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP 240 Series Chính Hãng Giá Tốt 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-240_dm2371.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Theo Cấu Hình CPU",
+      "url": "https://www.anphatpc.com.vn/laptop-theo-cau-hinh-cpu_dm2377.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Theo Ngành Nghề",
+      "url": "https://www.anphatpc.com.vn/laptop-theo-nganh-nghe_dm2378.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Core i9 Bảo Hành Chính Hãng 2026 | Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-core-i9_dm2381.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Ryzen 3 Bảo Hành Chính Hãng 2026 | Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-ryzen-3_dm2382.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Ryzen 5 Bảo Hành Chính Hãng 2026 | Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-ryzen-5_dm2383.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Ryzen 7 Bảo Hành Chính Hãng 2026 | Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-ryzen-7_dm2384.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Ryzen 9 Bảo Hành Chính Hãng 20256 | Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-ryzen-9_dm2385.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Theo Khoảng Giá",
+      "url": "https://www.anphatpc.com.vn/laptop-theo-khoang-gia_dm2386.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dưới 10 Triệu Bảo Hành Chính Hãng 2026 | Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-duoi-10-trieu_dm2387.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Từ 15 - 20 Triệu Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-tu-15-20-trieu_dm2389.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Từ 20 - 25 Triệu Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-tu-20-25-trieu_dm2390.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Từ 25 - 30 Triệu Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-tu-25-30-trieu_dm2391.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Từ 30 - 35 Triệu Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-tu-30-35-trieu_dm2392.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Từ 35 - 40 Triệu Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-tu-35-40-trieu_dm2393.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Theo Kích Thước Màn",
+      "url": "https://www.anphatpc.com.vn/laptop-theo-kich-thuoc-man-hinh_dm2398.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Khoảng 13 inch Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-khoang-13-inch_dm2401.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Khoảng 14 inch Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-khoang-14-inch_dm2402.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Khoảng 15 inch Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-khoang-15-inch_dm2403.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Khoảng 16 inch Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-khoang-16-inch_dm2404.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Khoảng 17 inch Bảo Hành Chính Hãng 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-khoang-17-inch_dm2405.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Gaming 2026 Bảo Hành Chính Hãng |Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-gaming-msi_dm2406.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Theo Cấu Hình VGA",
+      "url": "https://www.anphatpc.com.vn/laptop-theo-cau-hinh-vga.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop RTX 3050-3050Ti Giá Tốt, Chính Hãng 2026-Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-rtx-3050.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop RTX 2050 - 2050Ti Giá Tốt, Chính Hãng 2026-Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-rtx-2050.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Ideapad 3 Chính Hãng, Giá Rẻ 2026|Trả Góp 0%",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-ideapad-3.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Từ 40 - 60 Triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-tu-40-60-trieu.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Trên 60 Triệu",
+      "url": "https://www.anphatpc.com.vn/laptop-tren-60-trieu.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "HP Phổ Thông",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-pho-thong.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP Chính Hãng Giá Tốt 2026",
+      "url": "https://www.anphatpc.com.vn/laptop-gaming-hp.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
     }
   ]
 }

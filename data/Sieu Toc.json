@@ -392,6 +392,950 @@
         "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
         "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
       ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 16GB Bus 2133MHz CL15 M471A2K43BB1",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-16gb-bus-2133mhz-cl15-m471a2k43bb1-cpbd0",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial Ballistix Sport LT 8GB DDR4 SoDIMM Bus 2666 (BLS8G4S26BFSDK)",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-ballistix-sport-lt-8gb-ddr4-sodimm-bus-2666-bls8g4s26bfsdk",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial Ballistix Sport LT 16GB DDR4 SoDIMM Bus 2666 (BLS16G4S26BFSD)",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-ballistix-sport-lt-16gb-ddr4-sodimm-bus-2666-bls16g4s26bfsd",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Adata XPG Flame DDR4 16GB Bus 2400 CL15 SO-DIMM AX4S2400316G15",
+      "url": "https://memoryzone.com.vn/ram-laptop-adata-xpg-flame-ddr4-16gb-bus-2400-cl15-so-dimm-ax4s2400316g15-sbf",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial DDR4 16GB Kit (2 x 8GB) Bus 2666 (CT2K8G4SFS8266)",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-ddr4-16gb-kit-2-x-8gb-bus-2666-ct2k8g4sfs8266",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston DDR4 16GB 2400MHz 1.2v KVR24S17D8/16",
+      "url": "https://memoryzone.com.vn/ram-laptop-kingston-ddr4-16gb-bus-2400-kvr24s17d8-16",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 32GB 2666MHz 1.2v M471A4G43MB1-CTD",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-32gb-bus-2666mhz-cl19-m471a4g43mb1-ctd",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial Basics DDR4 16GB Bus 2400MHz CL17 1.2v CB16GS2400",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-basics-ddr4-16gb-bus-2400mhz-cl17-1-2v-cb16gs2400",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial DDR4 32GB 2666MHz 1.2v CT32G4SFD8266",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-ddr4-32gb-bus-2666-ct32g4sfd8266",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 16GB 3200MHz 1.2v M471A2G43AB2-CWE",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-16gb-bus-3200mhz-m471a2k43db1-cwe",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 32GB 3200MHz 1.2v M471A4G43AB1-CWE",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-32gb-bus-3200mhz-m471a4g43ab1-cwe",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 16GB 2666MHz 1.2v M471A2K43CB1-CTD",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-16gb-bus-2666mhz-cl19-m471a2k43cb1-ctd",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Transcend JetRam JM DDR4 16GB 2666MHz 1.2v JM2666HSE",
+      "url": "https://memoryzone.com.vn/ram-laptop-transcend-16gb-jetram-jm-ddr4-2666mhz-jm2666hse-16g",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop KLEVV Standard DDR4 16GB 3200MHz 1.2v KD4AGSA8M",
+      "url": "https://memoryzone.com.vn/ram-laptop-klevv-standard-16gb-3200mhz-ddr4-kd4agsa8m-32n220a",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop KLEVV Standard DDR4 16GB 2666MHz KD4AGSA8M",
+      "url": "https://memoryzone.com.vn/ram-laptop-klevv-standard-16gb-2666mhz-ddr4-kd4agsa8m-26n190a",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Lexar DDR4 32GB 3200MHz 1.2v LD4AS032G-B3200GSST",
+      "url": "https://memoryzone.com.vn/ram-laptop-lexar-ddr4-32gb-bus-3200-sodimm-cl22-ld4as032g-b3200gsst",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 16GB 2666MHz 1.2v M471A2K43DB1-CTD",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-16gb-bus-2666mhz-cl19-m471a2k43db1-ctd",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Gói bảo hành mở rộng AppleCare Protection Plan for Macbook Pro 16 Inch S2521FE/A",
+      "url": "https://memoryzone.com.vn/goi-bao-hanh-mo-rong-applecare-protection-plan-for-macbook-pro-16-inch-s2521fe-a",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Gói bảo hành mở rộng AppleCare Protection Plan for Macbook Air S9753FE/A",
+      "url": "https://memoryzone.com.vn/goi-bao-hanh-mo-rong-applecare-protection-plan-for-macbook-air-s9753fe-a",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Gói bảo hành mở rộng AppleCare Protection Plan for Macbook Pro 13 Inch Intel SC5J2FE/A",
+      "url": "https://memoryzone.com.vn/goi-bao-hanh-mo-rong-applecare-protection-plan-for-macbook-pro-13-inch-intel-sc5j2fe-a",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Gói bảo hành mở rộng AppleCare Protection Plan for Macbook Pro 13 Inch M1 SC5T2FE/A",
+      "url": "https://memoryzone.com.vn/goi-bao-hanh-mo-rong-applecare-protection-plan-for-macbook-pro-13-inch-m1-sc5t2fe-a",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 16GB 3200MHz 1.2v M471A2K43DB1-CWE",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-16gb-3200mhz-1-2v-m471a2k43db1-cwe",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR4 32GB 3200MHz 1.2v M471A4G43BB1-CWE",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr4-32gb-3200mhz-1-2v-m471a4g43bb1-cwe",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston Fury Impact 16GB 4800MHz DDR5 KF548S38IB",
+      "url": "https://memoryzone.com.vn/ram-laptop-kingston-fury-impact-16gb-4800mhz-ddr5-kf548s38ib-16",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston Fury Impact 32GB 4800MHz DDR5 KF548S38IB",
+      "url": "https://memoryzone.com.vn/ram-laptop-kingston-fury-impact-32gb-4800mhz-ddr5-kf548s38ib-32",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "EGPU Asus ROG XG Mobile NVIDIA GeForce RTX 3080 laptop GPU 16G GDDR6 GC31S",
+      "url": "https://memoryzone.com.vn/egpu-asus-rog-xg-mobile-nvidia-geforce-rtx-3080-laptop-gpu-16g-gddr6-gc31s-046",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop KLEVV Standard DDR5 16GB 4800MHz 1.1v KD5AGSA80",
+      "url": "https://memoryzone.com.vn/ram-laptop-klevv-standard-ddr5-16gb-4800mhz-1-1v-kd5agsa80-48g4000",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Corsair Vengeance DDR5 16GB 4800MHz 1.1v CMSX16GX5M1A4800C40",
+      "url": "https://memoryzone.com.vn/ram-laptop-corsair-vengeance-ddr5-16gb-4800mhz-1-1v-cmsx16gx5m1a4800c40",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Corsair Vengeance DDR5 32GB 4800MHz 1.1v CMSX32GX5M1A4800C40",
+      "url": "https://memoryzone.com.vn/ram-laptop-corsair-vengeance-ddr5-32gb-4800mhz-1-1v-cmsx32gx5m1a4800c40",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 16-d1187TX 7C0S4PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-16-d1187tx-7c0s4pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 3425 V4R35425U100W1",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3425-v4r35425u100w1-black",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 16",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-16-e1102ax-7c139pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 15-fa0111TX 7C0R4PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-15-fa0111tx-7c0r4pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 15-fa0110TX 7C0R3PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-15-fa0110tx-7c0r3pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 16-d1193TX 7C138PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-16-d1193tx-7c138pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop CHUWI GemiBook J4125 (Celeron J4125, UHD Graphics, Ram 8GB DDR4, SSD 256GB, 13 Inch IPS QHD)",
+      "url": "https://memoryzone.com.vn/laptop-chuwi-gemibook-j4125",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 15-fa0108TX 7C0X0PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-15-fa0108tx-7c0x0pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2089TU 7C0R1PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2089tu-7c0r1pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP OMEN 16",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-omen-16-n0086ax-7c0t5pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP OMEN 16-n0087AX 7C0T7PA (Ryzen 7 6800H, RTX 3060 6GB, Ram 16GB DDR5, SSD 1TB, 16.1 Inch IPS 165Hz QHD 100% DCI",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-omen-16-n0087ax-7c0t7pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP OMEN 16",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-omen-16-n0085ax-7c144pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo IdeaPad 1 15AMN7 82VG0022VN (Ryzen 5 7520U, Radeon 610M graphics, Ram 8GB DDR5, 512GB SSD, 15.6'' FHD)",
+      "url": "https://memoryzone.com.vn/laptop-lenovo-ideapad-1-15amn7-82vg0022vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming HP VICTUS 16-d1185TX 7C0S3PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-hp-victus-16-d1185tx-7c0s3pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3420 L3420I5SSDFB (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3420-l3420i5ssdfb",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop SK Hynix DDR5 32GB 5600MHz 1.1v HMCG88AGBSA095N",
+      "url": "https://memoryzone.com.vn/ram-laptop-sk-hynix-ddr5-32gb-5600mhz-1-1v-hmcg88agbsa095n",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Envy x360 13-bf0112TU 7C0N9PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-envy-x360-13-bf0112tu-7c0n9pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Envy x360 13-bf0090TU 76B13PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-hp-envy-x360-13-bf0090tu-76b13pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2084TU 7C0Q6PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2084tu-7c0q6pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2083TU 7C0W9PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2083tu-7c0w9pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP 14s-dq5100TU 7C0Q0PA (i5-1235U, Iris Xe Graphics, Ram 8GB DDR4, SSD 256GB, 14 Inch Micro",
+      "url": "https://memoryzone.com.vn/laptop-hp-14s-dq5100tu-7c0q0pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3520 70280538 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3520-70280538",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3520 70280540 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3520-70280540",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3420 L3420I5SSDF512B (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3420-l3420i5ssdf512b",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5430 L5430I714U (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5430-l5430i714u",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5430 L5430I714U-512 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5430-l5430i714u-512",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Inspiron 16 5620 N6I7009W1 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-inspiron-16-5620-n6i7009w1",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming MSI Katana 15 B13VFK-676VN (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-msi-katana-15-b13vfk-676vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop MSI Modern 15 B13M-297VN (i7",
+      "url": "https://memoryzone.com.vn/laptop-msi-modern-15-b13m-297vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2081TU 7C0Q4PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2081tu-7c0q4pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop MSI Prestige 16 Studio A13VE-214VN (i7",
+      "url": "https://memoryzone.com.vn/laptop-msi-prestige-16-studio-a13ve-214vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook 14 OLED A1405VA-KM095W (i5-13500H, Iris Xe Graphics, Ram 16GB DDR4, SSD 512GB, 14 Inch OLED 2.8K 90Hz DCI",
+      "url": "https://memoryzone.com.vn/laptop-asus-vivobook-14-oled-a1405va-km095w",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Asus ROG Strix G16 G614JU-N3135W (i5",
+      "url": "https://memoryzone.com.vn/laptop-gaming-asus-rog-strix-g16-g614ju-n3135w",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2088TU 7C0R0PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2088tu-7c0r0pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR5 32GB 4800MHz 1.1v M425R4GA3BB0-CQK0D",
+      "url": "https://memoryzone.com.vn/ram-laptop-samsung-ddr5-32gb-4800mhz-1-1v-m425r4ga3bb0-cqk0d",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Inspiron 15 3530 N3530-i3U085W11BLU (i3",
+      "url": "https://memoryzone.com.vn/laptop-dell-inspiron-15-3530-n3530-i3u085w11blu",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Inspiron 14 5430 N5430-i5P165W11SLD2 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-inspiron-14-5430-n5430-i5p165w11sld2",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 5630 i5P085W11GRU (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-5630-i5p085w11gru",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Dell G15 5530 i7H165W11GR4050 (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-dell-g15-5530-i7h165w11gr4050",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Dell G15 5530 i7H165W11GR4060 (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-dell-g15-5530-i7h165w11gr4060",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook 15 X1504VA-NJ069W (i3",
+      "url": "https://memoryzone.com.vn/laptop-asus-vivobook-15-x1504va-nj069w",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkBook 14s G2 ITL 20VA003NVN (i5",
+      "url": "https://memoryzone.com.vn/laptop-lenovo-thinkbook-14s-g2-itl-20va003nvn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga 7 14ACN6 82N7008VVN (Ryzen 7 5800U, AMD Radeon Graphics, Ram 8GB, SSD 512GB, 14 Inch IPS FHD Touchscreen, Bút cảm ứng)",
+      "url": "https://memoryzone.com.vn/laptop-lenovo-yoga-7-14acn6-82n7008vvn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 15 3530 V5I3001W1-Gray (i3",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-15-3530-v5i3001w1-gray",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Lenovo IdeaPad Gaming 3 15IAH7 82S90088VN (i5",
+      "url": "https://memoryzone.com.vn/laptop-gaming-lenovo-ideapad-gaming-3-15iah7-82s90088vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP 14s-dq5102TU 7C0Q1PA (i7-1255U, Iris Xe Graphics, Ram 8GB DDR4, SSD 512GB, 14 Inch Micro",
+      "url": "https://memoryzone.com.vn/laptop-hp-14s-dq5102tu-7c0q1pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop G.Skill Ripjaws DDR5 32GB 5600MHz 1.1v F5-5600S4645A32GX1",
+      "url": "https://memoryzone.com.vn/ram-laptop-g-skill-ripjaws-ddr5-32gb-5600mhz-1-1v-f5-5600s4645a32gx1-rs",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 5630 THT7N (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-5630-tht7n",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 15 3530 80GG91 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-15-3530-80gg91",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2082TU 7C0Q5PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2082tu-7c0q5pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP 240 G9 6L1Y4PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-hp-240-g9-6l1y4pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 3520 5M2TT3 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3520-5m2tt3",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Probook 450 G9 6M0Y9PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-probook-450-g9-6m0y9pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Envy 16-h0207TX 7C0T4PA (i7",
+      "url": "https://memoryzone.com.vn/laptop-hp-envy-16-h0207tx-7c0t4pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Envy 16-h0206TX 7C0T3PA (i9",
+      "url": "https://memoryzone.com.vn/laptop-hp-envy-16-h0206tx-7c0t3pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Envy 16-h0205TX 7C0T2PA (i9",
+      "url": "https://memoryzone.com.vn/laptop-hp-envy-16-h0205tx-7c0t2pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo V15 G3 IAP 82TT0061VN (i5",
+      "url": "https://memoryzone.com.vn/laptop-lenovo-v15-g3-iap-82tt0061vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 3520 5M2TT1 (i3",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3520-5m2tt1",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop HP Pavilion 15-eg2064TX 7C0W8PA (i5",
+      "url": "https://memoryzone.com.vn/laptop-hp-pavilion-15-eg2064tx-7c0w8pa",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 3430 V3430-i7U165W11GRD2 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3430-v3430-i7u165w11grd2",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 3430 60YGM (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3430-60ygm",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Inspiron 14 5430 71015633 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-inspiron-14-5430-71015633",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 Plus 9320 5CG57 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-xps-13-plus-9320-5cg57",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 15 9530 71015716 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-xps-15-9530-71015716",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming MSI Katana 15 B13VGK-1211VN (i7",
+      "url": "https://memoryzone.com.vn/laptop-gaming-msi-katana-15-b13vgk-1211vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "EGPU Asus ROG XG Mobile NVIDIA GeForce RTX 4090 laptop GPU 16G GDDR6 GC33Y",
+      "url": "https://memoryzone.com.vn/egpu-asus-rog-xg-mobile-nvidia-geforce-rtx-4090-laptop-gpu-16g-gddr6-gc33y-045",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3420 L3420I3SSHD (i3",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3420-l3420i3sshd",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3420 L3420I5SSDFB_3Y (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3420-l3420i5ssdfb-3y",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3420 L3420I5SSDF512B_3Y (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3420-l3420i5ssdf512b-3y",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5430 L5430I714U3Y (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5430-l5430i714u3y",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3520 71012511 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3520-71012511",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 3520 71012298 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-3520-71012298",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5430 71004111 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5430-71004111",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5430 71004115 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5430-71004115",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5530 71004112 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5530-71004112",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Latitude 5530 71004116 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-latitude-5530-71004116",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming MSI Stealth 16 Mercedes-AMG Motorsport A13VG-289VN (i9-13900H, RTX 4070 8GB, Ram 32GB DDR5, SSD 2TB, 16 Inch OLED UHD+ 240Hz 100% DCI",
+      "url": "https://memoryzone.com.vn/laptop-gaming-msi-stealth-16-mercedes-amg-motorsport-a13vg-289vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Asus ExpertBook B1 B1502CBA-EJ0534W (i5",
+      "url": "https://memoryzone.com.vn/laptop-asus-expertbook-b1-b1502cba-ej0534w",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Vostro 3520 5M2TT2 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3520-5m2tt2",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "(Like New) Laptop Dell Vostro 3430 71011900 (i5",
+      "url": "https://memoryzone.com.vn/laptop-dell-vostro-3430-71011900",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Inspiron 15 3530 71011775 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-inspiron-15-3530-71011775",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial DDR5 16GB 4800MHz 1.1v CT16G48C40S5.M8A1",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-ddr5-16gb-4800mhz-1-1v-ct16g48c40s5-m8a1",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial DDR5 32GB 4800MHz 1.1v CT32G48C40S5.M16A1",
+      "url": "https://memoryzone.com.vn/ram-laptop-crucial-ddr5-32gb-4800mhz-1-1v-ct32g48c40s5-m16a1",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming Gigabyte G5 GE-51VN263SH (i5",
+      "url": "https://memoryzone.com.vn/laptop-gaming-gigabyte-g5-ge-51vn263sh",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Gaming MSI GF63 Thin 12VE-460VN (i5",
+      "url": "https://memoryzone.com.vn/laptop-gaming-msi-gf63-thin-12ve-460vn",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Ram Laptop G.Skill Ripjaws DDR4 32GB 3200MHz 1.2v F4-3200C22S",
+      "url": "https://memoryzone.com.vn/ram-laptop-g-skill-ripjaws-ddr4-32gb-3200mhz-1-2v-f4-3200c22s-32grs",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "[DEMO]Laptop Asus Vivobook 15 OLED A1505VA-L1114W (i5-13500H, Iris Xe Graphics, Ram 16GB DDR4, SSD 512GB, 15.6 Inch OLED FHD 60Hz 100% DCI",
+      "url": "https://memoryzone.com.vn/laptop-asus-vivobook-15-oled-a1505va-l1114w",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook Go 14 E1404FA",
+      "url": "https://memoryzone.com.vn/laptop-asus-vivobook-go-14-e1404fa-nk177w",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
+    },
+    {
+      "model": "Laptop Dell Inspiron 14 5430 20DY3 (i7",
+      "url": "https://memoryzone.com.vn/laptop-dell-inspiron-14-5430-20dy3",
+      "selector": [
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > span.special-price > span",
+        "#add-to-cart-form > div.ae-flashsale.disabled > div > div.flashsale__product > div.price-box > div.special-price > span"
+      ]
     }
   ]
 }

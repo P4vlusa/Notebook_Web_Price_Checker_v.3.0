@@ -8488,6 +8488,1390 @@
         "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
         "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
       ]
+    },
+    {
+      "model": "Laptop văn phòng",
+      "url": "https://laptopworld.vn/laptop-van-phong.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Games & Đồ họa",
+      "url": "https://laptopworld.vn/laptop-games-do-hoa.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell",
+      "url": "https://laptopworld.vn/may-tinh-xach-tay/laptop-dell.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop lenovo thinkpad",
+      "url": "https://laptopworld.vn/may-tinh-xach-tay/laptop-lenovo-thinkpad.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP",
+      "url": "https://laptopworld.vn/laptop-hp.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus",
+      "url": "https://laptopworld.vn/may-tinh-xach-tay/laptop-asus.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer",
+      "url": "https://laptopworld.vn/laptop-acer",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI",
+      "url": "https://laptopworld.vn/laptop-msi",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop LG Gram",
+      "url": "https://laptopworld.vn/laptop-lg-gram.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "ASUS G Gaming",
+      "url": "https://laptopworld.vn/laptop-asus/asus-g-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "HP GAMING",
+      "url": "https://laptopworld.vn/laptop-games-do-hoa/hp-gaming.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Apple",
+      "url": "https://laptopworld.vn/san-pham-apple/laptop-apple.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Dell Inspiron Series",
+      "url": "https://laptopworld.vn/laptop-dell/dell-inspiron-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Dell Latitude Series",
+      "url": "https://laptopworld.vn/laptop-dell/dell-latitude-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Dell XPS Series",
+      "url": "https://laptopworld.vn/laptop-dell/dell-xps-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkpad E",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad/lenovo-thinkpad-e.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Lenovo Thinkpad X",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad/lenovo-thinkpad-x.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "HP series",
+      "url": "https://laptopworld.vn/laptop-hp/hp-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "HP Spectre Series",
+      "url": "https://laptopworld.vn/laptop-hp/hp-spectre-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "HP Probook Series",
+      "url": "https://laptopworld.vn/laptop-hp/hp-probook-series.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo",
+      "url": "https://laptopworld.vn/laptop-lenovo",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus ExpertBook",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro M5 (2025)",
+      "url": "https://laptopworld.vn/macbook-pro-m5-2025",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 (2025)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop",
+      "url": "https://laptopworld.vn/bo-nho-ram-laptop/ram-laptop.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Macbook Air M5 (2026)",
+      "url": "https://laptopworld.vn/macbook-air-m5-2026",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Macbook Air M5 13.6inch",
+      "url": "https://laptopworld.vn/macbook-air-m5-136inch",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop công nghệ AI",
+      "url": "https://laptopworld.vn/laptop-cong-nghe-ai",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop công nghệ AI",
+      "url": "https://laptopworld.vn/laptop-cong-nghe-ai-1",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Macbook Air M5 15.3inch",
+      "url": "https://laptopworld.vn/macbook-air-m5-153inch",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Neo (2026)",
+      "url": "https://laptopworld.vn/macbook-neo-2026",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro M5 PRO (2026)",
+      "url": "https://laptopworld.vn/macbook-pro-m5-pro-2026",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14inch M5 PRO",
+      "url": "https://laptopworld.vn/macbook-pro-14inch-m5-pro",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 16inch M5 PRO",
+      "url": "https://laptopworld.vn/macbook-pro-16inch-m5-pro",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro M5 MAX (2026)",
+      "url": "https://laptopworld.vn/macbook-pro-m5-max-2026",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 M6 (2026)",
+      "url": "https://laptopworld.vn/macbook-pro-14-m6-2026",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "[Hàng Review] Laptop ASUS ProArt P16 H7606WP-SR335W",
+      "url": "https://laptopworld.vn/hang-review-laptop-asus-proart-p16-h7606wp-sr335w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "[Hàng Review] Laptop ASUS ProArt PX13 HN7306EA-LX050W",
+      "url": "https://laptopworld.vn/hang-review-laptop-asus-proart-px13-hn7306ea-lx050w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P14 H7407BA-SU304W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-proart-p14-h7407ba-su304w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P16 H7607BA-SE016W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-proart-p16-h7607ba-se016w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P16 H7607BA-SE298W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-proart-p16-h7607ba-se298w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P16 H7607BA-SE343W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-proart-p16-h7607ba-se343w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Predator Helios Neo 16S PHN16S-I51-97T9 NH.U3SSV.006",
+      "url": "https://laptopworld.vn/laptop-acer-predator-helios-neo-16s-phn16s-i51-97t9-nh-u3ssv-006-1",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Predator Helios Neo 16S PHN16S-I51-97T9 NH.U3SSV.006",
+      "url": "https://laptopworld.vn/laptop-acer-predator-helios-neo-16s-phn16s-i51-97t9-nh-u3ssv-006",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming Predator Helios Neo PHN16-I71-9779 NH.U42SV.002",
+      "url": "https://laptopworld.vn/laptop-acer-gaming-predator-helios-neo-phn16-i71-9779-nh-u42sv-002",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming Predator Helios Neo PHN16-I31-91K5 NH.U4QSV.002",
+      "url": "https://laptopworld.vn/laptop-acer-gaming-predator-helios-neo-phn16-i31-91k5-nh-u4qsv-002",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Predator Helios 18 AI PH18-I71-91UX NH.U3HSV.001",
+      "url": "https://laptopworld.vn/laptop-acer-predator-helios-18-ai-ph18-i71-91ux-nh-u3hsv-001",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Predator Helios 18 AI PH18-I71-975R NH.U3GSV.001",
+      "url": "https://laptopworld.vn/laptop-acer-predator-helios-18-ai-ph18-i71-975r-nh-u3gsv-001",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming Predator Helios Neo PHN16-I71-97VK NH.U46SV.003",
+      "url": "https://laptopworld.vn/laptop-acer-gaming-predator-helios-neo-phn16-i71-97vk-nh-u46sv-003",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus ExpertBook B9 B9403CVAR-KM1305W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook-b9-b9403cvar-km1305w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus ExpertBook B9 B9406CAA-X9641TX | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook-b9-b9406caa-x9641tx",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus ExpertBook B9 B9406CAA-U716W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook-b9-b9406caa-u716w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Venture A15 AI A2HMG-003VN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-msi-venture-a15-ai-a2hmg-003vn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP OmniBook X Flip 14-kb0051TU D72BZPA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-omnibook-x-flip-14-kb0051tu-d72bzpa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP OmniBook X 14-fe1010QU B53KBPA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-omnibook-x-14-fe1010qu-b53kbpa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260 (Core 5 320 | 8GB | 512GB | Intel® graphics | 13.4inch 2.5K | Cảm ứng | Win 11 | Xanh)",
+      "url": "https://laptopworld.vn/laptop-dell-xps-13-dx13260-core-5-320-8gb-512gb-intel-graphics-13-4inch-2-5k-cam-ung-win-11-xanh",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260-5960SKY-PUS | Laptop World",
+      "url": "https://laptopworld.vn/laptop-dell-xps-13-dx13260-5960sky-pus",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260 TNR9K | Laptop World",
+      "url": "https://laptopworld.vn/laptop-dell-xps-13-dx13260-tnr9k",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260 71102177 | Laptop World",
+      "url": "https://laptopworld.vn/laptop-dell-xps-13-dx13260-71102177",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260 DX3C5376W1 | Laptop World",
+      "url": "https://laptopworld.vn/laptop-dell-xps-13-dx13260-dx3c5376w1",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260 C5165W11SKYU-2Y | Laptop World",
+      "url": "https://laptopworld.vn/laptop-dell-xps-13-dx13260-c5165w11skyu-2y",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP VICTUS 15-fa2751TX DW5A2PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-15-fa2751tx-dw5a2pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Victus 16-s0173AX A9LG9PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-16-s0173ax-a9lg9pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Victus 16-s1146AX AZ0D1PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-16-s1146ax-az0d1pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Victus 16-s1148AX AZ0D3PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-16-s1148ax-az0d3pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Victus 16-s1149AX AZ0D4PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-16-s1149ax-az0d4pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Victus 16-r0376TX AY8Z2PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-16-r0376tx-ay8z2pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Victus 16-r0216TX 9Q973PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-16-r0216tx-9q973pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP VICTUS 15-fa2456TX D2HP1PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-victus-15-fa2456tx-d2hp1pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 MDE04SA/A Space Black (10 CPU | 10 GPU | 16GB | 512GB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-mde04sa-a-space-black-10-cpu-10-gpu-16gb-512gb-chinh-hang-apple-viet-nam",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 MDE14SA/A Space Black (10 CPU | 10 GPU | 16GB | 1TB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-mde14sa-a-space-black-10-cpu-10-gpu-16gb-1tb-chinh-hang-apple-viet-nam",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 MDE34SA/A Space Black (10 CPU | 10 GPU | 24GB | 1TB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-mde34sa-a-space-black-10-cpu-10-gpu-24gb-1tb-chinh-hang-apple-viet-nam",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 Z1KK0003F Space Black",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-z1kk0003f-space-black",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 MDE44SA/A Silver (10 CPU | 10 GPU | 16GB | 512GB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-mde44sa-a-silver-10-cpu-10-gpu-16gb-512gb-chinh-hang-apple-viet-nam",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 MDE54SA/A Silver | LaptopWorld",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-mde54sa-a-silver",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 MDE64SA/A Silver (10 CPU | 10 GPU | 24GB | 1TB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-mde64sa-a-silver-10-cpu-10-gpu-24gb-1tb-chinh-hang-apple-viet-nam",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 Silver (10 CPU | 10 GPU | 32GB | 1TB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-silver-10-cpu-10-gpu-32gb-1tb-chinh-hang-apple-viet-nam",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 Z1KN0003F Silver | Laptop World",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-z1kn0003f-silver",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 Silver Z1KN001J2 | Laptop World",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-2025-silver-z1kn001j2",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "MacBook Pro 14 inch M5 2025 Space Black (10 CPU | 10 GPU | 32GB | 1TB | Chính hãng Apple Việt Nam)",
+      "url": "https://laptopworld.vn/macbook-pro-14-inch-m5-mj3d4sa-a-space-black",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Màn hình MSI MPG 491CQPX QD-OLED | Laptop World",
+      "url": "https://laptopworld.vn/laptopworld-vn-man-hinh-msi-mpg-491cqpx-qd-oled",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad P16v Gen 3 21RTS3NR00 | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-p16v-gen-3-21rts3nr00",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad P16s G3 ULT9 (Ultra 9 185H | 32GB | 512GB | RTX A500 4GB | 16 inch WUXGA | Win 11 Pro | Đen)",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-p16s-g3-ult9-ultra-9-185h-32gb-512gb-rtx-a500-4gb-16-inch-wuxga-win-11-pro-den",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21SX00BNVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-7-21sx00bnvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21T90029VN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-7-21t90029vn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21U2003KVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-7-21u2003kvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y2007JVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y2007jvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y2009BVA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y2009bva",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y8002GVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y8002gvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21SX00BQVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-7-21sx00bqvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21SX00BRVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-7-21sx00brvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21SX00BPVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-7-21sx00bpvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y6007LVA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y6007lva",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y6007MVA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y6007mva",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y6007NVA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y6007nva",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y60078VN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y60078vn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y60079VN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y60079vn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y6007AVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y6007avn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y80027VA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e14-gen-8-21y80027va",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E16 Gen 4 21YE001KVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e16-gen-4-21ye001kvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E16 Gen 3 21SR002UVN | Laptop World",
+      "url": "https://laptopworld.vn/laptop-lenovo-thinkpad-e16-gen-3-21sr002uvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix SCAR 18 G835LXG-TQ473W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-rog-strix-scar-18-g835lxg-tq473w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix SCAR 18 G835LWG-TQ383W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-rog-strix-scar-18-g835lwg-tq383w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingmax 8GB DDR4 3200MHz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-kingmax-8gb-ddr4-3200mhz",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Dato 16GB 5600mhz DDR5 | Laptop World",
+      "url": "https://laptopworld.vn/ram-desktop-laptop-16gb-5600mhz-ddr5",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Dato 16GB 3200Mhz DDR4 | Laptop World",
+      "url": "https://laptopworld.vn/ram-desktop-laptop-16gb-5600mhz-ddr5-1",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Dato 8GB 3200Mhz DDR4 | Laptop World",
+      "url": "https://laptopworld.vn/ram-desktop-laptop-8gb-3200mhz-ddr4",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "RAM Laptop McQuest HAWK 16GB DDR4 3200MHz (SODIMM)",
+      "url": "https://laptopworld.vn/ram-laptop-mcquest-hawk-16gb-ddr4-3200mhz-sodimm",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Samsung DDR5 8GB 4800MHz 1.1v M425R1GB4BB0-CQK0D",
+      "url": "https://laptopworld.vn/ram-laptop-samsung-ddr5-8gb-4800mhz-1-1v-m425r1gb4bb0-cqk0d.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Adata 8GB DDR4 5600MHz | Laptop Wold",
+      "url": "https://laptopworld.vn/ram-laptop-adata-8gb-ddr5-5600mhz",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop SSTC (SSTC-3200C22-S16GTZX) 16GB DDR4 3200MHz SODIMM",
+      "url": "https://laptopworld.vn/ram-laptop-sstc-sstc-3200c22-s16gtzx-16gb-ddr4-3200mhz-sodimm",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Kingston 8GB DDR4 bus 3200MHz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-8gb-ddr4-bus-3200mhz.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston 16GB 3200MHz",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-16gb-ddr4-3200-s22-kvr32s22d8-16wp",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston DDR5 16GB 5600MHz Non-ECC CL46 SODIMM",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-ddr5-16gb-5600mhz-non-ecc-cl46-sodimm.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Crucial 16GB DDR5 bus 5600Mhz (CT16G56C46S5)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-16gb-ddr5-bus-5600mhz-ct16g56c46s5",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Lexar 8GB DDR4 bus 3200MHz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-lexar-8gb-ddr4-bus-3200mhz.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop SSTC 16GB DDR5 5600MHz SODIMM (SSTC-S5600-C46-16GB)",
+      "url": "https://laptopworld.vn/ram-laptop-sstc-16gb-ddr5-5600mhz-sodimm-sstc-s5600-c46-16gb",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Crucial 8GB DDR5 bus 4800Mhz CL40 (CT8G48C40S5)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-8gb-ddr5-bus-4800mhz-cl40-ct8g48c40s5.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Crucial 32GB DDR5 bus 4800Mhz CL40 (CT32G48C40S5)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-32gb-ddr5-bus-4800mhz-cl40-ct32g48c40s5.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Crucial 16GB DDR5 bus 4800Mhz CL40 (CT16G48C40S5)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-16gb-ddr5-bus-4800mhz-cl40-ct16g48c40s5.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram DDR4 Laptop 32GB Crucial 3200Mhz | Laptop World",
+      "url": "https://laptopworld.vn/ram-ddr4-laptop-32gb-crucial-3200mhz.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop G.Skill Ripjaws DDR5 16GB 5200MHz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-g-skill-ripjaws-ddr5-16gb-5200mhz.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston DDR5 8GB 5600MHz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-ddr5-8gb-5600mhz.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop SSTC 8GB DDR4 3200MHz SODIMM | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-sstc-8gb-ddr4-3200mhz-sodimm",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop SSTC 8GB DDR5 5600MHz SODIMM (SSTC-S5600-C46-8GB)",
+      "url": "https://laptopworld.vn/ram-laptop-sstc-8gb-ddr5-5600mhz-sodimm-sstc-s5600-c46-8gb",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial DDR5 32GB 5600MHz 1.1v CT32G56C46S5",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-ddr5-32gb-5600mhz-1-1v-ct32g56c46s5",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Kingston 16GB DDR4 3200MHz SODIMM (KCP432SD8/16)",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-16gb-ddr4-3200mhz-sodimm-kcp432sd8-16",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "RAM Laptop Acer SD200 16GB DDR5 4800MHz SODIMM (BL.9BWWA.412)",
+      "url": "https://laptopworld.vn/ram-laptop-acer-sd200-16gb-ddr5-4800mhz-sodimm-bl-9bwwa-412",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Lexar 8GB DDR5 bus 4800MHz SO-DIMM (LD5S08G48C40ST-BGS)",
+      "url": "https://laptopworld.vn/ram-laptop-lexar-8gb-ddr5-bus-4800mhz-so-dimm-ld5s08g48c40st-bgs",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Gskill Ripjaws 16GB DDR5 5600MHz F5-5600S4040A16GX1-RS",
+      "url": "https://laptopworld.vn/ram-laptop-gskill-ripjaws-16gb-ddr5-5600mhz-f5-5600s4040a16gx1-rs",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Kingston 32GB DDR5 bus 5600 (KVR56S46BD8-32)",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-32gb-ddr5-bus-5600-kvr56s46bd8-32",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Crucial 16GB DDR4 3200MHz (CT16G4SFS832A)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-16gb-ddr4-3200mhz-ct16g4sfs832a",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Kingston 32GB DDR5 5600Mhz (KCP556SD8)",
+      "url": "https://laptopworld.vn/ram-laptop-kingston-32gb-ddr5-5600mhz-kcp556sd8",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Crucial 8GB DDR5 5600MHz (CT8G56C46S5)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-8gb-ddr5-5600mhz-ct8g56c46s5",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop G.SKILL Ripjaws DDR5 32GB 5600MHz F5-5600S4040A32GX1-RS",
+      "url": "https://laptopworld.vn/ram-laptop-g-skill-ripjaws-ddr5-32gb-5600mhz-f5-5600s4040a32gx1-rs",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop Teamgroup 16GB DDR4 3200MHz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-teamgroup-16gb-ddr4-3200mhz",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram laptop Crucial 16GB DDR5 bus 6400MHz (CT16G64C52CS5)",
+      "url": "https://laptopworld.vn/ram-laptop-crucial-16gb-ddr5-bus-6400mhz-ct16g64c52cs5",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Ram Laptop DATO 8GB DDR5 5600Mhz | Laptop World",
+      "url": "https://laptopworld.vn/ram-laptop-dato-8gb-ddr5-5600mhz",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Legion Pro 7 16IAX10H 83F500W9VN",
+      "url": "https://laptopworld.vn/laptop-lenovo-legion-pro-7-16iax10h-83f500w9vn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Legion Pro 7 16IAX10H 83F5008VVN",
+      "url": "https://laptopworld.vn/laptop-lenovo-legion-pro-7-16iax10h-83f5008vvn",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P3 G1 P3406CCAP-U516S8W",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook-p3-g1-p3406ccap-u516s8w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P3 G1 P3606CCAP-U516S8W",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook-p3-g1-p3606ccap-u516s8w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P3 G1 P3606CCAP-U716S8W",
+      "url": "https://laptopworld.vn/laptop-asus-expertbook-p3-g1-p3606ccap-u716s8w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480KA-U1078W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480ka-u1078w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480AA-ST448W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480aa-st448w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480AA-ST133W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480aa-st133w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480KA-U1077W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480ka-u1077w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "[Hàng trưng bày] Laptop ASUS Zenbook 14 UM3406KA-PP113WS",
+      "url": "https://laptopworld.vn/hang-trung-bay-laptop-asus-zenbook-14-um3406ka-pp113ws",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480QA-U1029W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480qa-u1029w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480KA-U1081W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480ka-u1081w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3405CA-ST1531W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3405ca-st1531w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3405CA-ST1713W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3405ca-st1713w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UM3406KA-PP113WS | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-um3406ka-pp113ws",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3405CA-ST630W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3405ca-st630w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook 14 UX3480QA-U1078W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-zenbook-14-ux3480qa-u1078w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Flow Z13 GZ302EA-RU232WS | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-rog-flow-z13-gz302ea-ru232ws",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix G16 G614PP-RV262W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-rog-strix-g16-g614pp-rv262w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix G16 G614PR-RV060W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-rog-strix-g16-g614pr-rv060w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "AppleCare+ for 13-inch MacBook Pro (M2) | Laptop World",
+      "url": "https://laptopworld.vn/applecare-for-13-inch-macbook-pro-m2.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "AppleCare+ for MacBook Air (M1) | Laptop World",
+      "url": "https://laptopworld.vn/applecare-for-macbook-air-m1.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "AppleCare+ for 16-Inch MacBook Pro (M2) | Laptop World",
+      "url": "https://laptopworld.vn/applecare-for-16-inch-macbook-pro-m2.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "AppleCare+ for 14-Inch MacBook Pro (M2) | Laptop World",
+      "url": "https://laptopworld.vn/applecare-for-14-inch-macbook-pro-m2.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "AppleCare+ for MacBook Air (M2) | Laptop World",
+      "url": "https://laptopworld.vn/applecare-for-macbook-air-m2.html",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "AppleCare+ for MacBook Air (M2) | Laptop World",
+      "url": "https://laptopworld.vn/applecare-for-macbook-air-m2.html-1",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook 16 X1607CA-MB399W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-vivobook-16-x1607ca-mb399w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP OMEN 16-n0085AX 7C144PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-omen-16-n0085ax-7c144pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook S14 M3407KA-SF034W | Laptop World",
+      "url": "https://laptopworld.vn/laptop-asus-vivobook-s14-m3407ka-sf034w",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP ProBook 440 G11 A74BBPT | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-probook-440-g11-a74bbpt",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP ProBook 440 G11 A74BMPT | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-probook-440-g11-a74bmpt",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP ProBook 440 G10 B73SHAT Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-probook-440-g10-b73shat",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP ProBook 445 G10 878T4PA | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-probook-445-g10-878t4pa",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP ProBook 445 G10 B73TSAT | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-probook-445-g10-b73tsat",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
+    },
+    {
+      "model": "Laptop HP 240R G10 C3RU6AT | Laptop World",
+      "url": "https://laptopworld.vn/laptop-hp-240r-g10-c3ru6at",
+      "selector": [
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b",
+        "#wrap-product-price > div.price-khuyemai.d-flex.align-items > div > b"
+      ]
     }
   ]
 }
