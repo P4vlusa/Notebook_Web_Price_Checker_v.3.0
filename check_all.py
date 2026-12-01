@@ -30,9 +30,11 @@ STORE = BASE / "prices.json"
 CSV_OUT = BASE / "prices.csv"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "vi-VN,vi;q=0.9,en;q=0.8",
 }
 MAX_HISTORY = 30
+MIN_PRICE = 2_000_000   # giá laptop dưới mức này coi là đọc nhầm (quà tặng, phụ kiện, trả góp...)
 
 
 def parse_price(text):
@@ -55,7 +57,7 @@ def parse_price(text):
 def load_items(agency=None, match=None, limit=None):
     items = []
     for f in sorted(DATA_DIR.glob("*.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
+        d = json.loads(f.read_text(encoding="utf-8-sig"))
         name = d.get("agency", f.stem)
         if agency and agency.lower() not in name.lower():
             continue
@@ -81,8 +83,28 @@ def price_from_selectors(soup, selectors):
             continue
         if el:
             p = parse_price(el.get_text(" ", strip=True))
-            if p and p > 0:
+            if p and p >= MIN_PRICE:
                 return p
+    return None
+
+
+BAD_CLASS = re.compile(r"old|origin|gach|strike|through|del|before|compare|regular|tra-?gop|installment|month", re.I)
+
+
+def price_from_classes(soup):
+    """Dự phòng cuối: phần tử có class/id chứa 'price' (bỏ giá gốc gạch ngang, trả góp)."""
+    for el in soup.select('[class*="price" i], [id*="price" i]'):
+        if el.find_parent(["del", "s", "strike"]) or el.name in ("del", "s", "strike"):
+            continue
+        tag = " ".join(el.get("class", [])) + " " + (el.get("id") or "")
+        if BAD_CLASS.search(tag):
+            continue
+        txt = el.get_text(" ", strip=True)
+        if len(txt) > 40 or not re.search(r"\d{1,3}([.,]\d{3}){2}", txt):
+            continue
+        p = parse_price(txt)
+        if p and p >= MIN_PRICE:
+            return p
     return None
 
 
@@ -93,7 +115,7 @@ def price_from_structured(soup, html):
             for k in ("price", "lowPrice"):
                 if k in o and not isinstance(o[k], (dict, list)):
                     p = parse_price(str(o[k]))
-                    if p and p > 1000:
+                    if p and p >= MIN_PRICE:
                         return p
             for v in o.values():
                 r = walk(v)
@@ -117,7 +139,7 @@ def price_from_structured(soup, html):
         key = m.get("property") or m.get("itemprop") or m.get("name") or ""
         if key in ("product:price:amount", "og:price:amount", "price") and m.get("content"):
             p = parse_price(m["content"])
-            if p and p > 1000:
+            if p and p >= MIN_PRICE:
                 return p
     tag = soup.find("script", {"id": "__NEXT_DATA__"})
     if tag and tag.string:
@@ -143,6 +165,9 @@ def extract_price(html, selectors):
     if p:
         return p, None
     p = price_from_structured(soup, html)
+    if p:
+        return p, None
+    p = price_from_classes(soup)
     if p:
         return p, None
     why = explain_no_price(html)
@@ -202,7 +227,6 @@ def retry_with_browser(failed):
 def load_store():
     return json.loads(STORE.read_text(encoding="utf-8")) if STORE.exists() else {}
 
-
 def send_telegram(text):
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
@@ -254,8 +278,8 @@ def cmd_check(a):
                 print(f"  ...{n}/{len(items)}")
 
     if a.browser:
-        failed = [it for it, (p, e) in results if p is None and not (e or "").startswith("không có giá trên trang")
-                  and not (e or "").startswith("HTTP 404")]
+        # thử lại cả link "không có giá": nhiều trang (Phong Vu...) chỉ hiện giá sau khi chạy JavaScript
+        failed = [it for it, (p, e) in results if p is None and not (e or "").startswith("HTTP 404")]
         if failed:
             print(f"Thử lại {len(failed)} link bằng trình duyệt...")
             redo = retry_with_browser(failed)
@@ -327,7 +351,7 @@ def main():
     c.add_argument("--agency"); c.add_argument("--match"); c.add_argument("--limit", type=int)
     c.add_argument("--workers", type=int, default=6); c.add_argument("--delay", type=float, default=0.2)
     c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
-    c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ %% này")
+    c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ số %% này")
     c.set_defaults(f=cmd_check)
     s.add_parser("report").set_defaults(f=cmd_report)
     a = p.parse_args(); a.f(a)
