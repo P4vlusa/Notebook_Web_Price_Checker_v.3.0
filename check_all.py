@@ -121,18 +121,25 @@ def is_saving_label(el):
 
 
 def price_from_selectors(soup, selectors):
-    for sel in list(selectors) + GENERIC_SELECTORS:
+    """Trả (giá, trạng_thái). trạng_thái: None | 'lien_he' | 'matched' (có ô giá nhưng không đọc được)."""
+    state = None
+    for i, sel in enumerate(list(selectors) + GENERIC_SELECTORS):
         try:
             el = soup.select_one(sel)
         except Exception:
             continue
         if el:
+            txt = el.get_text(" ", strip=True)
+            if "liên hệ" in txt.lower():
+                return None, "lien_he"
             if is_saving_label(el):
                 continue
-            p = parse_price(el.get_text(" ", strip=True))
+            p = parse_price(txt)
             if p and MIN_PRICE <= p <= MAX_PRICE:
-                return p
-    return None
+                return p, None
+            if i < len(selectors):
+                state = "matched"
+    return None, state
 
 
 BAD_CLASS = re.compile(r"old|origin|gach|strike|through|del|before|compare|regular|tra-?gop|installment|month", re.I)
@@ -208,9 +215,14 @@ def explain_no_price(html):
 def extract_price(html, selectors):
     """Trả (giá, ghi chú)."""
     soup = BeautifulSoup(html, "html.parser")
-    p = price_from_selectors(soup, selectors)
+    p, state = price_from_selectors(soup, selectors)
     if p:
         return p, None
+    if state == "lien_he":
+        return None, "không có giá trên trang (giá liên hệ)"
+    if state == "matched":
+        # Ô giá có nhưng trống -> không đoán bằng giá khác trên trang (sản phẩm liên quan...)
+        return None, explain_no_price(html) or "không có giá trên trang (ô giá trống)"
     p = price_from_structured(soup, html)
     if p:
         return p, None
