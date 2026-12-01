@@ -71,6 +71,9 @@ def local_shops():
     return list(DEFAULT_LOCAL)
 
 
+NOT_LAPTOP = re.compile(r"_dm\d|ram-laptop|ram-cho-laptop|ram-desktop|ram-ddr\d|o-cung-|/(new-100-)?(ram|ssd|o-cung|gia-do|de-tan-nhiet|sac|pin|adapter|balo|tui|chuot|ban-phim|tai-nghe|loa|webcam|hub|dock|cap|man-hinh|mieng-dan|lot-chuot|bo-nho|phu-kien|usb|the-nho|bao-da|op)[-./]")
+
+
 def in_group(agency, shops):
     """shops: None/'all' = tất cả, 'local' = shop trong local_shops.json, 'online' = các shop còn lại."""
     if not shops or shops == "all":
@@ -94,6 +97,8 @@ def load_items(agency=None, match=None, limit=None, shops=None):
         if limit:
             rows = rows[:limit]
         for r in rows:
+            if NOT_LAPTOP.search(r["url"].lower()):   # bỏ RAM/SSD/phụ kiện, trang danh mục An Phát (_dm)
+                continue
             sels = list(dict.fromkeys(r.get("selector") or []))   # bỏ selector trùng
             items.append({"agency": name, "model": r["model"], "url": r["url"], "selectors": sels})
     return items
@@ -214,7 +219,7 @@ def explain_no_price(html):
 
 # Sản phẩm ngừng kinh doanh / hết hàng: web vẫn để giá cũ nhưng không bán -> không tính là có giá
 STOP_TEXT = re.compile(r"ng[ừư]ng kinh doanh|ng[ừư]ng s[ảa]n xu[ấa]t|kh[ôo]ng c[òo]n kinh doanh|ng[ừư]ng b[áa]n", re.I)
-OOS_TEXT = re.compile(r"h[ếe]t h[àa]ng|t[ạa]m h[ếe]t|h[àa]ng s[ắa]p v[ềe]|kh[ôo]ng c[òo]n h[àa]ng", re.I)
+OOS_TEXT = re.compile(r"h[ếe]t h[àa]ng|t[ạa]m h[ếe]t|kh[ôo]ng c[òo]n h[àa]ng", re.I)
 
 
 def stock_status(soup, selectors):
