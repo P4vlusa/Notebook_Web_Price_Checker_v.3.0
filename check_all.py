@@ -10,6 +10,7 @@ Cách dùng:
   python check_all.py report                     # shop rẻ nhất cho từng model
   python check_all.py check --min-drop 3         # báo Telegram khi giảm từ 3%
   python check_all.py check --browser            # link lỗi sẽ thử lại bằng trình duyệt thật
+  python check_all.py check --browser --show-browser   # hiện cửa sổ trình duyệt (Hacom)
 
 Chế độ --browser cần cài thêm: pip install playwright && playwright install chromium
 
@@ -75,8 +76,16 @@ def load_items(agency=None, match=None, limit=None):
 NO_PRICE_MARKERS = ["ngưng kinh doanh", "ngừng kinh doanh", "hết hàng", "tạm hết", "liên hệ để biết giá", "giá liên hệ"]
 
 
+# Selector chung, thử sau selector riêng của từng link (vd. Hacom: p.price-sale span[itemprop=price])
+GENERIC_SELECTORS = [
+    'p.price-sale [itemprop="price"]',
+    '.price-sale',
+    '[itemprop="price"]',
+]
+
+
 def price_from_selectors(soup, selectors):
-    for sel in selectors:
+    for sel in list(selectors) + GENERIC_SELECTORS:
         try:
             el = soup.select_one(sel)
         except Exception:
@@ -196,8 +205,24 @@ def fetch_one(it, session, retries=2):
     return None, last
 
 
-def retry_with_browser(failed):
-    """Thử lại các link lỗi bằng Chromium thật (cho trang tải giá bằng JavaScript)."""
+CF_MARKERS = ("just a moment", "chờ một chút", "xác minh bảo mật", "challenge-platform", "cf-turnstile")
+PROFILE_DIR = BASE / ".browser_profile"   # lưu cookie, chỉ cần xác minh Cloudflare một lần
+
+
+def is_challenge(page):
+    try:
+        t = (page.title() or "").lower()
+        return any(m in t for m in CF_MARKERS) or "challenges.cloudflare.com" in page.content()
+    except Exception:
+        return False
+
+
+def retry_with_browser(failed, show=False):
+    """Thử lại các link lỗi bằng Chromium thật (cho trang tải giá bằng JavaScript).
+
+    Dùng hồ sơ trình duyệt riêng (.browser_profile) để giữ cookie. Shop có Cloudflare (Hacom):
+    chạy với --show-browser, tự tick "Xác minh bạn là con người" một lần, các lần sau không phải tick nữa.
+    """
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -205,14 +230,28 @@ def retry_with_browser(failed):
         return {}
     results = {}
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(headless=True)
-        ctx = browser.new_context(user_agent=HEADERS["User-Agent"], locale="vi-VN")
-        page = ctx.new_page()
+        ctx = pw.chromium.launch_persistent_context(
+            str(PROFILE_DIR), headless=not show, locale="vi-VN",
+            viewport={"width": 1366, "height": 900},
+            args=["--disable-blink-features=AutomationControlled"])
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
         for n, it in enumerate(failed, 1):
             try:
                 page.goto(it["url"], wait_until="domcontentloaded", timeout=30000)
+                if is_challenge(page):
+                    if show:
+                        print("  Trang yêu cầu xác minh: hãy tick 'Xác minh bạn là con người' trong cửa sổ (chờ tối đa 90 giây)...")
+                        for _ in range(90):
+                            page.wait_for_timeout(1000)
+                            if not is_challenge(page):
+                                break
+                    else:
+                        page.wait_for_timeout(6000)   # đôi khi Cloudflare tự qua
+                    if is_challenge(page):
+                        results[it["url"]] = (None, "bị Cloudflare chặn (chạy lại với --show-browser và tick xác minh)")
+                        continue
                 try:
-                    page.wait_for_selector(", ".join(it["selectors"][:3]), timeout=8000)
+                    page.wait_for_selector(", ".join(list(it["selectors"][:3]) + GENERIC_SELECTORS), timeout=15000)
                 except Exception:
                     page.wait_for_timeout(2500)
                 results[it["url"]] = extract_price(page.content(), it["selectors"])
@@ -220,142 +259,7 @@ def retry_with_browser(failed):
                 results[it["url"]] = (None, f"trình duyệt lỗi: {type(e).__name__}")
             if n % 25 == 0:
                 print(f"  ...trình duyệt {n}/{len(failed)}")
-        browser.close()
+        ctx.close()
     return results
 
 
-def load_store():
-    return json.loads(STORE.read_text(encoding="utf-8")) if STORE.exists() else {}
-
-def send_telegram(text):
-    token = os.environ.get("TELEGRAM_BOT_TOKEN")
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat_id:
-        print("Chưa đặt TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, bỏ qua thông báo.")
-        return False
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                          data={"chat_id": chat_id, "text": text, "disable_web_page_preview": "true"}, timeout=15)
-        r.raise_for_status()
-        return True
-    except requests.RequestException as e:
-        print(f"Gửi Telegram thất bại: {type(e).__name__}")
-        return False
-
-
-def send_chunks(lines, header):
-    """Telegram giới hạn ~4096 ký tự/tin, nên chia nhỏ."""
-    chunk, size = [header], len(header)
-    for ln in lines:
-        if size + len(ln) + 1 > 3800:
-            send_telegram("\n".join(chunk))
-            chunk, size = [header], len(header)
-        chunk.append(ln)
-        size += len(ln) + 1
-    if len(chunk) > 1:
-        send_telegram("\n".join(chunk))
-
-
-def cmd_check(a):
-    items = load_items(a.agency, a.match, a.limit)
-    if not items:
-        sys.exit("Không có link nào. Hãy bỏ các file JSON vào thư mục data/.")
-    store = load_store()
-    print(f"Kiểm tra {len(items)} link với {a.workers} luồng...")
-    now = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds")  # GMT+7
-
-    def work(it):
-        with requests.Session() as s:
-            res = fetch_one(it, s)
-        time.sleep(a.delay)
-        return it, res
-
-    results = []
-    with ThreadPoolExecutor(max_workers=a.workers) as ex:
-        for n, r in enumerate(ex.map(work, items), 1):
-            results.append(r)
-            if n % 200 == 0:
-                print(f"  ...{n}/{len(items)}")
-
-    if a.browser:
-        # thử lại cả link "không có giá": nhiều trang (Phong Vu...) chỉ hiện giá sau khi chạy JavaScript
-        failed = [it for it, (p, e) in results if p is None and not (e or "").startswith("HTTP 404")]
-        if failed:
-            print(f"Thử lại {len(failed)} link bằng trình duyệt...")
-            redo = retry_with_browser(failed)
-            results = [(it, redo.get(it["url"], res) if res[0] is None else res) for it, res in results]
-
-    drops, errors, nopr, ok = [], {}, {}, 0
-    for it, (price, err) in results:
-        rec = store.setdefault(it["url"], {"agency": it["agency"], "model": it["model"], "history": []})
-        if price is None:
-            rec["last_error"] = err
-            bucket = nopr if (err or "").startswith("không có giá trên trang") else errors
-            bucket.setdefault(it["agency"], []).append(err)
-            continue
-        ok += 1
-        rec.pop("last_error", None)
-        prev = rec["history"][-1]["price"] if rec["history"] else None
-        if prev and price < prev and (prev - price) / prev * 100 >= a.min_drop:
-            pct = (prev - price) / prev * 100
-            drops.append((pct, f"- [{it['agency']}] {it['model']}: {prev:,.0f} -> {price:,.0f} (-{pct:.1f}%)\n  {it['url']}"))
-        rec["history"].append({"time": now, "price": price})
-        rec["history"] = rec["history"][-MAX_HISTORY:]
-        rec["price"] = price
-
-    STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-    write_csv(store)
-    print(f"Lấy được giá: {ok}/{len(items)}. Giá giảm: {len(drops)}.")
-    for ag, errs in sorted(nopr.items()):
-        print(f"  {ag}: {len(errs)} link không có giá (ngừng bán / liên hệ / hết hàng), không phải lỗi")
-    for ag, errs in sorted(errors.items()):
-        print(f"  LỖI {ag}: {len(errs)} link (ví dụ: {errs[0]})")
-    if errors and not a.browser:
-        print("  Gợi ý: chạy lại với --browser để thử các link lỗi bằng trình duyệt thật.")
-    if drops:
-        drops.sort(reverse=True)
-        send_chunks([d[1] for d in drops], f"Giá giảm ({len(drops)} sản phẩm):")
-
-
-def write_csv(store):
-    with CSV_OUT.open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["Shop", "Model", "Giá", "Giá trước đó", "Link"])
-        for url, r in store.items():
-            h = r["history"]
-            w.writerow([r["agency"], r["model"], r.get("price") or "", h[-2]["price"] if len(h) > 1 else "", url])
-
-
-def norm(model):
-    return re.sub(r"[^a-z0-9]", "", model.lower())
-
-
-def cmd_report(_):
-    store = load_store()
-    by_model = {}
-    for url, r in store.items():
-        if r.get("price"):
-            by_model.setdefault(norm(r["model"]), []).append((r["price"], r["agency"], r["model"], url))
-    rows = [(min(v), len(v), v) for v in by_model.values() if len(v) > 1]
-    rows.sort(key=lambda x: x[0][2])
-    for best, n, v in rows:
-        worst = max(v)
-        print(f"{best[2]}: rẻ nhất {best[0]:,.0f} tại {best[1]} ({n} shop, chênh {worst[0]-best[0]:,.0f})")
-    print(f"{len(rows)} model có từ 2 shop trở lên.")
-
-
-def main():
-    p = argparse.ArgumentParser(description="Kiểm tra giá laptop hàng loạt")
-    s = p.add_subparsers(dest="cmd", required=True)
-    c = s.add_parser("check")
-    c.add_argument("--agency"); c.add_argument("--match"); c.add_argument("--limit", type=int)
-    c.add_argument("--workers", type=int, default=6); c.add_argument("--delay", type=float, default=0.2)
-    c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
-    c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ số %% này")
-    c.set_defaults(f=cmd_check)
-    s.add_parser("report").set_defaults(f=cmd_report)
-    a = p.parse_args(); a.f(a)
-
-
-if __name__ == "__main__":
-    main()
