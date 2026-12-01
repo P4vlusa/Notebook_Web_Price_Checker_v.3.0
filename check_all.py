@@ -230,7 +230,8 @@ def fetch_one(it, session, retries=2):
 
 
 CF_MARKERS = ("just a moment", "chờ một chút", "xác minh bảo mật", "challenge-platform", "cf-turnstile")
-PROFILE_DIR = BASE / ".browser_profile"   # lưu cookie, chỉ cần xác minh Cloudflare một lần
+# lưu cookie, chỉ cần xác minh Cloudflare một lần. Trên self-hosted runner đặt BROWSER_PROFILE ra ngoài repo
+PROFILE_DIR = Path(os.environ.get("BROWSER_PROFILE") or BASE / ".browser_profile")
 
 
 def is_challenge(page):
@@ -300,7 +301,11 @@ def send_telegram(text):
     try:
         r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                           data={"chat_id": chat_id, "text": text, "disable_web_page_preview": "true"}, timeout=15)
-        r.raise_for_status()
+        if r.status_code != 200:
+            # in lý do Telegram trả về (vd: chat not found, Unauthorized), không in token
+            print(f"Gửi Telegram thất bại: HTTP {r.status_code} - {r.text[:300]}")
+            return False
+        print("Đã gửi Telegram.")
         return True
     except requests.RequestException as e:
         print(f"Gửi Telegram thất bại: {type(e).__name__}")
@@ -369,6 +374,12 @@ def cmd_check(a):
         rec["price"] = price
 
     STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+    if a.run_out:
+        # kết quả lần chạy này (để merge_report.py gộp Online + Local)
+        run = [{"agency": it["agency"], "model": it["model"], "url": it["url"], "price": price,
+                "error": err, "mode": RUN_MODE, "time": now} for it, (price, err) in results]
+        Path(a.run_out).write_text(json.dumps(run, ensure_ascii=False), encoding="utf-8")
+        print("Đã ghi", a.run_out)
     write_csv(store)
     print(f"Lấy được giá: {ok}/{len(items)}. Giá giảm: {len(drops)}.")
     for ag, errs in sorted(nopr.items()):
@@ -377,7 +388,7 @@ def cmd_check(a):
         print(f"  LỖI {ag}: {len(errs)} link (ví dụ: {errs[0]})")
     if errors and not a.browser:
         print("  Gợi ý: chạy lại với --browser để thử các link lỗi bằng trình duyệt thật.")
-    if drops:
+    if drops and not a.no_telegram:
         drops.sort(reverse=True)
         send_chunks([d[1] for d in drops], f"Giá giảm ({len(drops)} sản phẩm):")
 
@@ -420,6 +431,8 @@ def main():
     c.add_argument("--browser", action="store_true", help="thử lại link lỗi bằng trình duyệt thật")
     c.add_argument("--show-browser", action="store_true", help="hiện cửa sổ trình duyệt (cho shop chặn chạy ẩn, vd. Hacom)")
     c.add_argument("--min-drop", type=float, default=1.0, help="chỉ báo khi giảm từ số %% này")
+    c.add_argument("--run-out", help="ghi kết quả lần chạy ra file JSON (dùng cho merge_report.py)")
+    c.add_argument("--no-telegram", action="store_true", help="không gửi Telegram từ bước này")
     c.set_defaults(f=cmd_check)
     s.add_parser("report").set_defaults(f=cmd_report)
     a = p.parse_args(); a.f(a)
