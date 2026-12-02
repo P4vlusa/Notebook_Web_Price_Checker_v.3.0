@@ -144,6 +144,22 @@ def price_from_selectors(soup, selectors):
                 return p, None
             if i < len(selectors):
                 state = "matched"
+    if state is None:
+        # Selector không khớp (vd. An Phát khi "Giá khuyến mại: Liên hệ" thì bảng giá đổi cấu trúc):
+        # lùi dần lên khung chứa giá, thấy "liên hệ" thì không lấy giá khác trên trang.
+        for sel in selectors:
+            parts = sel.split(" > ")
+            for k in range(len(parts) - 1, 1, -1):
+                try:
+                    box = soup.select_one(" > ".join(parts[:k]))
+                except Exception:
+                    box = None
+                if box is None:
+                    continue
+                txt = box.get_text(" ", strip=True).lower()
+                if len(txt) <= 600 and "liên hệ" in txt:
+                    return None, "lien_he"
+                break
     return None, state
 
 
