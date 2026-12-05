@@ -4072,6 +4072,22 @@
         "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a",
         "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a"
       ]
+    },
+    {
+      "model": "Laptop Acer Aspire Lite 14 AL14-48P-R015 (Ryzen 3-3200U/ 8GB/ 256GB/ 14\" FHD IPS/ Win 11)",
+      "url": "https://gearvn.com/products/laptop-acer-aspire-lite-14-al14-48p-r015-ryzen-3-3200u-8gb-256gb-14-fhd-ips-win-11",
+      "selector": [
+        "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a",
+        "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a"
+      ]
+    },
+    {
+      "model": "Laptop Acer Aspire Lite 14 AL14-310P-33PG (Core 3-N355/ 8GB/ 512GB/ 14\" FHD IPS/ Win 11)",
+      "url": "https://gearvn.com/products/laptop-acer-aspire-lite-14-al14-310p-33pg-core-3-n355-8gb-512gb-14-fhd-ips-win-11",
+      "selector": [
+        "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a",
+        "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a"
+      ]
     }
   ]
 }

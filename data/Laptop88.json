@@ -3632,6 +3632,86 @@
         "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
         "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
       ]
+    },
+    {
+      "model": "Asus Vivobook 14 X1404VA EB2313W: Options RẺ NHẤT - Mỏng nhẹ",
+      "url": "https://laptop88.vn/new-100-laptop-asus-vivobook-14-x1404va-eb2313w-intel-core-3-100u-8gb-ssd-256gb-140-inch-full-hd-win-11-bac",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop cũ Lenovo LOQ 15IRX9 - i7 13650HX | 16GB | 512GB | RTX 4050",
+      "url": "https://laptop88.vn/laptop-cu-lenovo-loq-15irx9-i7-13650hx-16gb-512gb-rtx-4050-156-fhd-144hz-100-srgb",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "[New 100%] Laptop Gaming Acer Nitro ProPanel ANV16S-71-58WQ- Intel Core 5 210H | 32GB | 512GB | RTX 5050",
+      "url": "https://laptop88.vn/new-100-laptop-gaming-acer-nitro-v-16s-propanel-anv16s-71-58wq-intel-core-5-210h-rtx-5050-16-inch-2k-180hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Lenovo ThinkPad E14 Gen 7: Chip mới 2025, RAM nâng tốt 2 khe",
+      "url": "https://laptop88.vn/new-100-laptop-lenovo-thinkpad-e14-gen-7-intel-core-ultra-7-255h-16gb-ram-14-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Laptop Cũ Acer Chromebook 516 GE - CBG516-1H-53TY Intel Core I5 1240P",
+      "url": "https://laptop88.vn/laptop-cu-acer-chromebook-516-ge-cbg516-1h-53ty-intel-core-i5-1240p-16-inch-wqxga-120hz",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Vostro 15 3530: Laptop Dell giá rẻ, siêu bền, khỏe",
+      "url": "https://laptop88.vn/new-100-laptop-dell-vostro-15-3530-p112f010-intel-core-i3-1305u-ssd-512gb-15-inch-full-hd",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Latitude 5310 - Hiệu năng mạnh mẽ chip i7 - Siêu bền bỉ",
+      "url": "https://laptop88.vn/laptop-cu-dell-latitude-5310-intel-core-i7-10610u-16gb-ddr4-13.3-inch-full-hd.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "Dell Precision 7730 - Máy trạm cấu hình khỏe, Siêu bền",
+      "url": "https://laptop88.vn/laptop-cu-dell-precision-7730-intel-core-i7-8750h-15.6-inch-full-hd.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "MSI Raider GE78HX: Cấu Hình Khủng Bố, Màn Chuẩn Màu Cực Đỉnh",
+      "url": "https://laptop88.vn/new-100-laptop-msi-raider-ge78hx-13vh-076vn-intel-core-i9-13950hx-rtx-4080-17-inch-qhd-240hz-1.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
+    },
+    {
+      "model": "MSI Titan GT77",
+      "url": "https://laptop88.vn/new-100-laptop-msi-titan-gt77hx-13vi-077vn-intel-core-i9-13980hx-rtx-4090-17.3-inch-uhd-144hz.html",
+      "selector": [
+        "body > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price.js-price-config.js-price-buildpc",
+        "body > main > main > div.product-detail > div > div.main-product-detail.d-flex > div.main-product-mid > div.price"
+      ]
     }
   ]
 }
