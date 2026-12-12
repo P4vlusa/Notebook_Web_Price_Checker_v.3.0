@@ -12861,6 +12861,1131 @@
         "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
         "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
       ]
+    },
+    {
+      "model": "Laptop Dell 14 D14261 D14C3392W1 Silver",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-14-d14261-d14c3392w1.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 15 D15261 D15C7917W1 | Core 7 | 16GB | An Phát",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-15-d15261-d15c7917w1.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 15 D15261 D15C5765W1 | Core 5 | 16GB | An Phát",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-15-d15261-d15c5765w1.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 14 D14261 D14C7571W1 | Core 7 | 16GB | An Phát",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-14-d14261-d14c7571w1.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 14 D14261 D14C5053W1 | Core 5 | 16GB | An Phát",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-14-d14261-d14c5053w1.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "HP EliteBook 6 G2i E59R1PT",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-elitebook-6-g2i-e59r1pt.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkBook 14 G9 IRL 21UY008XVN (Intel Core 5 210H | 16GB",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkbook-14-g9-irl-21uy008xvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkBook 14 G9 IPL 21UX0019VA (Core Ultra 5 325 | 16GB",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkbook-14-g9-ipl-21ux0019va.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook X1404VA-X1404VA",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-x1404va-eb2372w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook S16 S5652MA-TK094W (Intel Core 7 350 | 16GB",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-s16-s5652ma-tk094w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Predator Helios Neo PHN16-I71-97VK",
+      "url": "https://www.anphatpc.com.vn/laptop-predator-helios-neo-phn16-i71-97vk.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P16 H7607BA-SE016W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-proart-p16-h7607ba-se016w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P14 H7407BA-SU304W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-proart-p14-h7407ba-su304w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P16 H7607BA-SE298W H7607BA",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-proart-h7607ba-se298w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga Slim 7 14ILL11 83R0003BVN (Intel Core Ultra 5 226V)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-yoga-slim-7-14ill11-83r0003bvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1503CVAY-308D4256-63WS",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1503cvay-308d4256-63ws.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Venture 15 AI+ B3M 007VN (Intel Core Ultra X7 358H",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-venture-15-ai-b3m-007vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ProArt P16 H7607BA-SE343W (NVIDIA RTX Spark N1X)",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-proart-p16-h7607ba-se343w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Prestige N16 Flip AI+ C1XMT-016VN (RTX Spark N1X",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-prestige-n16-flip-ai-c1xmt-016vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Prestige N16 Flip AI+ C1XMT-017VN (RTX Spark N1X",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-prestige-n16-flip-ai-c1xmt-017vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Thunderobot T-Book 15N",
+      "url": "https://www.anphatpc.com.vn/laptop-thunderobot-t-book-15n.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Thunderobot T-Book 15N",
+      "url": "https://www.anphatpc.com.vn/laptop-thunderobot-t-book15n.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Thunderobot Aibook 14 Air",
+      "url": "https://www.anphatpc.com.vn/laptop-thunderobot-aibook-14-air.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Thunderobot Gaming 911 S (RTX3050)",
+      "url": "https://www.anphatpc.com.vn/laptop-thunderobot-gaming-911-s-rtx3050.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Thunderobot T-Book15 A",
+      "url": "https://www.anphatpc.com.vn/laptop-thunderobot-t-book15-a.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "ASUS Zenbook 14 UX3480QA-U1029W | Snapdragon X X1-26",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-zenbook-14-ux3480qa-u1029w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming F16 FX607VJG-TU458W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-f16-fx607vjg-tu458w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Crosshair A16 HX MLG Edition E8WGK",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-crosshair-a16-hx-mlg-edition-e8wgk-093vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 15 DC15250 CPH993",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-15-dc15250-cph993.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad X13 Gen 7 21YH005RVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-x13-gen-7-21yh005rvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix G16 G614PR-RV060W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-strix-g16-g614pr-rv060w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix G16 G614PP-RV262W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-strix-g16-g614pp-rv262w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook Go 15 E1504FA-BQ5963W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-15-e1504fa-bq5963w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 15 DC15250 CPH995 (Intel Core i5-1334U | 16GB",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-15-dc15250-cph995.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 14 DC14250 - DC4C5375W1-2Y",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-14-dc14250-dc4c5375w1-2y.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Nitro ProPanel ANV15-52-50RB NH.QZ9SV.006",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-nitro-propanel-anv15-52-556l-nh.qz9sv.006.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Nitro ProPanel ANV15-52-50RB NH.QUASV.002",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-nitro-propanel-anv15-52-50rb-nh.quasv.002.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming Nitro ProPanel ANV16-72-782F NH.QUPSV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-gaming-nitro-propanel-anv16-72-782f-nh.qupsv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 (Intel Core Ultra 5 225U)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-e14-gen-7.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Nitro ProPanel ANV15-42-R0QM NH.QUDSV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-nitro-propanel-anv15-42-r0qm-nh.qudsv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming Nitro ProPanel ANV15-52-74UM NH.QUBSV.003",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-gaming-nitro-propanel-anv15-52-74um-nh.qubsv.003.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1403CVAY-508D4256-50W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1403cvay-508d4256-50w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1403CVAY-516D4-50W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1403cvay-516d4-50w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1403CVAY-308D4256-50W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1403cvay-308d4256-50w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition 21V7005NVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-x1-carbon-gen-14-aura-edition-21v7005nvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition 21V7005JVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-x1-carbon-gen-14-aura-edition-21v7005jvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Raider 18 Max HX A2WI-1285VN",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-raider-18-max-hx-a2wi-1285vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E16 Gen 3 21SR002HVA (Intel Core Ultra 5 225H)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-e16-gen-3-21sr002hva.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook S16 S3607AA-SH043W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-s16-s3607aa-sh043w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Modern 16S G3MG-016VN",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-modern-16s-g3mg-016vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Predator Helios Neo PHN16-I71-9779 NH.U42SV.002",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-predator-helios-neo-phn16-i71-9779-nh.u42sv.002.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus TUF Gaming A15 FA506NCG - HN396W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn396w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-14-al14-47p-r0tr-nx.x0psv.002.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix G16 G614PH-RV176W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-strix-g16-g614ph-rv176w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Crosshair A16 HX MLG Edition E8WFK",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-crosshair-a16-hx-mlg-edition-e8wfk-067vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1503CVAY-508D4256-50W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1503cvay-508d4256-50w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1503CVAY-716D4-50W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1503cvay-716d4-50w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1403CVAY-716D4-50W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1403cvay-716d4-50w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook X1404MA-EB027W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-x1404ma-eb027w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260 - 71102177",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-xps-13-dx13260-71102177.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260- TNR9K",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-xps-13-dx13260-tnr9k.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook Go 14 E1404FA-EB1941W - Đen",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-14-e1404fa-eb1941w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell XPS 13 DX13260- DX3C5376W1",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-xps-13-dx13260-dx3c5376w1.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook Go 15 E1504FA-BQ5962W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-15-e1504fa-bq5962w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P3 G1 P3406CCAP-U516S8W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p3-g1-p3406ccap-u516s8w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad L14 Gen 6 21S6000NVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-l14-gen-6-21s6000nvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad T14s Gen 6 21QX000JVN (Intel Core Ultra 7 258V)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-t14s-gen-6-21qx000jvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad X13 Gen 7 21YH005JVN (Intel Core Ultra 5 325)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-x13-gen-7-21yh005jvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad X13 Gen 6 21RK00B2VN (Intel Core Ultra 5 225H)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-x13-gen-6-21rk00b2vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo V14 Gen 5 83HD005JVN (Intel Core i5 13420H)",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-v14-gen-5-83hd005jvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo LOQ 15IRX9 83DV01MCVN (Intel Core i7-14650HX",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-loq-15irx9-83dv01mcvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Intel Core 5 205H",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-loq-15irh11e-83y9003wvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo LOQ 15IRH11E 83Y9003VVN (Intel Core 5 205H",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-loq-15irh11e-83y9003vvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo LOQ 15IRH11E 83Y9003XVN (Intel Core 7 230H",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-loq-15irh11e-83y9003xvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo LOQ 15IRH11E 83Y9003YVN (Intel Core 7 230H",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-loq-15irh11e-83y9003yvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo LOQ 15IRX10 83JE01N4VN (Intel Core i7-13650HX",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-loq-15irx10-83je01n4vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Legion Pro 5 16IAX10 83F300CWVN (Intel Core Ultra 7 251HX",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-legion-pro-5-16iax10-83f300cwvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 8 21Y8002GVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-e14-gen-8-21y8002gvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo IdeaPad Slim 3 14IPH11 83UQ006TVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-ideapad-slim-3-14iph11-83uq006tvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Swift Air 14 SFA14-I31-55NR NX.W4JSV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-swift-air-14-sfa14-i31-55nr-nx.w4jsv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Swift Air 14 SFA14-I31-54A2 NX.W4HSV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-swift-air-14-sfa14-i31-54a2-nx.w4hsv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Swift Air 14 SFA14-I31-52BV NX.W49SV.002",
+      "url": "https://www.anphatpc.com.vn/laptop-swift-air-14-sfa14-i31-52bv-nx.w49sv.002.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Swift Air 14 SFA14-I31-34NF NX.W49SV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-swift-air-14-sfa14-i31-34nf-nx.w49sv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad T14s Gen 7 21YU008UVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-t14s-gen-7-21yu008uvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition 21V700B5VN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-x1-carbon-gen-14-aura-edition-21v700b5vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP OmniBook Ultra NGAI 14-kd0036TU D72C6PA",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-omnibook-ultra-ngai-14-kd0036tu-d72c6pa.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP OmniBook Ultra NGAI 14-kd0039TU D72C7PA",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-omnibook-ultra-ngai-14-kd0039tu-d72c7pa.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming 16 FX610JH-TU008W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-16-fx610jh-tu008w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Gaming V16 V3607VU-TK416W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-gaming-v16-v3607vu-tk416w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga 7 2-in-1 14IPH11 83TC002KVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-yoga-7-2-in-1-14iph11-83tc002kvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Gaming Aspire 7 A715-59G-53RH_NH.DV0SV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-gaming-aspire-7-a715-59g-53rh_nh.dv0sv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Zbook X G2i DR1N5PT",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-zbook-x-g2i-dr1n5pt.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP Zbook X G2i DR1N1PT",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-zbook-x-g2i-dr1n1pt.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix SCAR 18 G835LWG-TQ383W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-strix-scar-18-g835lwg-tq383w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP VICTUS 15-fa2452TX D44VLPA",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-victus-15-fa2452tx-d44vlpa.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Flow Z13 GZ302EA-RU232WS",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-flow-z13-gz302ea-ru232ws.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001",
+      "url": "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-15-al15-53p-56qh-nx.dg3sv.001.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Zephyrus G16 GU605CP-QR115W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-zephyrus-g16-gu605cp-qr115w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook S 14 UX5406AA-SU415W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-zenbook-s-14-ux5406aa-su415w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Asus Vivobook S16 S5608QA-MB354W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-s16-s5608qa-mb354w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad L14 Gen 6 21S60027VA",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-l14-gen-6-21s60027va.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad E14 Gen 7 21SX00BNVN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-e14-gen-7-21sx00bnvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad P16s Gen 4 21QV0057VA",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-p16s-gen-4-21qv0057va.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Prestige 14 Flip AI+ Vincent van Gogh Edition Starry Night Over the Rhône 260V",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-prestige-14-flip-ai-vincent-van-gogh-edition-starry-night-over-the-rhone-260vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Prestige 14 Flip AI+ Vincent Van Gogh Edition The Starry Night 259VN",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-prestige-14-flip-ai-vincent-van-gogh-edition-the-starry-night-259vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkBook 14 G9 IRL 21UY008TVN (Core i5-13420H | 16GB",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkbook-14-g9-irl-21uy008tvn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P1 PM3606CHA-MB0082W (Ryzen 7 8840HS | 16GB",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p1-pm3606cha-mb0082w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell 15 DC15250 CPH992",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-15-dc15250-cph992.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Cyborg 15 Max C13WE-422VN",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-cyborg-15-max-c13we-422vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ExpertBook P3 G1 P3406CCAP-U516W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-expertbook-p3-g1-p3406ccap-u516w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop HP EliteBook X Flip G2i DJ9J4PT",
+      "url": "https://www.anphatpc.com.vn/laptop-hp-elitebook-x-flip-g2i-dj9j4pt.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Zephyrus G16 GU605CP",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-zephyrus-g16-gu605cp-qr141w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155)",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn390w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Zenbook A16 UX3607OA",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-zenbook-a16-ux3607oa-sq137ws.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming A14 FA401UM-RG049W (AMD Ryzen 7 260)",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a14-fa401um-rg049w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop MSI Cyborg 15 C13WEO-417VN",
+      "url": "https://www.anphatpc.com.vn/laptop-msi-cyborg-15-c13weo-417vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo ThinkPad L14 Gen 6 21S60028VA",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-thinkpad-l14-gen-6-21s60028va.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming F16 FX607VJR-TU320W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-f16-fx607vjr-tu320w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming F16 FX607VJR-TU328W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-f16-fx607vjr-tu328w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming 16 FX610JM-TU004W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-16-fx610jm-tu004w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS TUF Gaming 16 FX610JH-TU009W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-16-fx610jh-tu009w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS ROG Strix SCAR 18 G835LXG-TQ473W",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-rog-strix-scar-18-g835lxg-tq473w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Dell Pro 14 Essential PV14250",
+      "url": "https://www.anphatpc.com.vn/laptop-dell-pro-14-essential-pv14250.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop Lenovo Yoga Slim 7 14IPH11 83QM0075VN",
+      "url": "https://www.anphatpc.com.vn/laptop-lenovo-yoga-slim-7-14iph11-83qm0075vn.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
+    },
+    {
+      "model": "Laptop ASUS Vivobook 14 Flip TP3407AA",
+      "url": "https://www.anphatpc.com.vn/laptop-asus-vivobook-14-flip-tp3407aa-sg029w.html",
+      "selector": [
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+        "body > section > div.container > div.bg-white.product-info-container > div.pro-info-center > div.pro_info-price-container > table > tbody > tr:nth-child(2) > td:nth-child(2) > b"
+      ]
     }
   ]
 }

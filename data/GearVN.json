@@ -4088,6 +4088,14 @@
         "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a",
         "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a"
       ]
+    },
+    {
+      "model": "Laptop Dell 14 D14261 Core 5 320, 16GB, 512GB, Touch",
+      "url": "https://gearvn.com/products/laptop-dell-14-d14261-core-5-320u-16gb-512gb-14-fhd-touch-celestial-blue-win-11---nhap-khau-chinh-hang",
+      "selector": [
+        "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a",
+        "#detail-product > div.product-body > div > div > div:nth-child(1) > div > div > div > div.col-lg-7.col-md-12.col-12.product-info.order-2 > div > div > div > div.info-bottom > div.product-price.has-countdown.notyet > span.pro-price.a"
+      ]
     }
   ]
 }
